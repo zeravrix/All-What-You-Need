@@ -18,39 +18,34 @@
   <rect width="1200" height="320" rx="16" fill="url(#bg)" />
   <rect width="1200" height="320" rx="16" fill="url(#grid)" />
 
-  <!-- Glow accents -->
   <circle cx="180" cy="70" r="140" fill="#38bdf8" opacity="0.08" />
   <circle cx="1020" cy="250" r="160" fill="#818cf8" opacity="0.08" />
 
-  <!-- Top accent bar -->
   <rect x="64" y="44" width="84" height="4" rx="2" fill="url(#accent)" />
 
-  <!-- Title -->
   <text x="64" y="112" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="52" font-weight="800" fill="#f8fafc" letter-spacing="-1">
     all-what-you-need
   </text>
 
-  <!-- Subtitle -->
   <text x="64" y="156" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="400" fill="#94a3b8">
-    Universal AI Agent Skills, Always-On Rules, MCP Tools &amp; 3,000+ Offline Playbooks
+    5,000+ Deduplicated AI Agent Skills, /all-* Meta-Bundles, Always-On Rules &amp; MCP Tools
   </text>
 
-  <!-- Stat Pills -->
   <g transform="translate(64, 200)">
-    <rect x="0" y="0" width="210" height="68" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1" />
-    <text x="20" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="700" fill="#38bdf8">575</text>
-    <text x="20" y="52" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#cbd5e1">Installed Core Skills</text>
+    <rect x="0" y="0" width="220" height="68" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <text x="20" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="700" fill="#38bdf8">2,027</text>
+    <text x="20" y="52" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#cbd5e1">Deduplicated Core Skills</text>
 
-    <rect x="230" y="0" width="230" height="68" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1" />
-    <text x="250" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="700" fill="#818cf8">3,030+</text>
-    <text x="250" y="52" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#cbd5e1">Offline Catalog Skills</text>
+    <rect x="240" y="0" width="230" height="68" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <text x="260" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="700" fill="#818cf8">3,030+</text>
+    <text x="260" y="52" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#cbd5e1">Offline Catalog Skills</text>
 
-    <rect x="480" y="0" width="210" height="68" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1" />
-    <text x="500" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="700" fill="#f472b6">3</text>
-    <text x="500" y="52" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#cbd5e1">Always-On Rule Sets</text>
+    <rect x="490" y="0" width="230" height="68" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <text x="510" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="700" fill="#f472b6">9 /all-*</text>
+    <text x="510" y="52" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#cbd5e1">Domain Meta-Skill Bundles</text>
 
-    <rect x="710" y="0" width="240" height="68" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1" />
-    <text x="730" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="700" fill="#34d399">Auto</text>
-    <text x="730" y="52" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#cbd5e1">Zero-Config Discovery</text>
+    <rect x="740" y="0" width="230" height="68" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <text x="760" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="700" fill="#34d399">Auto</text>
+    <text x="760" y="52" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#cbd5e1">Zero-Config Discovery</text>
   </g>
 </svg>
