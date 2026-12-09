@@ -1,0 +1,853 @@
+---
+name: all-automation
+description: Activate and orchestrate ALL 800+ SaaS, CRM, Email, Productivity, and API automation skills. Use for /all-automation or any third-party service integration or workflow automation task.
+---
+
+# All SaaS, CRM & API Automation Skills (833 Skills)
+
+**When to use:** Automating or integrating external SaaS APIs (CRM, email, payments, scraping, Notion, Slack, GitHub, etc.).
+
+This meta-skill bundles **833** specialized skills so you and your AI agent can activate the entire domain with one command (`/all-automation`) instead of listing skills one by one.
+
+## Auto-Execution Protocol
+
+1. **Scan the Detailed Index Below**: Pick the 2–6 skills whose descriptions match the exact task at hand.
+2. **Load in Parallel**: Read their `SKILL.md` files in parallel (using `read_file` or `read_slices`).
+3. **Apply Combined Standards**: Follow all non-conflicting rules simultaneously, keeping active global rules (`i-have-adhd`, `ponytail`, `agy-fast`) in force.
+4. **Need More?**: Search the 3,030+ offline catalog with `python3 ~/.gemini/config/skills/agentic-awesome-skills/scripts/search.py "<keyword>"`.
+
+## Included Skills (833)
+
+- **`21risk-automation`** (`skills/21risk-automation/SKILL.md`) — Automate 21risk tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`2chat-automation`** (`skills/2chat-automation/SKILL.md`) — Automate 2chat tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`ably-automation`** (`skills/ably-automation/SKILL.md`) — Automate Ably tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`abstract-automation`** (`skills/abstract-automation/SKILL.md`) — Automate Abstract tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`abuselpdb-automation`** (`skills/abuselpdb-automation/SKILL.md`) — Automate Abuselpdb tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`abyssale-automation`** (`skills/abyssale-automation/SKILL.md`) — Automate Abyssale tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`accelo-automation`** (`skills/accelo-automation/SKILL.md`) — Automate Accelo tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`accredible-certificates-automation`** (`skills/accredible-certificates-automation/SKILL.md`) — Automate Accredible Certificates tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`acculynx-automation`** (`skills/acculynx-automation/SKILL.md`) — Automate Acculynx tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`active-campaign-automation`** (`skills/active-campaign-automation/SKILL.md`) — Automate ActiveCampaign tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`addresszen-automation`** (`skills/addresszen-automation/SKILL.md`) — Automate Addresszen tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`adobe-automation`** (`skills/adobe-automation/SKILL.md`) — Automate Adobe tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`adrapid-automation`** (`skills/adrapid-automation/SKILL.md`) — Automate Adrapid tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`adyntel-automation`** (`skills/adyntel-automation/SKILL.md`) — Automate Adyntel tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`aero-workflow-automation`** (`skills/aero-workflow-automation/SKILL.md`) — Automate Aero Workflow tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`aeroleads-automation`** (`skills/aeroleads-automation/SKILL.md`) — Automate Aeroleads tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`affinda-automation`** (`skills/affinda-automation/SKILL.md`) — Automate Affinda tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`affinity-automation`** (`skills/affinity-automation/SKILL.md`) — Automate Affinity tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`agencyzoom-automation`** (`skills/agencyzoom-automation/SKILL.md`) — Automate Agencyzoom tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`agent-mail-automation`** (`skills/agent-mail-automation/SKILL.md`) — Automate Agent Mail tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`agentql-automation`** (`skills/agentql-automation/SKILL.md`) — Automate Agentql tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`agenty-automation`** (`skills/agenty-automation/SKILL.md`) — Automate Agenty tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`agiled-automation`** (`skills/agiled-automation/SKILL.md`) — Automate Agiled tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`agility-cms-automation`** (`skills/agility-cms-automation/SKILL.md`) — Automate Agility CMS tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`ahrefs-automation`** (`skills/ahrefs-automation/SKILL.md`) — Automate SEO research with Ahrefs -- analyze backlink profiles, research keywords, track domain metrics history, audit organic rankings, and...
+- **`ai-ml-api-automation`** (`skills/ai-ml-api-automation/SKILL.md`) — Automate AI ML API tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`aivoov-automation`** (`skills/aivoov-automation/SKILL.md`) — Automate Aivoov tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`alchemy-automation`** (`skills/alchemy-automation/SKILL.md`) — Automate Alchemy tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`algodocs-automation`** (`skills/algodocs-automation/SKILL.md`) — Automate Algodocs tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`algolia-automation`** (`skills/algolia-automation/SKILL.md`) — Automate Algolia tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`alpha-vantage-automation`** (`skills/alpha-vantage-automation/SKILL.md`) — Automate Alpha Vantage tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`altoviz-automation`** (`skills/altoviz-automation/SKILL.md`) — Automate Altoviz tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`alttext-ai-automation`** (`skills/alttext-ai-automation/SKILL.md`) — Automate Alttext AI tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`amara-automation`** (`skills/amara-automation/SKILL.md`) — Automate Amara tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`amazon-automation`** (`skills/amazon-automation/SKILL.md`) — Automate Amazon tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`ambee-automation`** (`skills/ambee-automation/SKILL.md`) — Automate Ambee tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`ambient-weather-automation`** (`skills/ambient-weather-automation/SKILL.md`) — Automate Ambient Weather tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`amcards-automation`** (`skills/amcards-automation/SKILL.md`) — Automate Amcards tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`anchor-browser-automation`** (`skills/anchor-browser-automation/SKILL.md`) — Automate Anchor Browser tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`anonyflow-automation`** (`skills/anonyflow-automation/SKILL.md`) — Automate Anonyflow tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`anthropic-administrator-automation`** (`skills/anthropic-administrator-automation/SKILL.md`) — Automate Anthropic Admin tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`anthropic_administrator-automation`** (`skills/anthropic_administrator-automation/SKILL.md`) — Automate Anthropic Admin tasks via Rube MCP (Composio): API keys, usage, workspaces, and organization management. Always search tools first ...
+- **`apaleo-automation`** (`skills/apaleo-automation/SKILL.md`) — Automate Apaleo tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`apex27-automation`** (`skills/apex27-automation/SKILL.md`) — Automate Apex27 tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`api-bible-automation`** (`skills/api-bible-automation/SKILL.md`) — Automate API Bible tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`api-labz-automation`** (`skills/api-labz-automation/SKILL.md`) — Automate API Labz tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`api-ninjas-automation`** (`skills/api-ninjas-automation/SKILL.md`) — Automate API Ninjas tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`api-sports-automation`** (`skills/api-sports-automation/SKILL.md`) — Automate API Sports tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`api2pdf-automation`** (`skills/api2pdf-automation/SKILL.md`) — Automate Api2pdf tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`apiflash-automation`** (`skills/apiflash-automation/SKILL.md`) — Automate Apiflash tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`apify-automation`** (`skills/apify-automation/SKILL.md`) — Automate web scraping and data extraction with Apify -- run Actors, manage datasets, create reusable tasks, and retrieve crawl results throu...
+- **`apilio-automation`** (`skills/apilio-automation/SKILL.md`) — Automate Apilio tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`apipie-ai-automation`** (`skills/apipie-ai-automation/SKILL.md`) — Automate Apipie AI tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`apitemplate-io-automation`** (`skills/apitemplate-io-automation/SKILL.md`) — Automate Apitemplate IO tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`apiverve-automation`** (`skills/apiverve-automation/SKILL.md`) — Automate Apiverve tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`apollo-automation`** (`skills/apollo-automation/SKILL.md`) — Automate Apollo.io lead generation -- search organizations, discover contacts, enrich prospect data, manage contact stages, and build target...
+- **`appcircle-automation`** (`skills/appcircle-automation/SKILL.md`) — Automate Appcircle tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`appdrag-automation`** (`skills/appdrag-automation/SKILL.md`) — Automate Appdrag tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`appointo-automation`** (`skills/appointo-automation/SKILL.md`) — Automate Appointo tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`appsflyer-automation`** (`skills/appsflyer-automation/SKILL.md`) — Automate Appsflyer tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`appveyor-automation`** (`skills/appveyor-automation/SKILL.md`) — Automate Appveyor tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`aryn-automation`** (`skills/aryn-automation/SKILL.md`) — Automate Aryn tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`ascora-automation`** (`skills/ascora-automation/SKILL.md`) — Automate Ascora tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`ashby-automation`** (`skills/ashby-automation/SKILL.md`) — Automate recruiting and hiring workflows in Ashby -- manage candidates, jobs, applications, interviews, and notes through natural language c...
+- **`asin-data-api-automation`** (`skills/asin-data-api-automation/SKILL.md`) — Automate Asin Data API tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`astica-ai-automation`** (`skills/astica-ai-automation/SKILL.md`) — Automate Astica AI tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`async-interview-automation`** (`skills/async-interview-automation/SKILL.md`) — Automate Async Interview tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`atlassian-automation`** (`skills/atlassian-automation/SKILL.md`) — Automate Atlassian tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`attio-automation`** (`skills/attio-automation/SKILL.md`) — Automate Attio CRM operations -- search records, query contacts and companies with advanced filters, manage notes, list attributes, and navi...
+- **`auth0-automation`** (`skills/auth0-automation/SKILL.md`) — Automate Auth0 tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`autobound-automation`** (`skills/autobound-automation/SKILL.md`) — Automate Autobound tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`autom-automation`** (`skills/autom-automation/SKILL.md`) — Automate Autom tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`axonaut-automation`** (`skills/axonaut-automation/SKILL.md`) — Automate Axonaut tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`ayrshare-automation`** (`skills/ayrshare-automation/SKILL.md`) — Automate Ayrshare tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`backendless-automation`** (`skills/backendless-automation/SKILL.md`) — Automate Backendless tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`bannerbear-automation`** (`skills/bannerbear-automation/SKILL.md`) — Automate Bannerbear tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`bart-automation`** (`skills/bart-automation/SKILL.md`) — Automate Bart tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`baselinker-automation`** (`skills/baselinker-automation/SKILL.md`) — Automate Baselinker tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`baserow-automation`** (`skills/baserow-automation/SKILL.md`) — Automate Baserow tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`basin-automation`** (`skills/basin-automation/SKILL.md`) — Automate Basin tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`battlenet-automation`** (`skills/battlenet-automation/SKILL.md`) — Automate Battlenet tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`beaconchain-automation`** (`skills/beaconchain-automation/SKILL.md`) — Automate Beaconchain tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`beaconstac-automation`** (`skills/beaconstac-automation/SKILL.md`) — Automate Beaconstac tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`beamer-automation`** (`skills/beamer-automation/SKILL.md`) — Automate Beamer tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`beeminder-automation`** (`skills/beeminder-automation/SKILL.md`) — Automate Beeminder tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`bench-automation`** (`skills/bench-automation/SKILL.md`) — Automate Bench tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`benchmark-email-automation`** (`skills/benchmark-email-automation/SKILL.md`) — Automate Benchmark Email tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`benzinga-automation`** (`skills/benzinga-automation/SKILL.md`) — Automate Benzinga tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`bestbuy-automation`** (`skills/bestbuy-automation/SKILL.md`) — Automate Bestbuy tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`better-proposals-automation`** (`skills/better-proposals-automation/SKILL.md`) — Automate Better Proposals tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`better-stack-automation`** (`skills/better-stack-automation/SKILL.md`) — Automate Better Stack tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`bidsketch-automation`** (`skills/bidsketch-automation/SKILL.md`) — Automate Bidsketch tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`big-data-cloud-automation`** (`skills/big-data-cloud-automation/SKILL.md`) — Automate Big Data Cloud tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`bigmailer-automation`** (`skills/bigmailer-automation/SKILL.md`) — Automate Bigmailer tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`bigml-automation`** (`skills/bigml-automation/SKILL.md`) — Automate Bigml tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`bigpicture-io-automation`** (`skills/bigpicture-io-automation/SKILL.md`) — Automate Bigpicture IO tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`bitquery-automation`** (`skills/bitquery-automation/SKILL.md`) — Automate Bitquery tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`bitwarden-automation`** (`skills/bitwarden-automation/SKILL.md`) — Automate Bitwarden tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`blackbaud-automation`** (`skills/blackbaud-automation/SKILL.md`) — Automate Blackbaud tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`blackboard-automation`** (`skills/blackboard-automation/SKILL.md`) — Automate Blackboard tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`blocknative-automation`** (`skills/blocknative-automation/SKILL.md`) — Automate Blocknative tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`boldsign-automation`** (`skills/boldsign-automation/SKILL.md`) — Automate Boldsign tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`bolna-automation`** (`skills/bolna-automation/SKILL.md`) — Automate Bolna tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`boloforms-automation`** (`skills/boloforms-automation/SKILL.md`) — Automate Boloforms tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`bolt-iot-automation`** (`skills/bolt-iot-automation/SKILL.md`) — Automate Bolt Iot tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`bonsai-automation`** (`skills/bonsai-automation/SKILL.md`) — Automate Bonsai tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`bookingmood-automation`** (`skills/bookingmood-automation/SKILL.md`) — Automate Bookingmood tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`booqable-automation`** (`skills/booqable-automation/SKILL.md`) — Automate Booqable tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`borneo-automation`** (`skills/borneo-automation/SKILL.md`) — Automate Borneo tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`botbaba-automation`** (`skills/botbaba-automation/SKILL.md`) — Automate Botbaba tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`botpress-automation`** (`skills/botpress-automation/SKILL.md`) — Automate Botpress tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`botsonic-automation`** (`skills/botsonic-automation/SKILL.md`) — Automate Botsonic tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`botstar-automation`** (`skills/botstar-automation/SKILL.md`) — Automate Botstar tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`bouncer-automation`** (`skills/bouncer-automation/SKILL.md`) — Automate Bouncer tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`boxhero-automation`** (`skills/boxhero-automation/SKILL.md`) — Automate Boxhero tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`braintree-automation`** (`skills/braintree-automation/SKILL.md`) — Braintree Automation: manage payment processing via Stripe-compatible tools for customers, subscriptions, payment methods, and transactions
+- **`brandfetch-automation`** (`skills/brandfetch-automation/SKILL.md`) — Automate Brandfetch tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`breeze-automation`** (`skills/breeze-automation/SKILL.md`) — Automate Breeze tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`breezy-hr-automation`** (`skills/breezy-hr-automation/SKILL.md`) — Automate Breezy HR tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`brex-automation`** (`skills/brex-automation/SKILL.md`) — Automate Brex tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`brex-staging-automation`** (`skills/brex-staging-automation/SKILL.md`) — Automate Brex Staging tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`brightdata-automation`** (`skills/brightdata-automation/SKILL.md`) — Automate Brightdata tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`brightpearl-automation`** (`skills/brightpearl-automation/SKILL.md`) — Automate Brightpearl tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`brilliant-directories-automation`** (`skills/brilliant-directories-automation/SKILL.md`) — Automate Brilliant Directories tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`browseai-automation`** (`skills/browseai-automation/SKILL.md`) — Automate Browseai tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`browser-tool-automation`** (`skills/browser-tool-automation/SKILL.md`) — Automate Browser Tool tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`browserbase-tool-automation`** (`skills/browserbase-tool-automation/SKILL.md`) — Automate Browserbase Tool tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`browserhub-automation`** (`skills/browserhub-automation/SKILL.md`) — Automate Browserhub tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`browserless-automation`** (`skills/browserless-automation/SKILL.md`) — Automate Browserless tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`btcpay-server-automation`** (`skills/btcpay-server-automation/SKILL.md`) — Automate Btcpay Server tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`bubble-automation`** (`skills/bubble-automation/SKILL.md`) — Automate Bubble tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`bugbug-automation`** (`skills/bugbug-automation/SKILL.md`) — Automate Bugbug tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`bugherd-automation`** (`skills/bugherd-automation/SKILL.md`) — Automate Bugherd tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`bugsnag-automation`** (`skills/bugsnag-automation/SKILL.md`) — Automate Bugsnag tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`buildkite-automation`** (`skills/buildkite-automation/SKILL.md`) — Automate Buildkite tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`builtwith-automation`** (`skills/builtwith-automation/SKILL.md`) — Automate Builtwith tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`bunnycdn-automation`** (`skills/bunnycdn-automation/SKILL.md`) — Automate Bunnycdn tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`byteforms-automation`** (`skills/byteforms-automation/SKILL.md`) — Automate Byteforms tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`cabinpanda-automation`** (`skills/cabinpanda-automation/SKILL.md`) — Automate Cabinpanda tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`cal-automation`** (`skills/cal-automation/SKILL.md`) — Automate Cal tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`calendarhero-automation`** (`skills/calendarhero-automation/SKILL.md`) — Automate Calendarhero tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`callerapi-automation`** (`skills/callerapi-automation/SKILL.md`) — Automate Callerapi tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`callingly-automation`** (`skills/callingly-automation/SKILL.md`) — Automate Callingly tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`callpage-automation`** (`skills/callpage-automation/SKILL.md`) — Automate Callpage tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`campaign-cleaner-automation`** (`skills/campaign-cleaner-automation/SKILL.md`) — Automate Campaign Cleaner tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`campayn-automation`** (`skills/campayn-automation/SKILL.md`) — Automate Campayn tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`canny-automation`** (`skills/canny-automation/SKILL.md`) — Automate Canny tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`canvas-automation`** (`skills/canvas-automation/SKILL.md`) — Automate Canvas tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`capsule-crm-automation`** (`skills/capsule-crm-automation/SKILL.md`) — Automate Capsule CRM operations -- manage contacts (parties), run structured filter queries, track tasks and projects, log entries, and hand...
+- **`capsule_crm-automation`** (`skills/capsule_crm-automation/SKILL.md`) — Automate Capsule CRM tasks via Rube MCP (Composio): contacts, opportunities, cases, tasks, and pipeline management. Always search tools firs...
+- **`carbone-automation`** (`skills/carbone-automation/SKILL.md`) — Automate Carbone tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`cardly-automation`** (`skills/cardly-automation/SKILL.md`) — Automate Cardly tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`castingwords-automation`** (`skills/castingwords-automation/SKILL.md`) — Automate Castingwords tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`cats-automation`** (`skills/cats-automation/SKILL.md`) — Automate Cats tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`cdr-platform-automation`** (`skills/cdr-platform-automation/SKILL.md`) — Automate Cdr Platform tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`census-bureau-automation`** (`skills/census-bureau-automation/SKILL.md`) — Automate Census Bureau tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`centralstationcrm-automation`** (`skills/centralstationcrm-automation/SKILL.md`) — Automate Centralstationcrm tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`certifier-automation`** (`skills/certifier-automation/SKILL.md`) — Automate Certifier tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`chaser-automation`** (`skills/chaser-automation/SKILL.md`) — Automate Chaser tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`chatbotkit-automation`** (`skills/chatbotkit-automation/SKILL.md`) — Automate Chatbotkit tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`chatfai-automation`** (`skills/chatfai-automation/SKILL.md`) — Automate Chatfai tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`chatwork-automation`** (`skills/chatwork-automation/SKILL.md`) — Automate Chatwork tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`chmeetings-automation`** (`skills/chmeetings-automation/SKILL.md`) — Automate Chmeetings tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`ci-cd-and-automation`** (`skills/ci-cd-and-automation/SKILL.md`) — Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates...
+- **`cincopa-automation`** (`skills/cincopa-automation/SKILL.md`) — Automate Cincopa tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`claid-ai-automation`** (`skills/claid-ai-automation/SKILL.md`) — Automate Claid AI tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`classmarker-automation`** (`skills/classmarker-automation/SKILL.md`) — Automate Classmarker tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`clearout-automation`** (`skills/clearout-automation/SKILL.md`) — Automate Clearout tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`clickmeeting-automation`** (`skills/clickmeeting-automation/SKILL.md`) — Automate Clickmeeting tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`clockify-automation`** (`skills/clockify-automation/SKILL.md`) — Automate time tracking workflows in Clockify -- create and manage time entries, workspaces, and users through natural language commands.
+- **`cloudcart-automation`** (`skills/cloudcart-automation/SKILL.md`) — Automate Cloudcart tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`cloudconvert-automation`** (`skills/cloudconvert-automation/SKILL.md`) — Automate Cloudconvert tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`cloudflare-api-key-automation`** (`skills/cloudflare-api-key-automation/SKILL.md`) — Automate Cloudflare API tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`cloudflare-automation`** (`skills/cloudflare-automation/SKILL.md`) — Automate Cloudflare tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`cloudflare-browser-rendering-automation`** (`skills/cloudflare-browser-rendering-automation/SKILL.md`) — Automate Cloudflare Browser Rendering tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`cloudinary-automation`** (`skills/cloudinary-automation/SKILL.md`) — Automate Cloudinary media management including folder organization, upload presets, asset lookup, transformations, and usage monitoring thro...
+- **`cloudlayer-automation`** (`skills/cloudlayer-automation/SKILL.md`) — Automate Cloudlayer tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`cloudpress-automation`** (`skills/cloudpress-automation/SKILL.md`) — Automate Cloudpress tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`coassemble-automation`** (`skills/coassemble-automation/SKILL.md`) — Automate Coassemble tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`codacy-automation`** (`skills/codacy-automation/SKILL.md`) — Automate Codacy tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`codeinterpreter-automation`** (`skills/codeinterpreter-automation/SKILL.md`) — Automate Codeinterpreter tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`codereadr-automation`** (`skills/codereadr-automation/SKILL.md`) — Automate Codereadr tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`coinbase-automation`** (`skills/coinbase-automation/SKILL.md`) — Coinbase Automation: list and manage cryptocurrency wallets, accounts, and portfolio data via Coinbase CDP SDK
+- **`coinmarketcal-automation`** (`skills/coinmarketcal-automation/SKILL.md`) — Automate Coinmarketcal tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`coinmarketcap-automation`** (`skills/coinmarketcap-automation/SKILL.md`) — Automate Coinmarketcap tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`coinranking-automation`** (`skills/coinranking-automation/SKILL.md`) — Automate Coinranking tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`college-football-data-automation`** (`skills/college-football-data-automation/SKILL.md`) — Automate College Football Data tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`composio-automation`** (`skills/composio-automation/SKILL.md`) — Automate Composio tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`composio-search-automation`** (`skills/composio-search-automation/SKILL.md`) — Automate Composio Search tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`connecteam-automation`** (`skills/connecteam-automation/SKILL.md`) — Automate Connecteam tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`contentful-automation`** (`skills/contentful-automation/SKILL.md`) — Automate headless CMS operations in Contentful -- list spaces, retrieve space metadata, and update space configurations through the Composio...
+- **`contentful-graphql-automation`** (`skills/contentful-graphql-automation/SKILL.md`) — Automate Contentful Graphql tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`control-d-automation`** (`skills/control-d-automation/SKILL.md`) — Automate Control D tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`conversion-tools-automation`** (`skills/conversion-tools-automation/SKILL.md`) — Automate Conversion Tools tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`convertapi-automation`** (`skills/convertapi-automation/SKILL.md`) — Automate Convertapi tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`conveyor-automation`** (`skills/conveyor-automation/SKILL.md`) — Automate Conveyor tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`convolo-ai-automation`** (`skills/convolo-ai-automation/SKILL.md`) — Automate Convolo AI tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`corrently-automation`** (`skills/corrently-automation/SKILL.md`) — Automate Corrently tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`countdown-api-automation`** (`skills/countdown-api-automation/SKILL.md`) — Automate Countdown API tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`coupa-automation`** (`skills/coupa-automation/SKILL.md`) — Automate Coupa tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`craftmypdf-automation`** (`skills/craftmypdf-automation/SKILL.md`) — Automate Craftmypdf tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`crowdin-automation`** (`skills/crowdin-automation/SKILL.md`) — Automate Crowdin tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`crustdata-automation`** (`skills/crustdata-automation/SKILL.md`) — Automate Crustdata tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`cults-automation`** (`skills/cults-automation/SKILL.md`) — Automate Cults tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`curated-automation`** (`skills/curated-automation/SKILL.md`) — Automate Curated tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`currents-api-automation`** (`skills/currents-api-automation/SKILL.md`) — Automate Currents API tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`customer.io-automation`** (`skills/customer.io-automation/SKILL.md`) — Automate customer engagement workflows including broadcast triggers, message analytics, segment management, and newsletter tracking through ...
+- **`customgpt-automation`** (`skills/customgpt-automation/SKILL.md`) — Automate Customgpt tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`customjs-automation`** (`skills/customjs-automation/SKILL.md`) — Automate Customjs tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`cutt-ly-automation`** (`skills/cutt-ly-automation/SKILL.md`) — Automate Cutt Ly tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`d2lbrightspace-automation`** (`skills/d2lbrightspace-automation/SKILL.md`) — Automate D2lbrightspace tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`dadata-ru-automation`** (`skills/dadata-ru-automation/SKILL.md`) — Automate Dadata Ru tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`daffy-automation`** (`skills/daffy-automation/SKILL.md`) — Automate Daffy tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`dailybot-automation`** (`skills/dailybot-automation/SKILL.md`) — Automate Dailybot tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`datagma-automation`** (`skills/datagma-automation/SKILL.md`) — Automate Datagma tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`datarobot-automation`** (`skills/datarobot-automation/SKILL.md`) — Automate Datarobot tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`deadline-funnel-automation`** (`skills/deadline-funnel-automation/SKILL.md`) — Automate Deadline Funnel tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`deel-automation`** (`skills/deel-automation/SKILL.md`) — Automate Deel tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`deepgram-automation`** (`skills/deepgram-automation/SKILL.md`) — Automate Deepgram tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`demio-automation`** (`skills/demio-automation/SKILL.md`) — Automate Demio tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`desktime-automation`** (`skills/desktime-automation/SKILL.md`) — Automate Desktime tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`detrack-automation`** (`skills/detrack-automation/SKILL.md`) — Automate Detrack tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`dialmycalls-automation`** (`skills/dialmycalls-automation/SKILL.md`) — Automate Dialmycalls tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`dialpad-automation`** (`skills/dialpad-automation/SKILL.md`) — Automate Dialpad tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`dictionary-api-automation`** (`skills/dictionary-api-automation/SKILL.md`) — Automate Dictionary API tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`diffbot-automation`** (`skills/diffbot-automation/SKILL.md`) — Automate Diffbot tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`digicert-automation`** (`skills/digicert-automation/SKILL.md`) — Automate Digicert tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`digital-ocean-automation`** (`skills/digital-ocean-automation/SKILL.md`) — Automate DigitalOcean tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`discordbot-automation`** (`skills/discordbot-automation/SKILL.md`) — Automate Discordbot tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`dnsfilter-automation`** (`skills/dnsfilter-automation/SKILL.md`) — Automate Dnsfilter tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`dock-certs-automation`** (`skills/dock-certs-automation/SKILL.md`) — Automate Dock Certs tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`docker-hub-automation`** (`skills/docker-hub-automation/SKILL.md`) — Automate Docker Hub operations -- manage organizations, repositories, teams, members, and webhooks via the Composio MCP integration.
+- **`docker_hub-automation`** (`skills/docker_hub-automation/SKILL.md`) — Automate Docker Hub tasks via Rube MCP (Composio): repositories, images, tags, and container registry management. Always search tools first ...
+- **`docmosis-automation`** (`skills/docmosis-automation/SKILL.md`) — Automate Docmosis tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`docnify-automation`** (`skills/docnify-automation/SKILL.md`) — Automate Docnify tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`docsbot-ai-automation`** (`skills/docsbot-ai-automation/SKILL.md`) — Automate Docsbot AI tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`docsumo-automation`** (`skills/docsumo-automation/SKILL.md`) — Automate Docsumo tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`docugenerate-automation`** (`skills/docugenerate-automation/SKILL.md`) — Automate Docugenerate tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`documenso-automation`** (`skills/documenso-automation/SKILL.md`) — Automate Documenso tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`documint-automation`** (`skills/documint-automation/SKILL.md`) — Automate Documint tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`docupilot-automation`** (`skills/docupilot-automation/SKILL.md`) — Automate Docupilot tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`docupost-automation`** (`skills/docupost-automation/SKILL.md`) — Automate Docupost tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`docuseal-automation`** (`skills/docuseal-automation/SKILL.md`) — Automate Docuseal tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`doppler-marketing-automation-automation`** (`skills/doppler-marketing-automation-automation/SKILL.md`) — Automate Doppler Marketing Automation tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`doppler-secretops-automation`** (`skills/doppler-secretops-automation/SKILL.md`) — Automate Doppler Secretops tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`dotsimple-automation`** (`skills/dotsimple-automation/SKILL.md`) — Automate Dotsimple tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`dovetail-automation`** (`skills/dovetail-automation/SKILL.md`) — Automate Dovetail tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`dpd2-automation`** (`skills/dpd2-automation/SKILL.md`) — Automate Dpd2 tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`draftable-automation`** (`skills/draftable-automation/SKILL.md`) — Automate Draftable tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`dreamstudio-automation`** (`skills/dreamstudio-automation/SKILL.md`) — Automate Dreamstudio tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`drip-jobs-automation`** (`skills/drip-jobs-automation/SKILL.md`) — Automate Drip Jobs tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`dripcel-automation`** (`skills/dripcel-automation/SKILL.md`) — Automate Dripcel tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`dromo-automation`** (`skills/dromo-automation/SKILL.md`) — Automate Dromo tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`dropbox-sign-automation`** (`skills/dropbox-sign-automation/SKILL.md`) — Automate Dropbox Sign tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`dropcontact-automation`** (`skills/dropcontact-automation/SKILL.md`) — Automate Dropcontact tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`dungeon-fighter-online-automation`** (`skills/dungeon-fighter-online-automation/SKILL.md`) — Automate Dungeon Fighter Online tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`dynamics-365-automation`** (`skills/dynamics-365-automation/SKILL.md`) — Dynamics 365 Automation: manage CRM contacts, accounts, leads, opportunities, sales orders, invoices, and cases via the Dynamics CRM Web API
+- **`echtpost-automation`** (`skills/echtpost-automation/SKILL.md`) — Automate Echtpost tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`elevenlabs-automation`** (`skills/elevenlabs-automation/SKILL.md`) — Automate ElevenLabs text-to-speech workflows -- generate speech from text, browse and inspect voices, check subscription limits, list models...
+- **`elorus-automation`** (`skills/elorus-automation/SKILL.md`) — Automate Elorus tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`emailable-automation`** (`skills/emailable-automation/SKILL.md`) — Automate Emailable tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`emaillistverify-automation`** (`skills/emaillistverify-automation/SKILL.md`) — Automate Emaillistverify tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`emailoctopus-automation`** (`skills/emailoctopus-automation/SKILL.md`) — Automate Emailoctopus tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`emelia-automation`** (`skills/emelia-automation/SKILL.md`) — Automate Emelia tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`encodian-automation`** (`skills/encodian-automation/SKILL.md`) — Automate Encodian tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`endorsal-automation`** (`skills/endorsal-automation/SKILL.md`) — Automate Endorsal tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`enginemailer-automation`** (`skills/enginemailer-automation/SKILL.md`) — Automate Enginemailer tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`enigma-automation`** (`skills/enigma-automation/SKILL.md`) — Automate Enigma tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`entelligence-automation`** (`skills/entelligence-automation/SKILL.md`) — Automate Entelligence tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`eodhd-apis-automation`** (`skills/eodhd-apis-automation/SKILL.md`) — Automate Eodhd Apis tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`epic-games-automation`** (`skills/epic-games-automation/SKILL.md`) — Automate Epic Games tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`esignatures-io-automation`** (`skills/esignatures-io-automation/SKILL.md`) — Automate Esignatures IO tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`espocrm-automation`** (`skills/espocrm-automation/SKILL.md`) — Automate Espocrm tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`esputnik-automation`** (`skills/esputnik-automation/SKILL.md`) — Automate Esputnik tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`etermin-automation`** (`skills/etermin-automation/SKILL.md`) — Automate Etermin tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`evenium-automation`** (`skills/evenium-automation/SKILL.md`) — Automate Evenium tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`eventbrite-automation`** (`skills/eventbrite-automation/SKILL.md`) — Automate Eventbrite event management, attendee tracking, organization discovery, and category browsing through natural language commands
+- **`eventee-automation`** (`skills/eventee-automation/SKILL.md`) — Automate Eventee tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`eventzilla-automation`** (`skills/eventzilla-automation/SKILL.md`) — Automate Eventzilla tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`everhour-automation`** (`skills/everhour-automation/SKILL.md`) — Automate Everhour tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`eversign-automation`** (`skills/eversign-automation/SKILL.md`) — Automate Eversign tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`exa-automation`** (`skills/exa-automation/SKILL.md`) — Automate Exa tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`excel-automation`** (`skills/excel-automation/SKILL.md`) — Excel Automation: create workbooks, manage worksheets, read/write cell data, and format spreadsheets via Microsoft Excel and Google Sheets i...
+- **`exist-automation`** (`skills/exist-automation/SKILL.md`) — Automate Exist tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`expofp-automation`** (`skills/expofp-automation/SKILL.md`) — Automate Expofp tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`extracta-ai-automation`** (`skills/extracta-ai-automation/SKILL.md`) — Automate Extracta AI tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`facebook-automation`** (`skills/facebook-automation/SKILL.md`) — Automate Facebook Page management including post creation, scheduling, video uploads, Messenger conversations, and audience engagement via C...
+- **`faceup-automation`** (`skills/faceup-automation/SKILL.md`) — Automate Faceup tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`factorial-automation`** (`skills/factorial-automation/SKILL.md`) — Automate Factorial tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`feathery-automation`** (`skills/feathery-automation/SKILL.md`) — Automate Feathery tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`felt-automation`** (`skills/felt-automation/SKILL.md`) — Automate Felt tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`fibery-automation`** (`skills/fibery-automation/SKILL.md`) — Automate Fibery tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`fidel-api-automation`** (`skills/fidel-api-automation/SKILL.md`) — Automate Fidel API tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`files-com-automation`** (`skills/files-com-automation/SKILL.md`) — Automate Files Com tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`fillout-forms-automation`** (`skills/fillout-forms-automation/SKILL.md`) — Automate Fillout tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`fillout_forms-automation`** (`skills/fillout_forms-automation/SKILL.md`) — Automate Fillout tasks via Rube MCP (Composio): forms, submissions, workflows, and form builder. Always search tools first for current schem...
+- **`finage-automation`** (`skills/finage-automation/SKILL.md`) — Automate Finage tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`findymail-automation`** (`skills/findymail-automation/SKILL.md`) — Automate Findymail tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`finerworks-automation`** (`skills/finerworks-automation/SKILL.md`) — Automate Finerworks tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`fingertip-automation`** (`skills/fingertip-automation/SKILL.md`) — Automate Fingertip tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`finmei-automation`** (`skills/finmei-automation/SKILL.md`) — Automate Finmei tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`fireberry-automation`** (`skills/fireberry-automation/SKILL.md`) — Automate Fireberry tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`firecrawl-automation`** (`skills/firecrawl-automation/SKILL.md`) — Automate web crawling and data extraction with Firecrawl -- scrape pages, crawl sites, extract structured data, batch scrape URLs, and map w...
+- **`fireflies-automation`** (`skills/fireflies-automation/SKILL.md`) — Automate Fireflies tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`firmao-automation`** (`skills/firmao-automation/SKILL.md`) — Automate Firmao tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`fitbit-automation`** (`skills/fitbit-automation/SKILL.md`) — Automate Fitbit tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`fixer-automation`** (`skills/fixer-automation/SKILL.md`) — Automate Fixer tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`fixer-io-automation`** (`skills/fixer-io-automation/SKILL.md`) — Automate Fixer IO tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`flexisign-automation`** (`skills/flexisign-automation/SKILL.md`) — Automate Flexisign tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`flowiseai-automation`** (`skills/flowiseai-automation/SKILL.md`) — Automate Flowiseai tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`flutterwave-automation`** (`skills/flutterwave-automation/SKILL.md`) — Automate Flutterwave tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`fluxguard-automation`** (`skills/fluxguard-automation/SKILL.md`) — Automate Fluxguard tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`folk-automation`** (`skills/folk-automation/SKILL.md`) — Automate Folk tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`fomo-automation`** (`skills/fomo-automation/SKILL.md`) — Automate Fomo tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`forcemanager-automation`** (`skills/forcemanager-automation/SKILL.md`) — Automate Forcemanager tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`formbricks-automation`** (`skills/formbricks-automation/SKILL.md`) — Automate Formbricks tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`formcarry-automation`** (`skills/formcarry-automation/SKILL.md`) — Automate Formcarry tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`formdesk-automation`** (`skills/formdesk-automation/SKILL.md`) — Automate Formdesk tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`formsite-automation`** (`skills/formsite-automation/SKILL.md`) — Automate Formsite tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`foursquare-automation`** (`skills/foursquare-automation/SKILL.md`) — Automate Foursquare tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`fraudlabs-pro-automation`** (`skills/fraudlabs-pro-automation/SKILL.md`) — Automate Fraudlabs Pro tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`freshbooks-automation`** (`skills/freshbooks-automation/SKILL.md`) — FreshBooks Automation: manage businesses, projects, time tracking, and billing in FreshBooks cloud accounting
+- **`front-automation`** (`skills/front-automation/SKILL.md`) — Automate Front tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`fullenrich-automation`** (`skills/fullenrich-automation/SKILL.md`) — Automate Fullenrich tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`gagelist-automation`** (`skills/gagelist-automation/SKILL.md`) — Automate Gagelist tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`gamma-automation`** (`skills/gamma-automation/SKILL.md`) — Automate Gamma tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`gan-ai-automation`** (`skills/gan-ai-automation/SKILL.md`) — Automate Gan AI tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`gatherup-automation`** (`skills/gatherup-automation/SKILL.md`) — Automate Gatherup tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`gemini-automation`** (`skills/gemini-automation/SKILL.md`) — Automate Gemini tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`gender-api-automation`** (`skills/gender-api-automation/SKILL.md`) — Automate Gender API tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`genderapi-io-automation`** (`skills/genderapi-io-automation/SKILL.md`) — Automate Genderapi IO tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`genderize-automation`** (`skills/genderize-automation/SKILL.md`) — Automate Genderize tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`geoapify-automation`** (`skills/geoapify-automation/SKILL.md`) — Automate Geoapify tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`geocodio-automation`** (`skills/geocodio-automation/SKILL.md`) — Automate Geocodio tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`geokeo-automation`** (`skills/geokeo-automation/SKILL.md`) — Automate Geokeo tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`getform-automation`** (`skills/getform-automation/SKILL.md`) — Automate Getform tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`gift-up-automation`** (`skills/gift-up-automation/SKILL.md`) — Automate Gift Up tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`gigasheet-automation`** (`skills/gigasheet-automation/SKILL.md`) — Automate Gigasheet tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`giphy-automation`** (`skills/giphy-automation/SKILL.md`) — Automate Giphy tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`gist-automation`** (`skills/gist-automation/SKILL.md`) — Automate Gist tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`givebutter-automation`** (`skills/givebutter-automation/SKILL.md`) — Automate Givebutter tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`gladia-automation`** (`skills/gladia-automation/SKILL.md`) — Automate Gladia tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`gleap-automation`** (`skills/gleap-automation/SKILL.md`) — Automate Gleap tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`globalping-automation`** (`skills/globalping-automation/SKILL.md`) — Automate Globalping tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`go-to-webinar-automation`** (`skills/go-to-webinar-automation/SKILL.md`) — Automate GoToWebinar tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`godial-automation`** (`skills/godial-automation/SKILL.md`) — Automate Godial tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`gong-automation`** (`skills/gong-automation/SKILL.md`) — Automate Gong conversation intelligence -- retrieve call recordings, transcripts, detailed analytics, speaker stats, and workspace data -- u...
+- **`goodbits-automation`** (`skills/goodbits-automation/SKILL.md`) — Automate Goodbits tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`goody-automation`** (`skills/goody-automation/SKILL.md`) — Automate Goody tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`google-address-validation-automation`** (`skills/google-address-validation-automation/SKILL.md`) — Automate Google Address Validation tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`google-admin-automation`** (`skills/google-admin-automation/SKILL.md`) — Automate Google Workspace Admin tasks via Rube MCP (Composio): manage users, groups, memberships, suspend accounts, create users, add aliase...
+- **`google-classroom-automation`** (`skills/google-classroom-automation/SKILL.md`) — Automate Google Classroom tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`google-cloud-vision-automation`** (`skills/google-cloud-vision-automation/SKILL.md`) — Automate Google Cloud Vision tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`google-maps-automation`** (`skills/google-maps-automation/SKILL.md`) — Automate Google Maps tasks via Rube MCP (Composio): geocode addresses, search places, get directions, compute route matrices, reverse geocod...
+- **`google-search-console-automation`** (`skills/google-search-console-automation/SKILL.md`) — Automate Google Search Console tasks via Rube MCP (Composio): query search analytics, list sites, inspect URLs, submit sitemaps, monitor sea...
+- **`google_admin-automation`** (`skills/google_admin-automation/SKILL.md`) — Automate Google Admin tasks via Rube MCP (Composio): user management, org units, groups, and domain administration. Always search tools firs...
+- **`google_classroom-automation`** (`skills/google_classroom-automation/SKILL.md`) — Automate Google Classroom tasks via Rube MCP (Composio): course management, assignments, student rosters, and announcements. Always search t...
+- **`google_maps-automation`** (`skills/google_maps-automation/SKILL.md`) — Automate Google Maps tasks via Rube MCP (Composio): geocoding, directions, place search, and distance calculations. Always search tools firs...
+- **`google_search_console-automation`** (`skills/google_search_console-automation/SKILL.md`) — Automate Google Search Console tasks via Rube MCP (Composio): search performance, URL inspection, sitemaps, and indexing status. Always sear...
+- **`googleads-automation`** (`skills/googleads-automation/SKILL.md`) — Automate Google Ads analytics tasks via Rube MCP (Composio): list Google Ads links, run GA4 reports, check compatibility, list properties an...
+- **`googlebigquery-automation`** (`skills/googlebigquery-automation/SKILL.md`) — Automate Google BigQuery tasks via Rube MCP (Composio): run SQL queries, explore datasets and metadata, execute MBQL queries via Metabase in...
+- **`googlecalendar-automation`** (`skills/googlecalendar-automation/SKILL.md`) — Automate Google Calendar tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`googledocs-automation`** (`skills/googledocs-automation/SKILL.md`) — Automate Google Docs tasks via Rube MCP (Composio): create, edit, search, export, copy, and update documents. Always search tools first for ...
+- **`googledrive-automation`** (`skills/googledrive-automation/SKILL.md`) — Automate Google Drive tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`googlemeet-automation`** (`skills/googlemeet-automation/SKILL.md`) — Automate Google Meet tasks via Rube MCP (Composio): create Meet spaces, schedule video conferences via Calendar events, manage meeting acces...
+- **`googlephotos-automation`** (`skills/googlephotos-automation/SKILL.md`) — Automate Google Photos tasks via Rube MCP (Composio): upload media, manage albums, search photos, batch add items, create and update albums....
+- **`googleslides-automation`** (`skills/googleslides-automation/SKILL.md`) — Automate Google Slides tasks via Rube MCP (Composio): create presentations, add slides from Markdown, batch update, copy from templates, get...
+- **`googlesuper-automation`** (`skills/googlesuper-automation/SKILL.md`) — Automate Google Super tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`googletasks-automation`** (`skills/googletasks-automation/SKILL.md`) — Automate Google Tasks via Rube MCP (Composio): create, list, update, delete, move, and bulk-insert tasks and task lists. Always search tools...
+- **`gorgias-automation`** (`skills/gorgias-automation/SKILL.md`) — Automate e-commerce customer support workflows in Gorgias -- manage tickets, customers, tags, and teams through natural language commands.
+- **`gosquared-automation`** (`skills/gosquared-automation/SKILL.md`) — Automate Gosquared tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`grafbase-automation`** (`skills/grafbase-automation/SKILL.md`) — Automate Grafbase tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`graphhopper-automation`** (`skills/graphhopper-automation/SKILL.md`) — Automate Graphhopper tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`griptape-automation`** (`skills/griptape-automation/SKILL.md`) — Automate Griptape tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`grist-automation`** (`skills/grist-automation/SKILL.md`) — Automate Grist tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`groqcloud-automation`** (`skills/groqcloud-automation/SKILL.md`) — Automate AI inference, chat completions, audio translation, and TTS voice management through GroqCloud's high-performance API via Composio
+- **`gumroad-automation`** (`skills/gumroad-automation/SKILL.md`) — Automate Gumroad product management, sales tracking, license verification, and webhook subscriptions using natural language through the Comp...
+- **`habitica-automation`** (`skills/habitica-automation/SKILL.md`) — Automate Habitica tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`hackernews-automation`** (`skills/hackernews-automation/SKILL.md`) — Automate Hackernews tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`happy-scribe-automation`** (`skills/happy-scribe-automation/SKILL.md`) — Automate Happy Scribe tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`harvest-automation`** (`skills/harvest-automation/SKILL.md`) — Automate time tracking, project management, and invoicing workflows in Harvest -- log hours, manage projects, clients, and tasks through nat...
+- **`hashnode-automation`** (`skills/hashnode-automation/SKILL.md`) — Automate Hashnode tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`helcim-automation`** (`skills/helcim-automation/SKILL.md`) — Automate Helcim tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`helloleads-automation`** (`skills/helloleads-automation/SKILL.md`) — Automate Helloleads tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`helpwise-automation`** (`skills/helpwise-automation/SKILL.md`) — Automate Helpwise tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`here-automation`** (`skills/here-automation/SKILL.md`) — Automate Here tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`heygen-automation`** (`skills/heygen-automation/SKILL.md`) — Automate AI video generation, avatar browsing, template-based video creation, and video status tracking through HeyGen's platform via Compos...
+- **`heyreach-automation`** (`skills/heyreach-automation/SKILL.md`) — Automate Heyreach tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`heyzine-automation`** (`skills/heyzine-automation/SKILL.md`) — Automate Heyzine tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`highergov-automation`** (`skills/highergov-automation/SKILL.md`) — Automate Highergov tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`highlevel-automation`** (`skills/highlevel-automation/SKILL.md`) — Automate Highlevel tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`honeybadger-automation`** (`skills/honeybadger-automation/SKILL.md`) — Automate Honeybadger tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`honeyhive-automation`** (`skills/honeyhive-automation/SKILL.md`) — Automate Honeyhive tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`hookdeck-automation`** (`skills/hookdeck-automation/SKILL.md`) — Automate Hookdeck tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`hotspotsystem-automation`** (`skills/hotspotsystem-automation/SKILL.md`) — Automate Hotspotsystem tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`html-to-image-automation`** (`skills/html-to-image-automation/SKILL.md`) — Automate Html To Image tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`humanitix-automation`** (`skills/humanitix-automation/SKILL.md`) — Automate Humanitix tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`humanloop-automation`** (`skills/humanloop-automation/SKILL.md`) — Automate Humanloop tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`hunter-automation`** (`skills/hunter-automation/SKILL.md`) — Automate Hunter.io email intelligence -- search domains for email addresses, find specific contacts, verify email deliverability, manage lea...
+- **`hypeauditor-automation`** (`skills/hypeauditor-automation/SKILL.md`) — Automate Hypeauditor tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`hyperbrowser-automation`** (`skills/hyperbrowser-automation/SKILL.md`) — Automate Hyperbrowser tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`hyperise-automation`** (`skills/hyperise-automation/SKILL.md`) — Automate Hyperise tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`hystruct-automation`** (`skills/hystruct-automation/SKILL.md`) — Automate Hystruct tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`icims-talent-cloud-automation`** (`skills/icims-talent-cloud-automation/SKILL.md`) — Automate Icims Talent Cloud tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`icypeas-automation`** (`skills/icypeas-automation/SKILL.md`) — Automate Icypeas tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`idea-scale-automation`** (`skills/idea-scale-automation/SKILL.md`) — Automate Idea Scale tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`identitycheck-automation`** (`skills/identitycheck-automation/SKILL.md`) — Automate Identitycheck tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`ignisign-automation`** (`skills/ignisign-automation/SKILL.md`) — Automate Ignisign tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`imagekit-io-automation`** (`skills/imagekit-io-automation/SKILL.md`) — Automate Imagekit IO tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`imgbb-automation`** (`skills/imgbb-automation/SKILL.md`) — Automate Imgbb tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`imgix-automation`** (`skills/imgix-automation/SKILL.md`) — Automate Imgix tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`influxdb-cloud-automation`** (`skills/influxdb-cloud-automation/SKILL.md`) — Automate Influxdb Cloud tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`insighto-ai-automation`** (`skills/insighto-ai-automation/SKILL.md`) — Automate Insighto AI tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`instacart-automation`** (`skills/instacart-automation/SKILL.md`) — Automate Instacart tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`instantly-automation`** (`skills/instantly-automation/SKILL.md`) — Automate Instantly cold email outreach -- manage campaigns, sending accounts, lead lists, bulk lead imports, and campaign analytics -- using...
+- **`intelliprint-automation`** (`skills/intelliprint-automation/SKILL.md`) — Automate Intelliprint tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`interzoid-automation`** (`skills/interzoid-automation/SKILL.md`) — Automate Interzoid tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`ip2location-automation`** (`skills/ip2location-automation/SKILL.md`) — Automate Ip2location tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`ip2location-io-automation`** (`skills/ip2location-io-automation/SKILL.md`) — Automate Ip2location IO tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`ip2proxy-automation`** (`skills/ip2proxy-automation/SKILL.md`) — Automate Ip2proxy tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`ip2whois-automation`** (`skills/ip2whois-automation/SKILL.md`) — Automate Ip2whois tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`ipdata-co-automation`** (`skills/ipdata-co-automation/SKILL.md`) — Automate Ipdata co tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`ipinfo-io-automation`** (`skills/ipinfo-io-automation/SKILL.md`) — Automate Ipinfo IO tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`iqair-airvisual-automation`** (`skills/iqair-airvisual-automation/SKILL.md`) — Automate Iqair Airvisual tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`jigsawstack-automation`** (`skills/jigsawstack-automation/SKILL.md`) — Automate Jigsawstack tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`jobnimbus-automation`** (`skills/jobnimbus-automation/SKILL.md`) — Automate Jobnimbus tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`jotform-automation`** (`skills/jotform-automation/SKILL.md`) — Automate Jotform form listing, user management, activity history, folder organization, and plan inspection through natural language commands
+- **`jumpcloud-automation`** (`skills/jumpcloud-automation/SKILL.md`) — Automate Jumpcloud tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`junglescout-automation`** (`skills/junglescout-automation/SKILL.md`) — Automate Junglescout tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`kadoa-automation`** (`skills/kadoa-automation/SKILL.md`) — Automate Kadoa tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`kaggle-automation`** (`skills/kaggle-automation/SKILL.md`) — Automate Kaggle tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`kaleido-automation`** (`skills/kaleido-automation/SKILL.md`) — Automate Kaleido tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`keap-automation`** (`skills/keap-automation/SKILL.md`) — Automate Keap tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`keen-io-automation`** (`skills/keen-io-automation/SKILL.md`) — Automate Keen IO tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`kickbox-automation`** (`skills/kickbox-automation/SKILL.md`) — Automate Kickbox tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`kit-automation`** (`skills/kit-automation/SKILL.md`) — Automate Kit tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`klipfolio-automation`** (`skills/klipfolio-automation/SKILL.md`) — Automate Klipfolio tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`ko-fi-automation`** (`skills/ko-fi-automation/SKILL.md`) — Automate Ko Fi tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`kommo-automation`** (`skills/kommo-automation/SKILL.md`) — Automate Kommo CRM operations -- manage leads, pipelines, pipeline stages, tasks, and custom fields -- using natural language through the Co...
+- **`kontent-ai-automation`** (`skills/kontent-ai-automation/SKILL.md`) — Automate Kontent AI tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`kraken-io-automation`** (`skills/kraken-io-automation/SKILL.md`) — Automate Kraken IO tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`l2s-automation`** (`skills/l2s-automation/SKILL.md`) — Automate L2s tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`labs64-netlicensing-automation`** (`skills/labs64-netlicensing-automation/SKILL.md`) — Automate Labs64 Netlicensing tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`landbot-automation`** (`skills/landbot-automation/SKILL.md`) — Automate Landbot tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`langbase-automation`** (`skills/langbase-automation/SKILL.md`) — Automate Langbase tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`lastpass-automation`** (`skills/lastpass-automation/SKILL.md`) — Automate Lastpass tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`launch_darkly-automation`** (`skills/launch_darkly-automation/SKILL.md`) — Automate LaunchDarkly tasks via Rube MCP (Composio): feature flags, environments, segments, and rollout management. Always search tools firs...
+- **`launchdarkly-automation`** (`skills/launchdarkly-automation/SKILL.md`) — Automate LaunchDarkly feature flag management -- list projects and environments, create and delete trigger workflows, and track code referen...
+- **`leadfeeder-automation`** (`skills/leadfeeder-automation/SKILL.md`) — Automate Leadfeeder tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`leadoku-automation`** (`skills/leadoku-automation/SKILL.md`) — Automate Leadoku tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`leiga-automation`** (`skills/leiga-automation/SKILL.md`) — Automate Leiga tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`lemlist-automation`** (`skills/lemlist-automation/SKILL.md`) — Automate Lemlist multichannel outreach -- manage campaigns, enroll leads, add personalization variables, export campaign data, and handle un...
+- **`lemon-squeezy-automation`** (`skills/lemon-squeezy-automation/SKILL.md`) — Automate Lemon Squeezy store management -- products, orders, subscriptions, customers, discounts, and checkout tracking -- using natural lan...
+- **`lemon_squeezy-automation`** (`skills/lemon_squeezy-automation/SKILL.md`) — Automate Lemon Squeezy tasks via Rube MCP (Composio): products, orders, subscriptions, checkouts, and digital sales. Always search tools fir...
+- **`lessonspace-automation`** (`skills/lessonspace-automation/SKILL.md`) — Automate Lessonspace tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`lever-automation`** (`skills/lever-automation/SKILL.md`) — Automate recruiting workflows in Lever ATS -- manage opportunities, job postings, requisitions, pipeline stages, and candidate tags through ...
+- **`lever-sandbox-automation`** (`skills/lever-sandbox-automation/SKILL.md`) — Automate Lever Sandbox tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`leverly-automation`** (`skills/leverly-automation/SKILL.md`) — Automate Leverly tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`lexoffice-automation`** (`skills/lexoffice-automation/SKILL.md`) — Automate Lexoffice tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`linguapop-automation`** (`skills/linguapop-automation/SKILL.md`) — Automate Linguapop tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`linkhut-automation`** (`skills/linkhut-automation/SKILL.md`) — Automate Linkhut tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`linkup-automation`** (`skills/linkup-automation/SKILL.md`) — Automate Linkup tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`listclean-automation`** (`skills/listclean-automation/SKILL.md`) — Automate Listclean tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`listennotes-automation`** (`skills/listennotes-automation/SKILL.md`) — Automate Listennotes tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`livesession-automation`** (`skills/livesession-automation/SKILL.md`) — Automate Livesession tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`lmnt-automation`** (`skills/lmnt-automation/SKILL.md`) — Automate Lmnt tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`lodgify-automation`** (`skills/lodgify-automation/SKILL.md`) — Automate Lodgify tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`logo-dev-automation`** (`skills/logo-dev-automation/SKILL.md`) — Automate Logo Dev tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`loomio-automation`** (`skills/loomio-automation/SKILL.md`) — Automate Loomio tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`loyverse-automation`** (`skills/loyverse-automation/SKILL.md`) — Automate Loyverse tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`magnetic-automation`** (`skills/magnetic-automation/SKILL.md`) — Automate Magnetic tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`mailbluster-automation`** (`skills/mailbluster-automation/SKILL.md`) — Automate Mailbluster tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`mailboxlayer-automation`** (`skills/mailboxlayer-automation/SKILL.md`) — Automate Mailboxlayer tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`mailcheck-automation`** (`skills/mailcheck-automation/SKILL.md`) — Automate Mailcheck tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`mailcoach-automation`** (`skills/mailcoach-automation/SKILL.md`) — Automate Mailcoach tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`mailerlite-automation`** (`skills/mailerlite-automation/SKILL.md`) — Automate email marketing workflows including subscriber management, campaign analytics, group segmentation, and account monitoring through M...
+- **`mailersend-automation`** (`skills/mailersend-automation/SKILL.md`) — Automate Mailersend tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`mails-so-automation`** (`skills/mails-so-automation/SKILL.md`) — Automate Mails So tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`mailsoftly-automation`** (`skills/mailsoftly-automation/SKILL.md`) — Automate Mailsoftly tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`maintainx-automation`** (`skills/maintainx-automation/SKILL.md`) — Automate Maintainx tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`many-chat-automation`** (`skills/many-chat-automation/SKILL.md`) — Automate ManyChat tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`many_chat-automation`** (`skills/many_chat-automation/SKILL.md`) — Automate ManyChat tasks via Rube MCP (Composio): chatbot flows, subscribers, broadcasts, and messenger automation. Always search tools first...
+- **`mapbox-automation`** (`skills/mapbox-automation/SKILL.md`) — Automate Mapbox tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`mapulus-automation`** (`skills/mapulus-automation/SKILL.md`) — Automate Mapulus tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`mboum-automation`** (`skills/mboum-automation/SKILL.md`) — Automate Mboum tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`melo-automation`** (`skills/melo-automation/SKILL.md`) — Automate Melo tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`mem-automation`** (`skills/mem-automation/SKILL.md`) — Automate Mem tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`mem0-automation`** (`skills/mem0-automation/SKILL.md`) — Automate Mem0 tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`memberspot-automation`** (`skills/memberspot-automation/SKILL.md`) — Automate Memberspot tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`memberstack-automation`** (`skills/memberstack-automation/SKILL.md`) — Automate Memberstack tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`membervault-automation`** (`skills/membervault-automation/SKILL.md`) — Automate Membervault tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`metaads-automation`** (`skills/metaads-automation/SKILL.md`) — Automate Metaads tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`metaphor-automation`** (`skills/metaphor-automation/SKILL.md`) — Automate Metaphor tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`mezmo-automation`** (`skills/mezmo-automation/SKILL.md`) — Automate Mezmo tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`microsoft-clarity-automation`** (`skills/microsoft-clarity-automation/SKILL.md`) — Automate user behavior analytics with Microsoft Clarity -- export heatmap data, session metrics, and engagement analytics segmented by brows...
+- **`microsoft-tenant-automation`** (`skills/microsoft-tenant-automation/SKILL.md`) — Automate Microsoft Tenant tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`microsoft_clarity-automation`** (`skills/microsoft_clarity-automation/SKILL.md`) — Automate Microsoft Clarity tasks via Rube MCP (Composio): session recordings, heatmaps, and user behavior analytics. Always search tools fir...
+- **`minerstat-automation`** (`skills/minerstat-automation/SKILL.md`) — Automate Minerstat tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`missive-automation`** (`skills/missive-automation/SKILL.md`) — Automate Missive tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`mistral-ai-automation`** (`skills/mistral-ai-automation/SKILL.md`) — Automate Mistral AI operations -- manage files and libraries, upload documents for fine-tuning, batch processing, and OCR, track fine-tuning...
+- **`mistral_ai-automation`** (`skills/mistral_ai-automation/SKILL.md`) — Automate Mistral AI tasks via Rube MCP (Composio): completions, embeddings, fine-tuning, and model management. Always search tools first for...
+- **`mocean-automation`** (`skills/mocean-automation/SKILL.md`) — Automate Mocean tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`moco-automation`** (`skills/moco-automation/SKILL.md`) — Automate Moco tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`modelry-automation`** (`skills/modelry-automation/SKILL.md`) — Automate Modelry tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`moneybird-automation`** (`skills/moneybird-automation/SKILL.md`) — Automate Moneybird tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`moonclerk-automation`** (`skills/moonclerk-automation/SKILL.md`) — Automate Moonclerk tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`moosend-automation`** (`skills/moosend-automation/SKILL.md`) — Automate Moosend tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`mopinion-automation`** (`skills/mopinion-automation/SKILL.md`) — Automate Mopinion tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`more-trees-automation`** (`skills/more-trees-automation/SKILL.md`) — Automate More Trees tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`moxie-automation`** (`skills/moxie-automation/SKILL.md`) — Automate Moxie tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`moz-automation`** (`skills/moz-automation/SKILL.md`) — Automate Moz tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`msg91-automation`** (`skills/msg91-automation/SKILL.md`) — Automate Msg91 tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`mural-automation`** (`skills/mural-automation/SKILL.md`) — Automate Mural tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`mx-technologies-automation`** (`skills/mx-technologies-automation/SKILL.md`) — Automate MX Technologies tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`mx-toolbox-automation`** (`skills/mx-toolbox-automation/SKILL.md`) — Automate Mx Toolbox tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`nango-automation`** (`skills/nango-automation/SKILL.md`) — Automate Nango tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`nano-nets-automation`** (`skills/nano-nets-automation/SKILL.md`) — Automate Nano Nets tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`nasa-automation`** (`skills/nasa-automation/SKILL.md`) — Automate Nasa tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`nasdaq-automation`** (`skills/nasdaq-automation/SKILL.md`) — Automate Nasdaq tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`ncscale-automation`** (`skills/ncscale-automation/SKILL.md`) — Automate Ncscale tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`needle-automation`** (`skills/needle-automation/SKILL.md`) — Automate Needle tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`neon-automation`** (`skills/neon-automation/SKILL.md`) — Automate Neon serverless Postgres operations -- manage projects, branches, databases, roles, and connection URIs via the Composio MCP integr...
+- **`netmiko-ssh-automation`** (`skills/netmiko-ssh-automation/SKILL.md`) — Safe Python Netmiko patterns for read-only collection, bounded batch SSH, TextFSM parsing, guarded config changes, timeouts, and network aut...
+- **`netsuite-automation`** (`skills/netsuite-automation/SKILL.md`) — NetSuite Automation: manage customers, sales orders, invoices, inventory, and records via Oracle NetSuite ERP with SuiteQL queries
+- **`neuronwriter-automation`** (`skills/neuronwriter-automation/SKILL.md`) — Automate Neuronwriter tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`neutrino-automation`** (`skills/neutrino-automation/SKILL.md`) — Automate Neutrino tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`neverbounce-automation`** (`skills/neverbounce-automation/SKILL.md`) — Automate Neverbounce tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`new-relic-automation`** (`skills/new-relic-automation/SKILL.md`) — Automate New Relic observability workflows -- manage alert policies, notification channels, alert conditions, and monitor applications and b...
+- **`new_relic-automation`** (`skills/new_relic-automation/SKILL.md`) — Automate New Relic tasks via Rube MCP (Composio): APM, alerts, dashboards, NRQL queries, and infrastructure monitoring. Always search tools ...
+- **`news-api-automation`** (`skills/news-api-automation/SKILL.md`) — Automate News API tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`nextdns-automation`** (`skills/nextdns-automation/SKILL.md`) — Automate Nextdns tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`ngrok-automation`** (`skills/ngrok-automation/SKILL.md`) — Automate Ngrok tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`ninox-automation`** (`skills/ninox-automation/SKILL.md`) — Automate Ninox tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`nocrm-io-automation`** (`skills/nocrm-io-automation/SKILL.md`) — Automate Nocrm IO tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`npm-automation`** (`skills/npm-automation/SKILL.md`) — Automate NPM tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`ocr-web-service-automation`** (`skills/ocr-web-service-automation/SKILL.md`) — Automate OCR Web Service tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`ocrspace-automation`** (`skills/ocrspace-automation/SKILL.md`) — Automate Ocrspace tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`omnisend-automation`** (`skills/omnisend-automation/SKILL.md`) — Automate ecommerce marketing workflows including contact management, bulk operations, and subscriber segmentation through Omnisend via Compo...
+- **`oncehub-automation`** (`skills/oncehub-automation/SKILL.md`) — Automate Oncehub tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`onedesk-automation`** (`skills/onedesk-automation/SKILL.md`) — Automate Onedesk tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`onepage-automation`** (`skills/onepage-automation/SKILL.md`) — Automate Onepage tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`onesignal-rest-api-automation`** (`skills/onesignal-rest-api-automation/SKILL.md`) — Automate OneSignal tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`onesignal-user-auth-automation`** (`skills/onesignal-user-auth-automation/SKILL.md`) — Automate Onesignal User Auth tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`onesignal_rest_api-automation`** (`skills/onesignal_rest_api-automation/SKILL.md`) — Automate OneSignal tasks via Rube MCP (Composio): push notifications, segments, templates, and messaging. Always search tools first for curr...
+- **`open-sea-automation`** (`skills/open-sea-automation/SKILL.md`) — Automate Open Sea tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`openai-automation`** (`skills/openai-automation/SKILL.md`) — Automate OpenAI API operations -- generate responses with multimodal and structured output support, create embeddings, generate images, and ...
+- **`opencage-automation`** (`skills/opencage-automation/SKILL.md`) — Automate Opencage tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`opengraph-io-automation`** (`skills/opengraph-io-automation/SKILL.md`) — Automate Opengraph IO tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`openperplex-automation`** (`skills/openperplex-automation/SKILL.md`) — Automate Openperplex tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`openrouter-automation`** (`skills/openrouter-automation/SKILL.md`) — Automate Openrouter tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`openweather-api-automation`** (`skills/openweather-api-automation/SKILL.md`) — Automate Openweather API tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`optimoroute-automation`** (`skills/optimoroute-automation/SKILL.md`) — Automate Optimoroute tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`owl-protocol-automation`** (`skills/owl-protocol-automation/SKILL.md`) — Automate Owl Protocol tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`page-x-automation`** (`skills/page-x-automation/SKILL.md`) — Automate Page X tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`pandadoc-automation`** (`skills/pandadoc-automation/SKILL.md`) — Automate document workflows with PandaDoc -- create documents from files, manage contacts, organize folders, set up webhooks, create templat...
+- **`paradym-automation`** (`skills/paradym-automation/SKILL.md`) — Automate Paradym tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`parallel-automation`** (`skills/parallel-automation/SKILL.md`) — Automate Parallel tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`parma-automation`** (`skills/parma-automation/SKILL.md`) — Automate Parma tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`parsehub-automation`** (`skills/parsehub-automation/SKILL.md`) — Automate Parsehub tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`parsera-automation`** (`skills/parsera-automation/SKILL.md`) — Automate Parsera tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`parseur-automation`** (`skills/parseur-automation/SKILL.md`) — Automate Parseur tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`passcreator-automation`** (`skills/passcreator-automation/SKILL.md`) — Automate Passcreator tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`passslot-automation`** (`skills/passslot-automation/SKILL.md`) — Automate Passslot tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`payhip-automation`** (`skills/payhip-automation/SKILL.md`) — Automate Payhip tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`pdf-api-io-automation`** (`skills/pdf-api-io-automation/SKILL.md`) — Automate PDF API IO tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`pdf-co-automation`** (`skills/pdf-co-automation/SKILL.md`) — Automate PDF co tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`pdf4me-automation`** (`skills/pdf4me-automation/SKILL.md`) — Automate Pdf4me tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`pdfless-automation`** (`skills/pdfless-automation/SKILL.md`) — Automate Pdfless tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`pdfmonkey-automation`** (`skills/pdfmonkey-automation/SKILL.md`) — Automate Pdfmonkey tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`peopledatalabs-automation`** (`skills/peopledatalabs-automation/SKILL.md`) — Automate Peopledatalabs tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`perigon-automation`** (`skills/perigon-automation/SKILL.md`) — Automate Perigon tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`perplexityai-automation`** (`skills/perplexityai-automation/SKILL.md`) — Automate Perplexityai tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`persistiq-automation`** (`skills/persistiq-automation/SKILL.md`) — Automate Persistiq tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`pexels-automation`** (`skills/pexels-automation/SKILL.md`) — Automate Pexels tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`phantombuster-automation`** (`skills/phantombuster-automation/SKILL.md`) — Automate lead generation, web scraping, and social media data extraction workflows through PhantomBuster's cloud platform via Composio
+- **`piggy-automation`** (`skills/piggy-automation/SKILL.md`) — Automate Piggy tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`piloterr-automation`** (`skills/piloterr-automation/SKILL.md`) — Automate Piloterr tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`pilvio-automation`** (`skills/pilvio-automation/SKILL.md`) — Automate Pilvio tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`pingdom-automation`** (`skills/pingdom-automation/SKILL.md`) — Automate Pingdom tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`pipeline-crm-automation`** (`skills/pipeline-crm-automation/SKILL.md`) — Automate Pipeline CRM tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`placekey-automation`** (`skills/placekey-automation/SKILL.md`) — Automate Placekey tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`placid-automation`** (`skills/placid-automation/SKILL.md`) — Automate Placid tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`plain-automation`** (`skills/plain-automation/SKILL.md`) — Automate Plain tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`plasmic-automation`** (`skills/plasmic-automation/SKILL.md`) — Automate Plasmic tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`platerecognizer-automation`** (`skills/platerecognizer-automation/SKILL.md`) — Automate Platerecognizer tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`plisio-automation`** (`skills/plisio-automation/SKILL.md`) — Automate Plisio tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`polygon-automation`** (`skills/polygon-automation/SKILL.md`) — Automate Polygon tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`polygon-io-automation`** (`skills/polygon-io-automation/SKILL.md`) — Automate Polygon IO tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`poptin-automation`** (`skills/poptin-automation/SKILL.md`) — Automate Poptin tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`postgrid-automation`** (`skills/postgrid-automation/SKILL.md`) — Automate Postgrid tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`postgrid-verify-automation`** (`skills/postgrid-verify-automation/SKILL.md`) — Automate Postgrid Verify tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`precoro-automation`** (`skills/precoro-automation/SKILL.md`) — Automate Precoro tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`prerender-automation`** (`skills/prerender-automation/SKILL.md`) — Automate Prerender tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`printautopilot-automation`** (`skills/printautopilot-automation/SKILL.md`) — Automate Printautopilot tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`prisma-automation`** (`skills/prisma-automation/SKILL.md`) — Automate Prisma tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`prismic-automation`** (`skills/prismic-automation/SKILL.md`) — Automate headless CMS operations in Prismic -- query documents, search content, retrieve custom types, and manage repository refs through th...
+- **`process-street-automation`** (`skills/process-street-automation/SKILL.md`) — Automate Process Street tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`procfu-automation`** (`skills/procfu-automation/SKILL.md`) — Automate Procfu tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`productboard-automation`** (`skills/productboard-automation/SKILL.md`) — Automate product management workflows in Productboard -- manage features, notes, objectives, components, and releases through natural langua...
+- **`productlane-automation`** (`skills/productlane-automation/SKILL.md`) — Automate Productlane tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`project-bubble-automation`** (`skills/project-bubble-automation/SKILL.md`) — Automate Project Bubble tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`proofly-automation`** (`skills/proofly-automation/SKILL.md`) — Automate Proofly tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`proxiedmail-automation`** (`skills/proxiedmail-automation/SKILL.md`) — Automate Proxiedmail tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`pushbullet-automation`** (`skills/pushbullet-automation/SKILL.md`) — Automate Pushbullet tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`pushover-automation`** (`skills/pushover-automation/SKILL.md`) — Automate Pushover tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`quaderno-automation`** (`skills/quaderno-automation/SKILL.md`) — Automate Quaderno tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`qualaroo-automation`** (`skills/qualaroo-automation/SKILL.md`) — Automate Qualaroo tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`quickbooks-automation`** (`skills/quickbooks-automation/SKILL.md`) — QuickBooks Automation: manage invoices, customers, accounts, and payments in QuickBooks Online for streamlined bookkeeping
+- **`radar-automation`** (`skills/radar-automation/SKILL.md`) — Automate Radar tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`rafflys-automation`** (`skills/rafflys-automation/SKILL.md`) — Automate Rafflys tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`ragic-automation`** (`skills/ragic-automation/SKILL.md`) — Automate Ragic tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`raisely-automation`** (`skills/raisely-automation/SKILL.md`) — Automate Raisely tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`ramp-automation`** (`skills/ramp-automation/SKILL.md`) — Ramp Automation: manage corporate card transactions, reimbursements, users, and expense tracking via the Ramp platform
+- **`ravenseotools-automation`** (`skills/ravenseotools-automation/SKILL.md`) — Automate Ravenseotools tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`re-amaze-automation`** (`skills/re-amaze-automation/SKILL.md`) — Automate Re Amaze tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`realphonevalidation-automation`** (`skills/realphonevalidation-automation/SKILL.md`) — Automate Realphonevalidation tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`recallai-automation`** (`skills/recallai-automation/SKILL.md`) — Automate Recallai tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`recruitee-automation`** (`skills/recruitee-automation/SKILL.md`) — Automate Recruitee tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`refiner-automation`** (`skills/refiner-automation/SKILL.md`) — Automate Refiner tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`remarkety-automation`** (`skills/remarkety-automation/SKILL.md`) — Automate Remarkety tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`remote-retrieval-automation`** (`skills/remote-retrieval-automation/SKILL.md`) — Automate Remote Retrieval tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`remove-bg-automation`** (`skills/remove-bg-automation/SKILL.md`) — Automate Remove Bg tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`renderform-automation`** (`skills/renderform-automation/SKILL.md`) — Automate Renderform tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`repairshopr-automation`** (`skills/repairshopr-automation/SKILL.md`) — Automate Repairshopr tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`replicate-automation`** (`skills/replicate-automation/SKILL.md`) — Automate Replicate AI model operations -- run predictions, upload files, inspect model schemas, list versions, and manage prediction history...
+- **`reply-automation`** (`skills/reply-automation/SKILL.md`) — Automate Reply tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`reply-io-automation`** (`skills/reply-io-automation/SKILL.md`) — Automate Reply IO tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`resend-automation`** (`skills/resend-automation/SKILL.md`) — Automate Resend tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`respond-io-automation`** (`skills/respond-io-automation/SKILL.md`) — Automate Respond IO tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`retailed-automation`** (`skills/retailed-automation/SKILL.md`) — Automate Retailed tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`retellai-automation`** (`skills/retellai-automation/SKILL.md`) — Automate Retellai tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`retently-automation`** (`skills/retently-automation/SKILL.md`) — Automate Retently tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`rev-ai-automation`** (`skills/rev-ai-automation/SKILL.md`) — Automate Rev AI tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`revolt-automation`** (`skills/revolt-automation/SKILL.md`) — Automate Revolt tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`ring_central-automation`** (`skills/ring_central-automation/SKILL.md`) — Automate RingCentral tasks via Rube MCP (Composio): calls, messages, meetings, and unified communications. Always search tools first for cur...
+- **`ringcentral-automation`** (`skills/ringcentral-automation/SKILL.md`) — RingCentral automation via Rube MCP -- toolkit not currently available in Composio; no RING_CENTRAL_ tools found
+- **`rippling-automation`** (`skills/rippling-automation/SKILL.md`) — Automate Rippling tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`ritekit-automation`** (`skills/ritekit-automation/SKILL.md`) — Automate Ritekit tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`rkvst-automation`** (`skills/rkvst-automation/SKILL.md`) — Automate Rkvst tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`rocketlane-automation`** (`skills/rocketlane-automation/SKILL.md`) — Automate Rocketlane tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`rootly-automation`** (`skills/rootly-automation/SKILL.md`) — Automate Rootly tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`rosette-text-analytics-automation`** (`skills/rosette-text-analytics-automation/SKILL.md`) — Automate Rosette Text Analytics tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`route4me-automation`** (`skills/route4me-automation/SKILL.md`) — Automate Route4me tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`safetyculture-automation`** (`skills/safetyculture-automation/SKILL.md`) — Automate Safetyculture tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`sage-automation`** (`skills/sage-automation/SKILL.md`) — Automate Sage tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`salesforce-marketing-cloud-automation`** (`skills/salesforce-marketing-cloud-automation/SKILL.md`) — Automate Salesforce Marketing Cloud tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`salesforce-service-cloud-automation`** (`skills/salesforce-service-cloud-automation/SKILL.md`) — Automate Salesforce Service Cloud tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`salesmate-automation`** (`skills/salesmate-automation/SKILL.md`) — Automate Salesmate tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`sap-successfactors-automation`** (`skills/sap-successfactors-automation/SKILL.md`) — Automate SAP SuccessFactors tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`satismeter-automation`** (`skills/satismeter-automation/SKILL.md`) — Automate Satismeter tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`scrape-do-automation`** (`skills/scrape-do-automation/SKILL.md`) — Automate Scrape Do tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`scrapegraph-ai-automation`** (`skills/scrapegraph-ai-automation/SKILL.md`) — Automate Scrapegraph AI tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`scrapfly-automation`** (`skills/scrapfly-automation/SKILL.md`) — Automate Scrapfly tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`scrapingant-automation`** (`skills/scrapingant-automation/SKILL.md`) — Automate Scrapingant tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`scrapingbee-automation`** (`skills/scrapingbee-automation/SKILL.md`) — Automate Scrapingbee tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`screenshot-fyi-automation`** (`skills/screenshot-fyi-automation/SKILL.md`) — Automate Screenshot Fyi tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`screenshotone-automation`** (`skills/screenshotone-automation/SKILL.md`) — Automate Screenshotone tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`seat-geek-automation`** (`skills/seat-geek-automation/SKILL.md`) — Automate Seat Geek tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`securitytrails-automation`** (`skills/securitytrails-automation/SKILL.md`) — Automate Securitytrails tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`segmetrics-automation`** (`skills/segmetrics-automation/SKILL.md`) — Automate Segmetrics tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`seismic-automation`** (`skills/seismic-automation/SKILL.md`) — Automate Seismic tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`semanticscholar-automation`** (`skills/semanticscholar-automation/SKILL.md`) — Automate Semanticscholar tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`semrush-automation`** (`skills/semrush-automation/SKILL.md`) — Automate SEO analysis with SEMrush -- research keywords, analyze domain organic rankings, audit backlinks, assess keyword difficulty, and di...
+- **`sendbird-ai-chabot-automation`** (`skills/sendbird-ai-chabot-automation/SKILL.md`) — Automate Sendbird AI Chabot tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`sendbird-automation`** (`skills/sendbird-automation/SKILL.md`) — Automate Sendbird tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`sendfox-automation`** (`skills/sendfox-automation/SKILL.md`) — Automate Sendfox tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`sendlane-automation`** (`skills/sendlane-automation/SKILL.md`) — Automate Sendlane tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`sendloop-automation`** (`skills/sendloop-automation/SKILL.md`) — Automate Sendloop tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`sendspark-automation`** (`skills/sendspark-automation/SKILL.md`) — Automate Sendspark tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`sensibo-automation`** (`skills/sensibo-automation/SKILL.md`) — Automate Sensibo tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`seqera-automation`** (`skills/seqera-automation/SKILL.md`) — Automate Seqera tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`serpapi-automation`** (`skills/serpapi-automation/SKILL.md`) — Automate Serpapi tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`serpdog-automation`** (`skills/serpdog-automation/SKILL.md`) — Automate Serpdog tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`serply-automation`** (`skills/serply-automation/SKILL.md`) — Automate Serply tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`servicem8-automation`** (`skills/servicem8-automation/SKILL.md`) — Automate Servicem8 tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`sevdesk-automation`** (`skills/sevdesk-automation/SKILL.md`) — Automate Sevdesk tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`share_point-automation`** (`skills/share_point-automation/SKILL.md`) — Automate SharePoint tasks via Rube MCP (Composio): document libraries, sites, lists, and content management. Always search tools first for c...
+- **`sharepoint-automation`** (`skills/sharepoint-automation/SKILL.md`) — SharePoint Automation: manage sites, lists, documents, folders, pages, and search content across SharePoint and OneDrive
+- **`shipengine-automation`** (`skills/shipengine-automation/SKILL.md`) — Automate Shipengine tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`short-io-automation`** (`skills/short-io-automation/SKILL.md`) — Automate Short IO tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`short-menu-automation`** (`skills/short-menu-automation/SKILL.md`) — Automate Short Menu tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`shortcut-automation`** (`skills/shortcut-automation/SKILL.md`) — Automate project management workflows in Shortcut -- create stories, manage tasks, track epics, and organize workflows through natural langu...
+- **`shorten-rest-automation`** (`skills/shorten-rest-automation/SKILL.md`) — Automate Shorten Rest tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`shortpixel-automation`** (`skills/shortpixel-automation/SKILL.md`) — Automate Shortpixel tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`shotstack-automation`** (`skills/shotstack-automation/SKILL.md`) — Automate Shotstack tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`sidetracker-automation`** (`skills/sidetracker-automation/SKILL.md`) — Automate Sidetracker tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`signaturely-automation`** (`skills/signaturely-automation/SKILL.md`) — Automate Signaturely tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`signpath-automation`** (`skills/signpath-automation/SKILL.md`) — Automate Signpath tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`signwell-automation`** (`skills/signwell-automation/SKILL.md`) — Automate Signwell tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`similarweb-digitalrank-api-automation`** (`skills/similarweb-digitalrank-api-automation/SKILL.md`) — Automate SimilarWeb tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`similarweb_digitalrank_api-automation`** (`skills/similarweb_digitalrank_api-automation/SKILL.md`) — Automate SimilarWeb tasks via Rube MCP (Composio): website traffic, rankings, and digital market intelligence. Always search tools first for...
+- **`simla-com-automation`** (`skills/simla-com-automation/SKILL.md`) — Automate Simla Com tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`simple-analytics-automation`** (`skills/simple-analytics-automation/SKILL.md`) — Automate Simple Analytics tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`simplesat-automation`** (`skills/simplesat-automation/SKILL.md`) — Automate Simplesat tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`sitespeakai-automation`** (`skills/sitespeakai-automation/SKILL.md`) — Automate Sitespeakai tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`skyfire-automation`** (`skills/skyfire-automation/SKILL.md`) — Automate Skyfire tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`slackbot-automation`** (`skills/slackbot-automation/SKILL.md`) — Automate Slackbot tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`smartproxy-automation`** (`skills/smartproxy-automation/SKILL.md`) — Automate Smartproxy tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`smartrecruiters-automation`** (`skills/smartrecruiters-automation/SKILL.md`) — Automate Smartrecruiters tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`sms-alert-automation`** (`skills/sms-alert-automation/SKILL.md`) — Automate SMS Alert tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`smtp2go-automation`** (`skills/smtp2go-automation/SKILL.md`) — Automate Smtp2go tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`smugmug-automation`** (`skills/smugmug-automation/SKILL.md`) — Automate Smugmug tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`snowflake-automation`** (`skills/snowflake-automation/SKILL.md`) — Automate Snowflake data warehouse operations -- list databases, schemas, and tables, execute SQL statements, and manage data workflows via t...
+- **`sourcegraph-automation`** (`skills/sourcegraph-automation/SKILL.md`) — Automate Sourcegraph tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`splitwise-automation`** (`skills/splitwise-automation/SKILL.md`) — Automate Splitwise tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`spoki-automation`** (`skills/spoki-automation/SKILL.md`) — Automate Spoki tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`spondyr-automation`** (`skills/spondyr-automation/SKILL.md`) — Automate Spondyr tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`spotify-automation`** (`skills/spotify-automation/SKILL.md`) — Automate Spotify workflows including playlist management, music search, playback control, and user profile access via Composio
+- **`spotlightr-automation`** (`skills/spotlightr-automation/SKILL.md`) — Automate Spotlightr tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`sslmate-cert-spotter-api-automation`** (`skills/sslmate-cert-spotter-api-automation/SKILL.md`) — Automate Sslmate Cert Spotter API tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`stack-exchange-automation`** (`skills/stack-exchange-automation/SKILL.md`) — Automate Stack Exchange tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`stannp-automation`** (`skills/stannp-automation/SKILL.md`) — Automate Stannp tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`starton-automation`** (`skills/starton-automation/SKILL.md`) — Automate Starton tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`statuscake-automation`** (`skills/statuscake-automation/SKILL.md`) — Automate Statuscake tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`storeganise-automation`** (`skills/storeganise-automation/SKILL.md`) — Automate Storeganise tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`storerocket-automation`** (`skills/storerocket-automation/SKILL.md`) — Automate Storerocket tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`stormglass-io-automation`** (`skills/stormglass-io-automation/SKILL.md`) — Automate Stormglass IO tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`strava-automation`** (`skills/strava-automation/SKILL.md`) — Automate Strava tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`streamtime-automation`** (`skills/streamtime-automation/SKILL.md`) — Automate Streamtime tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`supadata-automation`** (`skills/supadata-automation/SKILL.md`) — Automate Supadata tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`superchat-automation`** (`skills/superchat-automation/SKILL.md`) — Automate Superchat tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`supportbee-automation`** (`skills/supportbee-automation/SKILL.md`) — Automate Supportbee tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`supportivekoala-automation`** (`skills/supportivekoala-automation/SKILL.md`) — Automate Supportivekoala tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`survey_monkey-automation`** (`skills/survey_monkey-automation/SKILL.md`) — Automate SurveyMonkey tasks via Rube MCP (Composio): surveys, responses, collectors, and survey analytics. Always search tools first for cur...
+- **`surveymonkey-automation`** (`skills/surveymonkey-automation/SKILL.md`) — Automate SurveyMonkey survey creation, response collection, collector management, and survey discovery through natural language commands
+- **`svix-automation`** (`skills/svix-automation/SKILL.md`) — Automate Svix tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`sympla-automation`** (`skills/sympla-automation/SKILL.md`) — Automate Sympla tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`synthflow-ai-automation`** (`skills/synthflow-ai-automation/SKILL.md`) — Automate Synthflow AI tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`taggun-automation`** (`skills/taggun-automation/SKILL.md`) — Automate Taggun tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`talenthr-automation`** (`skills/talenthr-automation/SKILL.md`) — Automate Talenthr tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`tally-automation`** (`skills/tally-automation/SKILL.md`) — Automate Tally tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`tapfiliate-automation`** (`skills/tapfiliate-automation/SKILL.md`) — Automate Tapfiliate tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`tapform-automation`** (`skills/tapform-automation/SKILL.md`) — Automate Tapform tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`tavily-automation`** (`skills/tavily-automation/SKILL.md`) — Automate Tavily tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`taxjar-automation`** (`skills/taxjar-automation/SKILL.md`) — Automate Taxjar tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`teamcamp-automation`** (`skills/teamcamp-automation/SKILL.md`) — Automate Teamcamp tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`telnyx-automation`** (`skills/telnyx-automation/SKILL.md`) — Automate Telnyx tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`teltel-automation`** (`skills/teltel-automation/SKILL.md`) — Automate Teltel tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`templated-automation`** (`skills/templated-automation/SKILL.md`) — Automate Templated tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`test-app-automation`** (`skills/test-app-automation/SKILL.md`) — Automate Test App tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`text-to-pdf-automation`** (`skills/text-to-pdf-automation/SKILL.md`) — Automate Text To PDF tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`textcortex-automation`** (`skills/textcortex-automation/SKILL.md`) — Automate Textcortex tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`textit-automation`** (`skills/textit-automation/SKILL.md`) — Automate Textit tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`textrazor-automation`** (`skills/textrazor-automation/SKILL.md`) — Automate Textrazor tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`thanks-io-automation`** (`skills/thanks-io-automation/SKILL.md`) — Automate Thanks IO tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`the-odds-api-automation`** (`skills/the-odds-api-automation/SKILL.md`) — Automate The Odds API tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`ticketmaster-automation`** (`skills/ticketmaster-automation/SKILL.md`) — Automate Ticketmaster tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`ticktick-automation`** (`skills/ticktick-automation/SKILL.md`) — Automate Ticktick tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`timecamp-automation`** (`skills/timecamp-automation/SKILL.md`) — Automate Timecamp tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`timekit-automation`** (`skills/timekit-automation/SKILL.md`) — Automate Timekit tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`timelinesai-automation`** (`skills/timelinesai-automation/SKILL.md`) — Automate Timelinesai tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`timelink-automation`** (`skills/timelink-automation/SKILL.md`) — Automate Timelink tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`timely-automation`** (`skills/timely-automation/SKILL.md`) — Automate Timely tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`tinyurl-automation`** (`skills/tinyurl-automation/SKILL.md`) — Automate Tinyurl tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`tisane-automation`** (`skills/tisane-automation/SKILL.md`) — Automate Tisane tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`toggl-automation`** (`skills/toggl-automation/SKILL.md`) — Automate time tracking workflows in Toggl Track -- create time entries, manage projects, clients, tags, and workspaces through natural langu...
+- **`token-metrics-automation`** (`skills/token-metrics-automation/SKILL.md`) — Automate Token Metrics tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`tomba-automation`** (`skills/tomba-automation/SKILL.md`) — Automate Tomba tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`tomtom-automation`** (`skills/tomtom-automation/SKILL.md`) — Automate Tomtom tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`toneden-automation`** (`skills/toneden-automation/SKILL.md`) — Automate Toneden tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`tpscheck-automation`** (`skills/tpscheck-automation/SKILL.md`) — Automate Tpscheck tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`triggercmd-automation`** (`skills/triggercmd-automation/SKILL.md`) — Automate Triggercmd tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`tripadvisor-content-api-automation`** (`skills/tripadvisor-content-api-automation/SKILL.md`) — Automate TripAdvisor tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`turbot-pipes-automation`** (`skills/turbot-pipes-automation/SKILL.md`) — Automate Turbot Pipes tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`turso-automation`** (`skills/turso-automation/SKILL.md`) — Automate Turso tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`twelve-data-automation`** (`skills/twelve-data-automation/SKILL.md`) — Automate Twelve Data tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`twitch-automation`** (`skills/twitch-automation/SKILL.md`) — Automate Twitch tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`twocaptcha-automation`** (`skills/twocaptcha-automation/SKILL.md`) — Automate Twocaptcha tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`typefully-automation`** (`skills/typefully-automation/SKILL.md`) — Automate Typefully tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`typless-automation`** (`skills/typless-automation/SKILL.md`) — Automate Typless tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`u301-automation`** (`skills/u301-automation/SKILL.md`) — Automate U301 tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`unione-automation`** (`skills/unione-automation/SKILL.md`) — Automate Unione tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`updown-io-automation`** (`skills/updown-io-automation/SKILL.md`) — Automate Updown IO tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`uploadcare-automation`** (`skills/uploadcare-automation/SKILL.md`) — Automate Uploadcare file management including listing, storing, inspecting, downloading, and organizing file groups through natural language...
+- **`uptimerobot-automation`** (`skills/uptimerobot-automation/SKILL.md`) — Automate Uptimerobot tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`userlist-automation`** (`skills/userlist-automation/SKILL.md`) — Automate Userlist tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`v0-automation`** (`skills/v0-automation/SKILL.md`) — Automate V0 tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`venly-automation`** (`skills/venly-automation/SKILL.md`) — Automate Venly tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`veo-automation`** (`skills/veo-automation/SKILL.md`) — Automate Veo tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`verifiedemail-automation`** (`skills/verifiedemail-automation/SKILL.md`) — Automate Verifiedemail tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`veriphone-automation`** (`skills/veriphone-automation/SKILL.md`) — Automate Veriphone tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`vero-automation`** (`skills/vero-automation/SKILL.md`) — Automate Vero tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`vestaboard-automation`** (`skills/vestaboard-automation/SKILL.md`) — Automate Vestaboard tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`virustotal-automation`** (`skills/virustotal-automation/SKILL.md`) — Automate Virustotal tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`visme-automation`** (`skills/visme-automation/SKILL.md`) — Automate Visme tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`waboxapp-automation`** (`skills/waboxapp-automation/SKILL.md`) — Automate Waboxapp tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`wachete-automation`** (`skills/wachete-automation/SKILL.md`) — Automate Wachete tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`waiverfile-automation`** (`skills/waiverfile-automation/SKILL.md`) — Automate Waiverfile tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`wakatime-automation`** (`skills/wakatime-automation/SKILL.md`) — Automate Wakatime tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`wati-automation`** (`skills/wati-automation/SKILL.md`) — Automate Wati tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`wave-accounting-automation`** (`skills/wave-accounting-automation/SKILL.md`) — Wave Accounting toolkit is not currently available as a native integration. No Wave-specific tools were found in the Composio platform. This...
+- **`wave_accounting-automation`** (`skills/wave_accounting-automation/SKILL.md`) — Automate Wave Accounting tasks via Rube MCP (Composio): invoices, customers, payments, and small business accounting. Always search tools fi...
+- **`weathermap-automation`** (`skills/weathermap-automation/SKILL.md`) — Automate Weathermap tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`webex-automation`** (`skills/webex-automation/SKILL.md`) — Automate Cisco Webex messaging, rooms, teams, webhooks, and people management through natural language commands
+- **`webscraping-ai-automation`** (`skills/webscraping-ai-automation/SKILL.md`) — Automate Webscraping AI tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`webvizio-automation`** (`skills/webvizio-automation/SKILL.md`) — Automate Webvizio tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`whautomate-automation`** (`skills/whautomate-automation/SKILL.md`) — Automate Whautomate tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`winston-ai-automation`** (`skills/winston-ai-automation/SKILL.md`) — Automate Winston AI tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`wit-ai-automation`** (`skills/wit-ai-automation/SKILL.md`) — Automate Wit AI tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`wiz-automation`** (`skills/wiz-automation/SKILL.md`) — Automate Wiz tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`wolfram-alpha-api-automation`** (`skills/wolfram-alpha-api-automation/SKILL.md`) — Automate Wolfram Alpha API tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`woodpecker-co-automation`** (`skills/woodpecker-co-automation/SKILL.md`) — Automate Woodpecker co tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`workable-automation`** (`skills/workable-automation/SKILL.md`) — Automate Workable tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`workday-automation`** (`skills/workday-automation/SKILL.md`) — Automate HR operations in Workday -- manage workers, time off requests, absence balances, and employee data through natural language command...
+- **`workiom-automation`** (`skills/workiom-automation/SKILL.md`) — Automate Workiom tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`worksnaps-automation`** (`skills/worksnaps-automation/SKILL.md`) — Automate Worksnaps tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`writer-automation`** (`skills/writer-automation/SKILL.md`) — Automate Writer tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`xero-automation`** (`skills/xero-automation/SKILL.md`) — Xero Automation: manage invoices, contacts, payments, bank transactions, and accounts in Xero for cloud-based bookkeeping
+- **`y-gy-automation`** (`skills/y-gy-automation/SKILL.md`) — Automate Y Gy tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`yandex-automation`** (`skills/yandex-automation/SKILL.md`) — Automate Yandex tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`yelp-automation`** (`skills/yelp-automation/SKILL.md`) — Automate Yelp tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`ynab-automation`** (`skills/ynab-automation/SKILL.md`) — Automate Ynab tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`yousearch-automation`** (`skills/yousearch-automation/SKILL.md`) — Automate Yousearch tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`zenrows-automation`** (`skills/zenrows-automation/SKILL.md`) — Automate Zenrows tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`zenserp-automation`** (`skills/zenserp-automation/SKILL.md`) — Automate Zenserp tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`zeplin-automation`** (`skills/zeplin-automation/SKILL.md`) — Automate Zeplin tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`zerobounce-automation`** (`skills/zerobounce-automation/SKILL.md`) — Automate Zerobounce tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`zoho-automation`** (`skills/zoho-automation/SKILL.md`) — Automate Zoho tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`zoho-bigin-automation`** (`skills/zoho-bigin-automation/SKILL.md`) — Automate Zoho Bigin tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`zoho-books-automation`** (`skills/zoho-books-automation/SKILL.md`) — Automate Zoho Books accounting workflows including invoice creation, bill management, contact lookup, payment tracking, and multi-organizati...
+- **`zoho-desk-automation`** (`skills/zoho-desk-automation/SKILL.md`) — Zoho Desk automation via Rube MCP -- toolkit not currently available in Composio; no ZOHO_DESK_ tools found
+- **`zoho-inventory-automation`** (`skills/zoho-inventory-automation/SKILL.md`) — Automate Zoho Inventory tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`zoho-invoice-automation`** (`skills/zoho-invoice-automation/SKILL.md`) — Automate Zoho Invoice tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`zoho-mail-automation`** (`skills/zoho-mail-automation/SKILL.md`) — Automate Zoho Mail tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`zoho_bigin-automation`** (`skills/zoho_bigin-automation/SKILL.md`) — Automate Zoho Bigin tasks via Rube MCP (Composio): pipelines, contacts, companies, products, and small business CRM. Always search tools fir...
+- **`zoho_books-automation`** (`skills/zoho_books-automation/SKILL.md`) — Automate Zoho Books tasks via Rube MCP (Composio): invoices, expenses, contacts, payments, and accounting. Always search tools first for cur...
+- **`zoho_desk-automation`** (`skills/zoho_desk-automation/SKILL.md`) — Automate Zoho Desk tasks via Rube MCP (Composio): tickets, contacts, agents, departments, and help desk operations. Always search tools firs...
+- **`zoho_inventory-automation`** (`skills/zoho_inventory-automation/SKILL.md`) — Automate Zoho Inventory tasks via Rube MCP (Composio): items, orders, warehouses, shipments, and stock management. Always search tools first...
+- **`zoho_invoice-automation`** (`skills/zoho_invoice-automation/SKILL.md`) — Automate Zoho Invoice tasks via Rube MCP (Composio): invoices, estimates, expenses, clients, and payment tracking. Always search tools first...
+- **`zoho_mail-automation`** (`skills/zoho_mail-automation/SKILL.md`) — Automate Zoho Mail tasks via Rube MCP (Composio): email sending, folders, labels, and mailbox management. Always search tools first for curr...
+- **`zoominfo-automation`** (`skills/zoominfo-automation/SKILL.md`) — Automate Zoominfo tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`zylvie-automation`** (`skills/zylvie-automation/SKILL.md`) — Automate Zylvie tasks via Rube MCP (Composio). Always search tools first for current schemas.
+- **`zyte-api-automation`** (`skills/zyte-api-automation/SKILL.md`) — Automate Zyte API tasks via Rube MCP (Composio). Always search tools first for current schemas.

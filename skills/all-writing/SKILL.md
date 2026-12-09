@@ -1,136 +1,89 @@
 ---
 name: all-writing
-description: Activate and orchestrate ALL writing, humanizer, anti-AI-slop, documentation, copywriting, and knowledge-base (Obsidian/Wiki/Brag) skills in this repository in one command. Use for /all-writing or any prose, docs, blog, or knowledge management task.
+description: Activate and orchestrate ALL humanizer, anti-AI-slop, copywriting, technical docs, ADRs, brag docs, and Office (DOCX/PDF/XLSX) skills. Use for /all-writing or any writing or document task.
 ---
 
-# All Writing, Docs & Anti-Slop Skills (119 Skills)
+# All Writing, Docs, Office & Anti-Slop Skills (69 Skills)
 
-This meta-skill bundles **119** specialized skills in this category so you never have to invoke them one by one.
+**When to use:** Editing prose to sound human, writing blog posts/docs/ADRs/brag docs, or generating DOCX/PDF/XLSX files.
 
-## Execution Protocol
+This meta-skill bundles **69** specialized skills so you and your AI agent can activate the entire domain with one command (`/all-writing`) instead of listing skills one by one.
 
-1. **Select & Load Relevant Skills**: Scan the list below for the skills matching the user's immediate task (usually 2–5 most relevant skills) and read their `SKILL.md` files in parallel.
-2. **Apply Combined Standards**: Enforce all non-conflicting rules from the loaded skills simultaneously (e.g., if `ponytail` or `i-have-adhd` rules are active, keep output minimal and action-first).
-3. **Fallback**: If a specialized sub-topic isn't listed below, query `skills/agentic-awesome-skills/scripts/search.py "<keyword>"` to search the 3,030+ offline catalog.
+## Auto-Execution Protocol
 
-## Included Skills (119)
+1. **Scan the Detailed Index Below**: Pick the 2–6 skills whose descriptions match the exact task at hand.
+2. **Load in Parallel**: Read their `SKILL.md` files in parallel (using `read_file` or `read_slices`).
+3. **Apply Combined Standards**: Follow all non-conflicting rules simultaneously, keeping active global rules (`i-have-adhd`, `ponytail`, `agy-fast`) in force.
+4. **Need More?**: Search the 3,030+ offline catalog with `python3 ~/.gemini/config/skills/agentic-awesome-skills/scripts/search.py "<keyword>"`.
 
-- `adrapid-automation` (`skills/adrapid-automation/SKILL.md`)
-- `algodocs-automation` (`skills/algodocs-automation/SKILL.md`)
-- `api2pdf-automation` (`skills/api2pdf-automation/SKILL.md`)
-- `article-magazine` (`skills/article-magazine/SKILL.md`)
-- `article-writing` (`skills/article-writing/SKILL.md`)
-- `awesome-claude-skills-docx` (`skills/awesome-claude-skills-docx/SKILL.md`)
-- `awesome-claude-skills-pdf` (`skills/awesome-claude-skills-pdf/SKILL.md`)
-- `awesome-claude-skills-pptx` (`skills/awesome-claude-skills-pptx/SKILL.md`)
-- `awesome-claude-skills-xlsx` (`skills/awesome-claude-skills-xlsx/SKILL.md`)
-- `blog-post` (`skills/blog-post/SKILL.md`)
-- `brag` (`skills/brag/SKILL.md`)
-- `brag-slim` (`skills/brag-slim/SKILL.md`)
-- `caveman` (`skills/caveman/SKILL.md`)
-- `caveman-commit` (`skills/caveman-commit/SKILL.md`)
-- `caveman-compress` (`skills/caveman-compress/SKILL.md`)
-- `caveman-discover` (`skills/caveman-discover/SKILL.md`)
-- `caveman-evidence-review` (`skills/caveman-evidence-review/SKILL.md`)
-- `caveman-explore` (`skills/caveman-explore/SKILL.md`)
-- `caveman-help` (`skills/caveman-help/SKILL.md`)
-- `caveman-learn` (`skills/caveman-learn/SKILL.md`)
-- `caveman-manage` (`skills/caveman-manage/SKILL.md`)
-- `caveman-optimize` (`skills/caveman-optimize/SKILL.md`)
-- `caveman-review` (`skills/caveman-review/SKILL.md`)
-- `caveman-setup` (`skills/caveman-setup/SKILL.md`)
-- `caveman-stats` (`skills/caveman-stats/SKILL.md`)
-- `changelog-generator` (`skills/changelog-generator/SKILL.md`)
-- `changelog-video` (`skills/changelog-video/SKILL.md`)
-- `codereadr-automation` (`skills/codereadr-automation/SKILL.md`)
-- `content-engine` (`skills/content-engine/SKILL.md`)
-- `content-hash-cache-pattern` (`skills/content-hash-cache-pattern/SKILL.md`)
-- `content-research-writer` (`skills/content-research-writer/SKILL.md`)
-- `contentful-automation` (`skills/contentful-automation/SKILL.md`)
-- `contentful-graphql-automation` (`skills/contentful-graphql-automation/SKILL.md`)
-- `copywriting` (`skills/copywriting/SKILL.md`)
-- `craftmypdf-automation` (`skills/craftmypdf-automation/SKILL.md`)
-- `crosspost` (`skills/crosspost/SKILL.md`)
-- `doc` (`skills/doc/SKILL.md`)
-- `doc-coauthoring` (`skills/doc-coauthoring/SKILL.md`)
-- `doc-kami-parchment` (`skills/doc-kami-parchment/SKILL.md`)
-- `dock-certs-automation` (`skills/dock-certs-automation/SKILL.md`)
-- `docker-hub-automation` (`skills/docker-hub-automation/SKILL.md`)
-- `docker-patterns` (`skills/docker-patterns/SKILL.md`)
-- `docker_hub-automation` (`skills/docker_hub-automation/SKILL.md`)
-- `docmosis-automation` (`skills/docmosis-automation/SKILL.md`)
-- `docnify-automation` (`skills/docnify-automation/SKILL.md`)
-- `docs-governance` (`skills/docs-governance/SKILL.md`)
-- `docs-page` (`skills/docs-page/SKILL.md`)
-- `docsbot-ai-automation` (`skills/docsbot-ai-automation/SKILL.md`)
-- `docsumo-automation` (`skills/docsumo-automation/SKILL.md`)
-- `docugenerate-automation` (`skills/docugenerate-automation/SKILL.md`)
-- `documenso-automation` (`skills/documenso-automation/SKILL.md`)
-- `documentation-and-adrs` (`skills/documentation-and-adrs/SKILL.md`)
-- `documentation-lookup` (`skills/documentation-lookup/SKILL.md`)
-- `documint-automation` (`skills/documint-automation/SKILL.md`)
-- `docupilot-automation` (`skills/docupilot-automation/SKILL.md`)
-- `docupost-automation` (`skills/docupost-automation/SKILL.md`)
-- `docuseal-automation` (`skills/docuseal-automation/SKILL.md`)
-- `docx` (`skills/docx/SKILL.md`)
-- `googledocs-automation` (`skills/googledocs-automation/SKILL.md`)
-- `grill-with-docs` (`skills/grill-with-docs/SKILL.md`)
-- `html-ppt-obsidian-claude-gradient` (`skills/html-ppt-obsidian-claude-gradient/SKILL.md`)
-- `humanizer` (`skills/humanizer/SKILL.md`)
-- `internal-comms` (`skills/internal-comms/SKILL.md`)
-- `living-docs-governance` (`skills/living-docs-governance/SKILL.md`)
-- `minimax-docx` (`skills/minimax-docx/SKILL.md`)
-- `minimax-pdf` (`skills/minimax-pdf/SKILL.md`)
-- `motion-doctrine` (`skills/motion-doctrine/SKILL.md`)
-- `neuronwriter-automation` (`skills/neuronwriter-automation/SKILL.md`)
-- `no-ai-slop` (`skills/no-ai-slop/SKILL.md`)
-- `nutrient-document-processing` (`skills/nutrient-document-processing/SKILL.md`)
-- `obsidian-bases` (`skills/obsidian-bases/SKILL.md`)
-- `obsidian-markdown` (`skills/obsidian-markdown/SKILL.md`)
-- `open-design-blog-post` (`skills/open-design-blog-post/SKILL.md`)
-- `open-design-docx` (`skills/open-design-docx/SKILL.md`)
-- `open-design-html-ppt-obsidian-claude-gradient` (`skills/open-design-html-ppt-obsidian-claude-gradient/SKILL.md`)
-- `open-design-pdf` (`skills/open-design-pdf/SKILL.md`)
-- `open-design-pptx` (`skills/open-design-pptx/SKILL.md`)
-- `openmotion-article-illustrations` (`skills/openmotion-article-illustrations/SKILL.md`)
-- `openmotion-content-cover` (`skills/openmotion-content-cover/SKILL.md`)
-- `openmotion-doc-promo` (`skills/openmotion-doc-promo/SKILL.md`)
-- `openmotion-magnet-particles` (`skills/openmotion-magnet-particles/SKILL.md`)
-- `openmotion-quantum-particles` (`skills/openmotion-quantum-particles/SKILL.md`)
-- `pandadoc-automation` (`skills/pandadoc-automation/SKILL.md`)
-- `pdf` (`skills/pdf/SKILL.md`)
-- `pdf-api-io-automation` (`skills/pdf-api-io-automation/SKILL.md`)
-- `pdf-co-automation` (`skills/pdf-co-automation/SKILL.md`)
-- `pdf4me-automation` (`skills/pdf4me-automation/SKILL.md`)
-- `pdfless-automation` (`skills/pdfless-automation/SKILL.md`)
-- `pdfmonkey-automation` (`skills/pdfmonkey-automation/SKILL.md`)
-- `pptx` (`skills/pptx/SKILL.md`)
-- `pptx-generator` (`skills/pptx-generator/SKILL.md`)
-- `pptx-html-fidelity-audit` (`skills/pptx-html-fidelity-audit/SKILL.md`)
-- `rea-changelog-update` (`skills/rea-changelog-update/SKILL.md`)
-- `resume-modern` (`skills/resume-modern/SKILL.md`)
-- `rewrite-plan` (`skills/rewrite-plan/SKILL.md`)
-- `tailored-resume-generator` (`skills/tailored-resume-generator/SKILL.md`)
-- `text-to-pdf-automation` (`skills/text-to-pdf-automation/SKILL.md`)
-- `todo-write` (`skills/todo-write/SKILL.md`)
-- `tripadvisor-content-api-automation` (`skills/tripadvisor-content-api-automation/SKILL.md`)
-- `visa-doc-translate` (`skills/visa-doc-translate/SKILL.md`)
-- `webgl-particle-galaxy` (`skills/webgl-particle-galaxy/SKILL.md`)
-- `wiki` (`skills/wiki/SKILL.md`)
-- `wiki-cli` (`skills/wiki-cli/SKILL.md`)
-- `wiki-fold` (`skills/wiki-fold/SKILL.md`)
-- `wiki-ingest` (`skills/wiki-ingest/SKILL.md`)
-- `wiki-lint` (`skills/wiki-lint/SKILL.md`)
-- `wiki-mode` (`skills/wiki-mode/SKILL.md`)
-- `wiki-query` (`skills/wiki-query/SKILL.md`)
-- `wiki-retrieve` (`skills/wiki-retrieve/SKILL.md`)
-- `write-swift` (`skills/write-swift/SKILL.md`)
-- `writer-automation` (`skills/writer-automation/SKILL.md`)
-- `writing-beats` (`skills/writing-beats/SKILL.md`)
-- `writing-for-agents` (`skills/writing-for-agents/SKILL.md`)
-- `writing-fragments` (`skills/writing-fragments/SKILL.md`)
-- `writing-guidelines` (`skills/writing-guidelines/SKILL.md`)
-- `writing-plans` (`skills/writing-plans/SKILL.md`)
-- `writing-shape` (`skills/writing-shape/SKILL.md`)
-- `writing-skills` (`skills/writing-skills/SKILL.md`)
-- `xlsx` (`skills/xlsx/SKILL.md`)
+## Included Skills (69)
+
+- **`article-magazine`** (`skills/article-magazine/SKILL.md`) — Huashu / huashu-md-html-inspired magazine article layout for turning Markdown or notes into a polished long-form HTML essay.
+- **`article-writing`** (`skills/article-writing/SKILL.md`) — Write articles, guides, blog posts, tutorials, newsletter issues, and other long-form content in a distinctive voice derived from supplied e...
+- **`awesome-claude-skills-docx`** (`skills/awesome-claude-skills-docx/SKILL.md`) — Comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extract...
+- **`awesome-claude-skills-pdf`** (`skills/awesome-claude-skills-pdf/SKILL.md`) — Comprehensive PDF manipulation toolkit for extracting text and tables, creating new PDFs, merging/splitting documents, and handling forms. W...
+- **`awesome-claude-skills-xlsx`** (`skills/awesome-claude-skills-xlsx/SKILL.md`) — Comprehensive spreadsheet creation, editing, and analysis with support for formulas, formatting, data analysis, and visualization. When Clau...
+- **`blog-post`** (`skills/blog-post/SKILL.md`) — A long-form article / blog post — masthead, hero image placeholder, article body with figures and pull quotes, author byline, related posts....
+- **`brag`** (`skills/brag/SKILL.md`) — Turn the current project website into a short, polished, shareable launch video using Hyperframes. Use when someone says "/brag", "let's bra...
+- **`brag-slim`** (`skills/brag-slim/SKILL.md`) — Turn a project directory or a website URL into a short, shareable launch video with music, motion, and share copy. One file, no bundled asse...
+- **`caveman`** (`skills/caveman/SKILL.md`) — Terse caveman voice: answer first, fluff gone, every technical fact kept. Use for /caveman, "caveman mode", "talk like caveman", "be brief",...
+- **`caveman-commit`** (`skills/caveman-commit/SKILL.md`) — Write a Conventional Commits message compressed to intent only. Use for "write a commit", "commit message", /commit or /caveman-commit.
+- **`caveman-compress`** (`skills/caveman-compress/SKILL.md`) — Compress a memory file such as CLAUDE.md or a todo list into caveman format to save input tokens, keeping a readable backup. Sends the file'...
+- **`caveman-discover`** (`skills/caveman-discover/SKILL.md`) — Find and label every LLM workflow in the repository so Caveman Cloud groups spend by workflow instead of one bucket. Use for "discover workf...
+- **`caveman-evidence-review`** (`skills/caveman-evidence-review/SKILL.md`) — Read-only review of Caveman Cloud evidence: cost, Cave Score, workflows, traces, latency, errors, routing, savings. Use when asked what Cave...
+- **`caveman-explore`** (`skills/caveman-explore/SKILL.md`) — Read-only repository explorer for cold-start orientation, broad cross-file localization, or when a direct search failed. Skip it when the ex...
+- **`caveman-help`** (`skills/caveman-help/SKILL.md`) — Quick-reference card for the three caveman skills and their commands. Trigger: /caveman-help or "caveman help".
+- **`caveman-learn`** (`skills/caveman-learn/SKILL.md`) — Act on a Caveman learn report - review the ranked token sinks, apply cost-lowering fixes with per-edit consent, and report what those fixes ...
+- **`caveman-manage`** (`skills/caveman-manage/SKILL.md`) — Inspect Caveman Cloud's experiment lifecycle and block unsafe execution. Use when asked to start, approve, cancel, promote or roll back a Ca...
+- **`caveman-optimize`** (`skills/caveman-optimize/SKILL.md`) — Turn a Caveman optimization observation into an operator-chosen candidate with a paired baseline evaluation. Use when asked to inspect or ev...
+- **`caveman-review`** (`skills/caveman-review/SKILL.md`) — Compressed code review - one line per finding with location, problem and fix. Use for /caveman-review, "review this PR", or "review the diff...
+- **`caveman-setup`** (`skills/caveman-setup/SKILL.md`) — Wire a repository through the Caveman Cloud gateway so every LLM request is measured, with no behavior change. Use for "set up caveman" or a...
+- **`caveman-stats`** (`skills/caveman-stats/SKILL.md`) — Show recorded output and cache-read token usage and mode attribution for the current Claude Code session, or locate the host's native usage ...
+- **`changelog-generator`** (`skills/changelog-generator/SKILL.md`) — Automatically creates user-facing changelogs from git commits by analyzing commit history, categorizing changes, and transforming technical ...
+- **`changelog-video`** (`skills/changelog-video/SKILL.md`) — Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand background, mock-UI visu...
+- **`content-research-writer`** (`skills/content-research-writer/SKILL.md`) — Assists in writing high-quality content by conducting research, adding citations, improving hooks, iterating on outlines, and providing real...
+- **`copywriting`** (`skills/copywriting/SKILL.md`) — Write and rewrite marketing copy for landing pages, homepages, and ads. Useful as a copy chief partner during launches. triggers: - "copywri...
+- **`crosspost`** (`skills/crosspost/SKILL.md`) — Multi-platform content distribution across X, LinkedIn, Threads, and Bluesky. Adapts content per platform using content-engine patterns. Nev...
+- **`doc`** (`skills/doc/SKILL.md`) — Read, create, and edit .docx documents with formatting and layout fidelity via OpenAI's document skill. triggers: - "openai doc" - "docx fid...
+- **`doc-coauthoring`** (`skills/doc-coauthoring/SKILL.md`) — Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical s...
+- **`doc-kami-parchment`** (`skills/doc-kami-parchment/SKILL.md`) — Warm parchment canvas (#f5f4ed), monochrome ink-blue accent (#1B365D), one serif family, and editorial-grade typography.
+- **`docker-patterns`** (`skills/docker-patterns/SKILL.md`) — Docker and Docker Compose patterns for local development, hardened CLI installer harnesses, container security, networking, volumes, and mul...
+- **`docs-governance`** (`skills/docs-governance/SKILL.md`) — Route broad documentation-governance requests to existing ECC skills and run an opt-in, read-only audit of mapped documentation roles, links...
+- **`docs-page`** (`skills/docs-page/SKILL.md`) — A documentation page — inline-start nav, scrollable article body, inline-end table of contents. Use when the brief mentions "docs", "documen...
+- **`documentation-and-adrs`** (`skills/documentation-and-adrs/SKILL.md`) — Records decisions and documentation, and detects when documentation has drifted from the code it describes. Use when you need to document an...
+- **`documentation-lookup`** (`skills/documentation-lookup/SKILL.md`) — Use up-to-date library and framework docs via Context7 MCP instead of training data. Activates for setup questions, API references, code exa...
+- **`docx`** (`skills/docx/SKILL.md`) — Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Tr...
+- **`grill-with-docs`** (`skills/grill-with-docs/SKILL.md`) — A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.
+- **`humanize-ppt`** (`skills/humanize-ppt/SKILL.md`) — A presentation system for agent-made PPTs — born for the talk, not just the template. It turns raw material into an AST (audience-state-tran...
+- **`humanizer`** (`skills/humanizer/SKILL.md`) — Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing or reviewing prose for AI tells: not-X-...
+- **`internal-comms`** (`skills/internal-comms/SKILL.md`) — A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use ...
+- **`living-docs-governance`** (`skills/living-docs-governance/SKILL.md`) — Keep a long-lived project's documentation from rotting by assigning existing project docs clear constitution, map, status, and history roles...
+- **`meeting-notes`** (`skills/meeting-notes/SKILL.md`) — Meeting notes page — title bar with attendees, agenda checklist, decisions block, action items table with owners + dates, and a "next meetin...
+- **`minimax-docx`** (`skills/minimax-docx/SKILL.md`) — Professional DOCX document creation and editing using OpenXML SDK. Useful for branded reports, polished proposals, and template-based author...
+- **`minimax-pdf`** (`skills/minimax-pdf/SKILL.md`) — Generate, fill, and reformat PDFs with a token-based design system and 15 cover styles. Useful for branded PDFs, e-guides, and reports. trig...
+- **`motion-doctrine`** (`skills/motion-doctrine/SKILL.md`) — GATEWAY — load FIRST before composing any HyperFrames animation or video. The high-level motion law that makes a multi-scene video feel like...
+- **`no-ai-slop`** (`skills/no-ai-slop/SKILL.md`) — Edit drafts into sharper, more human writing while preserving the writer's personal voice, or detect AI-slop patterns without rewriting. Use...
+- **`nutrient-document-processing`** (`skills/nutrient-document-processing/SKILL.md`) — Process, convert, OCR, extract, redact, sign, and fill documents using the Nutrient DWS API. Works with PDFs, DOCX, XLSX, PPTX, HTML, and im...
+- **`open-design-blog-post`** (`skills/open-design-blog-post/SKILL.md`) — A long-form article / blog post — masthead, hero image placeholder, article body with figures and pull quotes, author byline, related posts....
+- **`open-design-docx`** (`skills/open-design-docx/SKILL.md`) — Create, edit, and analyze Word documents with tracked changes, comments, and formatting. Useful for design briefs, copy docs, and review-rea...
+- **`open-design-pdf`** (`skills/open-design-pdf/SKILL.md`) — Extract text, create PDFs, and handle forms. Useful for press releases, branded one-pagers, and printable design deliverables. triggers: - "...
+- **`openmotion-article-illustrations`** (`skills/openmotion-article-illustrations/SKILL.md`) — OpenMotion — Turn the key ideas of an article into hand-drawn line-illustration cards with a small mascot and handwritten captions. Use for ...
+- **`openmotion-doc-promo`** (`skills/openmotion-doc-promo/SKILL.md`) — OpenMotion — Tell a short documentary-style brand story: one real person, a specific moment, honest subtitles, a cut to the product doing it...
+- **`openmotion-magnet-particles`** (`skills/openmotion-magnet-particles/SKILL.md`) — OpenMotion — Make a minimal brand reveal where a loose cloud of dots is pulled into a line of text, scattered into an orbit, then pulled aga...
+- **`openmotion-quantum-particles`** (`skills/openmotion-quantum-particles/SKILL.md`) — OpenMotion — Make a tech promo where thousands of fine particles drift, gather into shapes, swirl and finally form the logo mark. Use for AI...
+- **`pdf`** (`skills/pdf/SKILL.md`) — Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining o...
+- **`rea-changelog-update`** (`skills/rea-changelog-update/SKILL.md`) — Prepare or rewrite REA release changelogs and GitHub release notes from pinned Git history, with verified contributor thanks and Release Ple...
+- **`release-notes-one-pager`** (`skills/release-notes-one-pager/SKILL.md`) — Release notes one-page HTML with highlights, Added, Fixed, Breaking changes, Known issues, and Upgrade note. Writes explicit "None" style se...
+- **`rewrite-plan`** (`skills/rewrite-plan/SKILL.md`) — Author a long-running multi-file rewrite plan that subsequent patch-edit + diff-review + build-test stages will execute, with explicit owner...
+- **`todo-write`** (`skills/todo-write/SKILL.md`) — TodoWrite-driven plan that the agent commits to before generation.
+- **`visa-doc-translate`** (`skills/visa-doc-translate/SKILL.md`) — Translate visa document images (bank deposit, employment, income, and retirement certificates; HEIC, PNG, or JPG) into English via OCR and p...
+- **`webgl-particle-galaxy`** (`skills/webgl-particle-galaxy/SKILL.md`) — A real-time particle galaxy — tens of thousands of additive-blended GPU points spiraling around a bright core, their orbits solved entirely ...
+- **`write-swift`** (`skills/write-swift/SKILL.md`) — How to write modern Swift well — modeling with value types, Swift 6 data-race safety and approachable concurrency (@concurrent, main-actor-b...
+- **`writing-beats`** (`skills/writing-beats/SKILL.md`) — Writing, exploit; assemble raw material into a journey of beats, grounding each term before a beat leans on it.
+- **`writing-for-agents`** (`skills/writing-for-agents/SKILL.md`) — Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.
+- **`writing-fragments`** (`skills/writing-fragments/SKILL.md`) — Writing, explore: mine raw fragments, no structure yet.
+- **`writing-guidelines`** (`skills/writing-guidelines/SKILL.md`) — Review docs/prose for Writing Guidelines compliance. Use when asked to "review my docs", "check writing style", "audit prose", "review docs ...
+- **`writing-plans`** (`skills/writing-plans/SKILL.md`) — Use when you have a spec or requirements for a multi-step task, before touching code
+- **`writing-shape`** (`skills/writing-shape/SKILL.md`) — Writing, exploit: shape raw material into an article, paragraph by paragraph.
+- **`writing-skills`** (`skills/writing-skills/SKILL.md`) — Use when creating new skills, editing existing skills, or verifying skills work before deployment
+- **`xlsx`** (`skills/xlsx/SKILL.md`) — Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or...

@@ -1,325 +1,133 @@
 ---
 name: all-ui
-description: Activate and orchestrate ALL UI, UX, frontend design, animation, Apple HIG, logo, and design-system skills in this repository in one command. Use for /all-ui or any frontend, UI/UX, design system, animation, or visual polish task.
+description: Activate and orchestrate ALL UI, UX, frontend design, taste, impeccable polish, Apple HIG, accessibility, and component skills. Use for /all-ui or any frontend, UI/UX, or visual interface task.
 ---
 
-# All UI / UX & Design Skills (308 Skills)
+# All UI / UX & Frontend Design Skills (113 Skills)
 
-This meta-skill bundles **308** specialized skills in this category so you never have to invoke them one by one.
+**When to use:** Building or reviewing web/mobile UIs, dashboards, landing pages, design systems, or fixing layout/a11y issues.
 
-## Execution Protocol
+This meta-skill bundles **113** specialized skills so you and your AI agent can activate the entire domain with one command (`/all-ui`) instead of listing skills one by one.
 
-1. **Select & Load Relevant Skills**: Scan the list below for the skills matching the user's immediate task (usually 2–5 most relevant skills) and read their `SKILL.md` files in parallel.
-2. **Apply Combined Standards**: Enforce all non-conflicting rules from the loaded skills simultaneously (e.g., if `ponytail` or `i-have-adhd` rules are active, keep output minimal and action-first).
-3. **Fallback**: If a specialized sub-topic isn't listed below, query `skills/agentic-awesome-skills/scripts/search.py "<keyword>"` to search the 3,030+ offline catalog.
+## Auto-Execution Protocol
 
-## Included Skills (308)
+1. **Scan the Detailed Index Below**: Pick the 2–6 skills whose descriptions match the exact task at hand.
+2. **Load in Parallel**: Read their `SKILL.md` files in parallel (using `read_file` or `read_slices`).
+3. **Apply Combined Standards**: Follow all non-conflicting rules simultaneously, keeping active global rules (`i-have-adhd`, `ponytail`, `agy-fast`) in force.
+4. **Need More?**: Search the 3,030+ offline catalog with `python3 ~/.gemini/config/skills/agentic-awesome-skills/scripts/search.py "<keyword>"`.
 
-- `academy-guide` (`skills/academy-guide/SKILL.md`)
-- `accessibility` (`skills/accessibility/SKILL.md`)
-- `accessibility-engineering` (`skills/accessibility-engineering/SKILL.md`)
-- `animate` (`skills/animate/SKILL.md`)
-- `animate-expo` (`skills/animate-expo/SKILL.md`)
-- `animation-performance` (`skills/animation-performance/SKILL.md`)
-- `animation-vocabulary` (`skills/animation-vocabulary/SKILL.md`)
-- `api-and-interface-design` (`skills/api-and-interface-design/SKILL.md`)
-- `api-connector-builder` (`skills/api-connector-builder/SKILL.md`)
-- `api-design` (`skills/api-design/SKILL.md`)
-- `apple-design` (`skills/apple-design/SKILL.md`)
-- `apple-hig` (`skills/apple-hig/SKILL.md`)
-- `artifacts-builder` (`skills/artifacts-builder/SKILL.md`)
-- `ask-emil` (`skills/ask-emil/SKILL.md`)
-- `awesome-claude-skills-mcp-builder` (`skills/awesome-claude-skills-mcp-builder/SKILL.md`)
-- `banner-design` (`skills/banner-design/SKILL.md`)
-- `bannerbear-automation` (`skills/bannerbear-automation/SKILL.md`)
-- `brand` (`skills/brand/SKILL.md`)
-- `brand-discovery` (`skills/brand-discovery/SKILL.md`)
-- `brand-extract` (`skills/brand-extract/SKILL.md`)
-- `brand-guidelines` (`skills/brand-guidelines/SKILL.md`)
-- `brand-voice` (`skills/brand-voice/SKILL.md`)
-- `brandfetch-automation` (`skills/brandfetch-automation/SKILL.md`)
-- `brandkit` (`skills/brandkit/SKILL.md`)
-- `break-ui` (`skills/break-ui/SKILL.md`)
-- `build-test` (`skills/build-test/SKILL.md`)
-- `buildkite-automation` (`skills/buildkite-automation/SKILL.md`)
-- `builtwith-automation` (`skills/builtwith-automation/SKILL.md`)
-- `canvas` (`skills/canvas/SKILL.md`)
-- `canvas-automation` (`skills/canvas-automation/SKILL.md`)
-- `canvas-design` (`skills/canvas-design/SKILL.md`)
-- `card-twitter` (`skills/card-twitter/SKILL.md`)
-- `card-xiaohongshu` (`skills/card-xiaohongshu/SKILL.md`)
-- `codebase-design` (`skills/codebase-design/SKILL.md`)
-- `color-expert` (`skills/color-expert/SKILL.md`)
-- `create-slides-pitch` (`skills/create-slides-pitch/SKILL.md`)
-- `dashboard-builder` (`skills/dashboard-builder/SKILL.md`)
-- `deck-guizang-editorial` (`skills/deck-guizang-editorial/SKILL.md`)
-- `deck-open-slide-canvas` (`skills/deck-open-slide-canvas/SKILL.md`)
-- `deck-swiss-international` (`skills/deck-swiss-international/SKILL.md`)
-- `design` (`skills/design/SKILL.md`)
-- `design-brief` (`skills/design-brief/SKILL.md`)
-- `design-consultation` (`skills/design-consultation/SKILL.md`)
-- `design-extract` (`skills/design-extract/SKILL.md`)
-- `design-md` (`skills/design-md/SKILL.md`)
-- `design-review` (`skills/design-review/SKILL.md`)
-- `design-system` (`skills/design-system/SKILL.md`)
-- `design-system-source-context-mr0bb87z` (`skills/design-system-source-context-mr0bb87z/SKILL.md`)
-- `design-taste-frontend` (`skills/design-taste-frontend/SKILL.md`)
-- `design-taste-frontend-v1` (`skills/design-taste-frontend-v1/SKILL.md`)
-- `digital-eguide` (`skills/digital-eguide/SKILL.md`)
-- `dmux-workflows` (`skills/dmux-workflows/SKILL.md`)
-- `ecc-design-system` (`skills/ecc-design-system/SKILL.md`)
-- `ecc-guide` (`skills/ecc-guide/SKILL.md`)
-- `emil-design-eng` (`skills/emil-design-eng/SKILL.md`)
-- `emilkowalski-motion` (`skills/emilkowalski-motion/SKILL.md`)
-- `emilkowalski-skills-apple-design` (`skills/emilkowalski-skills-apple-design/SKILL.md`)
-- `emilkowalski-skills-prototype` (`skills/emilkowalski-skills-prototype/SKILL.md`)
-- `figma` (`skills/figma/SKILL.md`)
-- `figma-code-connect-components` (`skills/figma-code-connect-components/SKILL.md`)
-- `figma-create-design-system-rules` (`skills/figma-create-design-system-rules/SKILL.md`)
-- `figma-create-new-file` (`skills/figma-create-new-file/SKILL.md`)
-- `figma-extract` (`skills/figma-extract/SKILL.md`)
-- `figma-generate-design` (`skills/figma-generate-design/SKILL.md`)
-- `figma-generate-library` (`skills/figma-generate-library/SKILL.md`)
-- `figma-implement-design` (`skills/figma-implement-design/SKILL.md`)
-- `figma-use` (`skills/figma-use/SKILL.md`)
-- `find-animation-opportunities` (`skills/find-animation-opportunities/SKILL.md`)
-- `fluxguard-automation` (`skills/fluxguard-automation/SKILL.md`)
-- `frame-data-chart-nyt` (`skills/frame-data-chart-nyt/SKILL.md`)
-- `frame-flowchart-sticky` (`skills/frame-flowchart-sticky/SKILL.md`)
-- `frame-glitch-title` (`skills/frame-glitch-title/SKILL.md`)
-- `frame-light-leak-cinema` (`skills/frame-light-leak-cinema/SKILL.md`)
-- `frame-liquid-bg-hero` (`skills/frame-liquid-bg-hero/SKILL.md`)
-- `frame-logo-outro` (`skills/frame-logo-outro/SKILL.md`)
-- `frame-macos-notification` (`skills/frame-macos-notification/SKILL.md`)
-- `frontend-a11y` (`skills/frontend-a11y/SKILL.md`)
-- `frontend-design` (`skills/frontend-design/SKILL.md`)
-- `frontend-design-direction` (`skills/frontend-design-direction/SKILL.md`)
-- `frontend-dev` (`skills/frontend-dev/SKILL.md`)
-- `frontend-patterns` (`skills/frontend-patterns/SKILL.md`)
-- `frontend-skill` (`skills/frontend-skill/SKILL.md`)
-- `frontend-slides` (`skills/frontend-slides/SKILL.md`)
-- `frontend-ui-engineering` (`skills/frontend-ui-engineering/SKILL.md`)
-- `g2-design-system-ui-kit-mqgbmh2w` (`skills/g2-design-system-ui-kit-mqgbmh2w/SKILL.md`)
-- `googleslides-automation` (`skills/googleslides-automation/SKILL.md`)
-- `gpt-taste` (`skills/gpt-taste/SKILL.md`)
-- `gsap-react` (`skills/gsap-react/SKILL.md`)
-- `high-end-visual-design` (`skills/high-end-visual-design/SKILL.md`)
-- `hookdeck-automation` (`skills/hookdeck-automation/SKILL.md`)
-- `html-ppt-pitch-deck` (`skills/html-ppt-pitch-deck/SKILL.md`)
-- `html-ppt-taste-brutalist` (`skills/html-ppt-taste-brutalist/SKILL.md`)
-- `html-ppt-taste-editorial` (`skills/html-ppt-taste-editorial/SKILL.md`)
-- `huashu-annual-letter` (`skills/huashu-annual-letter/SKILL.md`)
-- `huashu-art-motion` (`skills/huashu-art-motion/SKILL.md`)
-- `huashu-bento-insight` (`skills/huashu-bento-insight/SKILL.md`)
-- `huashu-design` (`skills/huashu-design/SKILL.md`)
-- `huashu-golden-circle` (`skills/huashu-golden-circle/SKILL.md`)
-- `huashu-keynote-black` (`skills/huashu-keynote-black/SKILL.md`)
-- `huashu-luxe-whitespace` (`skills/huashu-luxe-whitespace/SKILL.md`)
-- `huashu-pentagram-grid` (`skills/huashu-pentagram-grid/SKILL.md`)
-- `huashu-slides` (`skills/huashu-slides/SKILL.md`)
-- `huashu-sparkline-arc` (`skills/huashu-sparkline-arc/SKILL.md`)
-- `huashu-takram-soft-tech` (`skills/huashu-takram-soft-tech/SKILL.md`)
-- `imagegen-frontend-mobile` (`skills/imagegen-frontend-mobile/SKILL.md`)
-- `imagegen-frontend-web` (`skills/imagegen-frontend-web/SKILL.md`)
-- `impeccable` (`skills/impeccable/SKILL.md`)
-- `impeccable-design-polish` (`skills/impeccable-design-polish/SKILL.md`)
-- `impeccable-impeccable` (`skills/impeccable-impeccable/SKILL.md`)
-- `improve-animations` (`skills/improve-animations/SKILL.md`)
-- `industrial-brutalist-ui` (`skills/industrial-brutalist-ui/SKILL.md`)
-- `influxdb-cloud-automation` (`skills/influxdb-cloud-automation/SKILL.md`)
-- `interrupt-ui` (`skills/interrupt-ui/SKILL.md`)
-- `kami-deck` (`skills/kami-deck/SKILL.md`)
-- `lean-build` (`skills/lean-build/SKILL.md`)
-- `learn-taste` (`skills/learn-taste/SKILL.md`)
-- `liquid-glass-design` (`skills/liquid-glass-design/SKILL.md`)
-- `logo-design` (`skills/logo-design/SKILL.md`)
-- `logo-dev-automation` (`skills/logo-dev-automation/SKILL.md`)
-- `loop-design-check` (`skills/loop-design-check/SKILL.md`)
-- `mcp-builder` (`skills/mcp-builder/SKILL.md`)
-- `minimalist-ui` (`skills/minimalist-ui/SKILL.md`)
-- `motion-claude-design-team` (`skills/motion-claude-design-team/SKILL.md`)
-- `motion-design` (`skills/motion-design/SKILL.md`)
-- `motion-kinetic-motion-designer` (`skills/motion-kinetic-motion-designer/SKILL.md`)
-- `motion-opus-design-lab` (`skills/motion-opus-design-lab/SKILL.md`)
-- `motion-semantic-color-stripes` (`skills/motion-semantic-color-stripes/SKILL.md`)
-- `motion-ui-morph` (`skills/motion-ui-morph/SKILL.md`)
-- `netsuite-automation` (`skills/netsuite-automation/SKILL.md`)
-- `nuxt4-patterns` (`skills/nuxt4-patterns/SKILL.md`)
-- `od-design-refine` (`skills/od-design-refine/SKILL.md`)
-- `od-figma-migration` (`skills/od-figma-migration/SKILL.md`)
-- `od-plugin-contribute-open-design` (`skills/od-plugin-contribute-open-design/SKILL.md`)
-- `od-react-export` (`skills/od-react-export/SKILL.md`)
-- `od-vue-export` (`skills/od-vue-export/SKILL.md`)
-- `open-design-algorithmic-art` (`skills/open-design-algorithmic-art/SKILL.md`)
-- `open-design-animate` (`skills/open-design-animate/SKILL.md`)
-- `open-design-artifacts-builder` (`skills/open-design-artifacts-builder/SKILL.md`)
-- `open-design-blog-post` (`skills/open-design-blog-post/SKILL.md`)
-- `open-design-brainstorming` (`skills/open-design-brainstorming/SKILL.md`)
-- `open-design-brand-guidelines` (`skills/open-design-brand-guidelines/SKILL.md`)
-- `open-design-canvas-design` (`skills/open-design-canvas-design/SKILL.md`)
-- `open-design-competitive-ads-extractor` (`skills/open-design-competitive-ads-extractor/SKILL.md`)
-- `open-design-dating-web` (`skills/open-design-dating-web/SKILL.md`)
-- `open-design-deck-guizang-editorial` (`skills/open-design-deck-guizang-editorial/SKILL.md`)
-- `open-design-deck-open-slide-canvas` (`skills/open-design-deck-open-slide-canvas/SKILL.md`)
-- `open-design-deck-swiss-international` (`skills/open-design-deck-swiss-international/SKILL.md`)
-- `open-design-digital-eguide` (`skills/open-design-digital-eguide/SKILL.md`)
-- `open-design-docx` (`skills/open-design-docx/SKILL.md`)
-- `open-design-domain-name-brainstormer` (`skills/open-design-domain-name-brainstormer/SKILL.md`)
-- `open-design-email-marketing` (`skills/open-design-email-marketing/SKILL.md`)
-- `open-design-emil-design-eng` (`skills/open-design-emil-design-eng/SKILL.md`)
-- `open-design-finance-report` (`skills/open-design-finance-report/SKILL.md`)
-- `open-design-frontend-design` (`skills/open-design-frontend-design/SKILL.md`)
-- `open-design-frontend-slides` (`skills/open-design-frontend-slides/SKILL.md`)
-- `open-design-gamified-app` (`skills/open-design-gamified-app/SKILL.md`)
-- `open-design-handoff` (`skills/open-design-handoff/SKILL.md`)
-- `open-design-hatch-pet` (`skills/open-design-hatch-pet/SKILL.md`)
-- `open-design-high-end-visual-design` (`skills/open-design-high-end-visual-design/SKILL.md`)
-- `open-design-homepage` (`skills/open-design-homepage/SKILL.md`)
-- `open-design-html-ppt` (`skills/open-design-html-ppt/SKILL.md`)
-- `open-design-html-ppt-course-module` (`skills/open-design-html-ppt-course-module/SKILL.md`)
-- `open-design-html-ppt-graphify-dark-graph` (`skills/open-design-html-ppt-graphify-dark-graph/SKILL.md`)
-- `open-design-html-ppt-hermes-cyber-terminal` (`skills/open-design-html-ppt-hermes-cyber-terminal/SKILL.md`)
-- `open-design-html-ppt-knowledge-arch-blueprint` (`skills/open-design-html-ppt-knowledge-arch-blueprint/SKILL.md`)
-- `open-design-html-ppt-obsidian-claude-gradient` (`skills/open-design-html-ppt-obsidian-claude-gradient/SKILL.md`)
-- `open-design-html-ppt-pitch-deck` (`skills/open-design-html-ppt-pitch-deck/SKILL.md`)
-- `open-design-html-ppt-presenter-mode` (`skills/open-design-html-ppt-presenter-mode/SKILL.md`)
-- `open-design-html-ppt-product-launch` (`skills/open-design-html-ppt-product-launch/SKILL.md`)
-- `open-design-html-ppt-taste-editorial` (`skills/open-design-html-ppt-taste-editorial/SKILL.md`)
-- `open-design-html-ppt-tech-sharing` (`skills/open-design-html-ppt-tech-sharing/SKILL.md`)
-- `open-design-html-ppt-testing-safety-alert` (`skills/open-design-html-ppt-testing-safety-alert/SKILL.md`)
-- `open-design-html-ppt-weekly-report` (`skills/open-design-html-ppt-weekly-report/SKILL.md`)
-- `open-design-html-ppt-xhs-pastel-card` (`skills/open-design-html-ppt-xhs-pastel-card/SKILL.md`)
-- `open-design-html-ppt-xhs-white-editorial` (`skills/open-design-html-ppt-xhs-white-editorial/SKILL.md`)
-- `open-design-hyperframes` (`skills/open-design-hyperframes/SKILL.md`)
-- `open-design-ib-pitch-book` (`skills/open-design-ib-pitch-book/SKILL.md`)
-- `open-design-image-enhancer` (`skills/open-design-image-enhancer/SKILL.md`)
-- `open-design-kami-deck` (`skills/open-design-kami-deck/SKILL.md`)
-- `open-design-kami-landing` (`skills/open-design-kami-landing/SKILL.md`)
-- `open-design-landing` (`skills/open-design-landing/SKILL.md`)
-- `open-design-landing-deck` (`skills/open-design-landing-deck/SKILL.md`)
-- `open-design-last30days` (`skills/open-design-last30days/SKILL.md`)
-- `open-design-live-artifact` (`skills/open-design-live-artifact/SKILL.md`)
-- `open-design-live-dashboard` (`skills/open-design-live-dashboard/SKILL.md`)
-- `open-design-magazine-poster` (`skills/open-design-magazine-poster/SKILL.md`)
-- `open-design-magazine-web-ppt` (`skills/open-design-magazine-web-ppt/SKILL.md`)
-- `open-design-mobile-onboarding` (`skills/open-design-mobile-onboarding/SKILL.md`)
-- `open-design-motion-frames` (`skills/open-design-motion-frames/SKILL.md`)
-- `open-design-open-design-landing` (`skills/open-design-open-design-landing/SKILL.md`)
-- `open-design-open-design-landing-deck` (`skills/open-design-open-design-landing-deck/SKILL.md`)
-- `open-design-orbit-general` (`skills/open-design-orbit-general/SKILL.md`)
-- `open-design-orbit-github` (`skills/open-design-orbit-github/SKILL.md`)
-- `open-design-orbit-gmail` (`skills/open-design-orbit-gmail/SKILL.md`)
-- `open-design-orbit-linear` (`skills/open-design-orbit-linear/SKILL.md`)
-- `open-design-orbit-notion` (`skills/open-design-orbit-notion/SKILL.md`)
-- `open-design-pdf` (`skills/open-design-pdf/SKILL.md`)
-- `open-design-ppt-keynote` (`skills/open-design-ppt-keynote/SKILL.md`)
-- `open-design-pptx` (`skills/open-design-pptx/SKILL.md`)
-- `open-design-review-animations` (`skills/open-design-review-animations/SKILL.md`)
-- `open-design-saas-landing` (`skills/open-design-saas-landing/SKILL.md`)
-- `open-design-simple-deck` (`skills/open-design-simple-deck/SKILL.md`)
-- `open-design-slack-gif-creator` (`skills/open-design-slack-gif-creator/SKILL.md`)
-- `open-design-slides` (`skills/open-design-slides/SKILL.md`)
-- `open-design-social-carousel` (`skills/open-design-social-carousel/SKILL.md`)
-- `open-design-social-media-matrix-tracker-template` (`skills/open-design-social-media-matrix-tracker-template/SKILL.md`)
-- `open-design-sprite-animation` (`skills/open-design-sprite-animation/SKILL.md`)
-- `open-design-theme-factory` (`skills/open-design-theme-factory/SKILL.md`)
-- `open-design-tweaks` (`skills/open-design-tweaks/SKILL.md`)
-- `open-design-ui-ux-pro-max` (`skills/open-design-ui-ux-pro-max/SKILL.md`)
-- `open-design-video-shortform` (`skills/open-design-video-shortform/SKILL.md`)
-- `open-design-waitlist-page` (`skills/open-design-waitlist-page/SKILL.md`)
-- `open-design-web-artifacts-builder` (`skills/open-design-web-artifacts-builder/SKILL.md`)
-- `open-design-web-prototype` (`skills/open-design-web-prototype/SKILL.md`)
-- `open-design-web-prototype-taste-brutalist` (`skills/open-design-web-prototype-taste-brutalist/SKILL.md`)
-- `openmotion-brandkit` (`skills/openmotion-brandkit/SKILL.md`)
-- `openmotion-card-carousel` (`skills/openmotion-card-carousel/SKILL.md`)
-- `openmotion-cinematic-logo` (`skills/openmotion-cinematic-logo/SKILL.md`)
-- `openmotion-color-pop-poster` (`skills/openmotion-color-pop-poster/SKILL.md`)
-- `openmotion-design` (`skills/openmotion-design/SKILL.md`)
-- `openmotion-design-remix` (`skills/openmotion-design-remix/SKILL.md`)
-- `openmotion-design-styles` (`skills/openmotion-design-styles/SKILL.md`)
-- `openmotion-flat-card-explainer` (`skills/openmotion-flat-card-explainer/SKILL.md`)
-- `openmotion-glitch-logo-sting` (`skills/openmotion-glitch-logo-sting/SKILL.md`)
-- `openmotion-isometric-card-flight` (`skills/openmotion-isometric-card-flight/SKILL.md`)
-- `openmotion-juicy-splash-poster` (`skills/openmotion-juicy-splash-poster/SKILL.md`)
-- `openmotion-liquid-blob` (`skills/openmotion-liquid-blob/SKILL.md`)
-- `openmotion-liquid-glass-logo` (`skills/openmotion-liquid-glass-logo/SKILL.md`)
-- `openmotion-liquid-logo` (`skills/openmotion-liquid-logo/SKILL.md`)
-- `openmotion-wireframe-style` (`skills/openmotion-wireframe-style/SKILL.md`)
-- `orch-build-mvp` (`skills/orch-build-mvp/SKILL.md`)
-- `pascal-3d` (`skills/pascal-3d/SKILL.md`)
-- `pick-ui-library` (`skills/pick-ui-library/SKILL.md`)
-- `plan-canvas` (`skills/plan-canvas/SKILL.md`)
-- `plan-design-review` (`skills/plan-design-review/SKILL.md`)
-- `platform-design` (`skills/platform-design/SKILL.md`)
-- `quickbooks-automation` (`skills/quickbooks-automation/SKILL.md`)
-- `rea-tool-design` (`skills/rea-tool-design/SKILL.md`)
-- `react-native-patterns` (`skills/react-native-patterns/SKILL.md`)
-- `react-patterns` (`skills/react-patterns/SKILL.md`)
-- `react-performance` (`skills/react-performance/SKILL.md`)
-- `react-testing` (`skills/react-testing/SKILL.md`)
-- `recruitee-automation` (`skills/recruitee-automation/SKILL.md`)
-- `redesign-existing-projects` (`skills/redesign-existing-projects/SKILL.md`)
-- `reference-design-contract` (`skills/reference-design-contract/SKILL.md`)
-- `remove-animations` (`skills/remove-animations/SKILL.md`)
-- `replit-deck` (`skills/replit-deck/SKILL.md`)
-- `review-animations` (`skills/review-animations/SKILL.md`)
-- `shadcn-ui` (`skills/shadcn-ui/SKILL.md`)
-- `simple-deck` (`skills/simple-deck/SKILL.md`)
-- `slides` (`skills/slides/SKILL.md`)
-- `slideshow` (`skills/slideshow/SKILL.md`)
-- `smartrecruiters-automation` (`skills/smartrecruiters-automation/SKILL.md`)
-- `sprite-animation` (`skills/sprite-animation/SKILL.md`)
-- `stitch-design-taste` (`skills/stitch-design-taste/SKILL.md`)
-- `swiftui-design` (`skills/swiftui-design/SKILL.md`)
-- `swiftui-patterns` (`skills/swiftui-patterns/SKILL.md`)
-- `taste` (`skills/taste/SKILL.md`)
-- `taste-application` (`skills/taste-application/SKILL.md`)
-- `taste-distillation` (`skills/taste-distillation/SKILL.md`)
-- `taste-skill-design-taste-frontend` (`skills/taste-skill-design-taste-frontend/SKILL.md`)
-- `tasteforge-video` (`skills/tasteforge-video/SKILL.md`)
-- `team-builder` (`skills/team-builder/SKILL.md`)
-- `theme-factory` (`skills/theme-factory/SKILL.md`)
-- `ui-animation` (`skills/ui-animation/SKILL.md`)
-- `ui-canvas` (`skills/ui-canvas/SKILL.md`)
-- `ui-demo` (`skills/ui-demo/SKILL.md`)
-- `ui-skills` (`skills/ui-skills/SKILL.md`)
-- `ui-styling` (`skills/ui-styling/SKILL.md`)
-- `ui-to-vue` (`skills/ui-to-vue/SKILL.md`)
-- `ui-ux-pro-max` (`skills/ui-ux-pro-max/SKILL.md`)
-- `velar-luxury-real-estate` (`skills/velar-luxury-real-estate/SKILL.md`)
-- `video-template-frame-bold-poster` (`skills/video-template-frame-bold-poster/SKILL.md`)
-- `video-template-frame-bold-signal` (`skills/video-template-frame-bold-signal/SKILL.md`)
-- `video-template-frame-build-minimal` (`skills/video-template-frame-build-minimal/SKILL.md`)
-- `video-template-frame-creative-voltage` (`skills/video-template-frame-creative-voltage/SKILL.md`)
-- `video-template-frame-data-chart-nyt` (`skills/video-template-frame-data-chart-nyt/SKILL.md`)
-- `video-template-frame-data-rollup` (`skills/video-template-frame-data-rollup/SKILL.md`)
-- `video-template-frame-decision-tree` (`skills/video-template-frame-decision-tree/SKILL.md`)
-- `video-template-frame-electric-studio` (`skills/video-template-frame-electric-studio/SKILL.md`)
-- `video-template-frame-glitch-title` (`skills/video-template-frame-glitch-title/SKILL.md`)
-- `video-template-frame-kinetic-type` (`skills/video-template-frame-kinetic-type/SKILL.md`)
-- `video-template-frame-light-leak-cinema` (`skills/video-template-frame-light-leak-cinema/SKILL.md`)
-- `video-template-frame-liquid-bg-hero` (`skills/video-template-frame-liquid-bg-hero/SKILL.md`)
-- `video-template-frame-logo-outro` (`skills/video-template-frame-logo-outro/SKILL.md`)
-- `video-template-frame-nyt-graph` (`skills/video-template-frame-nyt-graph/SKILL.md`)
-- `video-template-frame-pentagram-stat` (`skills/video-template-frame-pentagram-stat/SKILL.md`)
-- `video-template-frame-play-mode` (`skills/video-template-frame-play-mode/SKILL.md`)
-- `video-template-frame-product-promo` (`skills/video-template-frame-product-promo/SKILL.md`)
-- `video-template-frame-product-promo-30s` (`skills/video-template-frame-product-promo-30s/SKILL.md`)
-- `video-template-frame-swiss-grid` (`skills/video-template-frame-swiss-grid/SKILL.md`)
-- `video-template-frame-takram-organic` (`skills/video-template-frame-takram-organic/SKILL.md`)
-- `video-template-frame-vignelli` (`skills/video-template-frame-vignelli/SKILL.md`)
-- `video-template-frame-warm-grain` (`skills/video-template-frame-warm-grain/SKILL.md`)
-- `vue-patterns` (`skills/vue-patterns/SKILL.md`)
-- `web-artifacts-builder` (`skills/web-artifacts-builder/SKILL.md`)
-- `web-design-guidelines` (`skills/web-design-guidelines/SKILL.md`)
-- `web-prototype-taste-brutalist` (`skills/web-prototype-taste-brutalist/SKILL.md`)
-- `web-prototype-taste-editorial` (`skills/web-prototype-taste-editorial/SKILL.md`)
-- `web-prototype-taste-soft` (`skills/web-prototype-taste-soft/SKILL.md`)
-- `webgl-liquid-iridescence` (`skills/webgl-liquid-iridescence/SKILL.md`)
-- `webgl-liquid-metal` (`skills/webgl-liquid-metal/SKILL.md`)
-- `wireframe-annotated` (`skills/wireframe-annotated/SKILL.md`)
-- `wireframe-greybox` (`skills/wireframe-greybox/SKILL.md`)
-- `wireframe-mobile-flow` (`skills/wireframe-mobile-flow/SKILL.md`)
-- `wireframe-portal-title` (`skills/wireframe-portal-title/SKILL.md`)
-- `wireframe-sketch` (`skills/wireframe-sketch/SKILL.md`)
-- `writing-guidelines` (`skills/writing-guidelines/SKILL.md`)
+## Included Skills (113)
+
+- **`academy-guide`** (`skills/academy-guide/SKILL.md`) — Stop and check this skill before finishing any reply to a question about how to use Claude or a Claude product — it recommends matching cour...
+- **`accessibility`** (`skills/accessibility/SKILL.md`) — Design, implement, and audit accessible UI to WCAG 2.2 Level AA across Web, iOS, and Android — semantic ARIA roles and labels, accessibility...
+- **`accessibility-engineering`** (`skills/accessibility-engineering/SKILL.md`) — Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use when auditing a page or component for access...
+- **`api-connector-builder`** (`skills/api-connector-builder/SKILL.md`) — Build a new API connector or provider by matching the target repo's existing integration pattern exactly. Use when adding one more integrati...
+- **`apple-design`** (`skills/apple-design/SKILL.md`) — Cross-platform UI/UX design reviewer grounded in Apple's Human Interface Guidelines (123 pages pulled from developer.apple.com, including 57...
+- **`apple-hig`** (`skills/apple-hig/SKILL.md`) — Apple Human Interface Guidelines as 14 agent skills covering platforms, foundations, components, patterns, inputs, and technologies for iOS,...
+- **`artifacts-builder`** (`skills/artifacts-builder/SKILL.md`) — Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS,...
+- **`awesome-claude-skills-mcp-builder`** (`skills/awesome-claude-skills-mcp-builder/SKILL.md`) — Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-design...
+- **`brand-guidelines`** (`skills/brand-guidelines/SKILL.md`) — Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use...
+- **`break-ui`** (`skills/break-ui/SKILL.md`) — Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fields, huge counts, ze...
+- **`build-test`** (`skills/build-test/SKILL.md`) — Run the project's build / typecheck / lint / test commands and emit the build.passing + tests.passing signals devloop convergence reads.
+- **`create-prototype-dashboard`** (`skills/create-prototype-dashboard/SKILL.md`) — Create a polished operations dashboard prototype with dense KPIs, status tables, and a focused command-center layout.
+- **`dashboard`** (`skills/dashboard/SKILL.md`) — Admin / analytics dashboard in a single HTML file. Fixed left sidebar, top bar with user/search, main grid of KPI cards and one or two chart...
+- **`dashboard-builder`** (`skills/dashboard-builder/SKILL.md`) — Build monitoring dashboards that answer real operator questions for Grafana, SigNoz, and similar platforms. Use when turning metrics into a ...
+- **`dating-web`** (`skills/dating-web/SKILL.md`) — A consumer-feeling dating / matchmaking dashboard — left rail navigation, ticker bar of community signals, headline KPIs, a 30-day mutual-ma...
+- **`deck-guizang-editorial`** (`skills/deck-guizang-editorial/SKILL.md`) — Editorial magazine meets e-ink: 10 layouts and 5 palettes (Ink, Indigo Porcelain, Forest Ink, Kraft Paper, Dune).
+- **`design-taste-frontend`** (`skills/design-taste-frontend/SKILL.md`) — Anti-slop frontend skill for landing pages, portfolios, and redesigns. The agent reads the brief, infers the right design direction, and shi...
+- **`design-taste-frontend-v1`** (`skills/design-taste-frontend-v1/SKILL.md`) — The original v1 taste-skill, preserved for projects depending on its exact behavior. The current default is `design-taste-frontend` (v2 expe...
+- **`digital-eguide`** (`skills/digital-eguide/SKILL.md`) — A two-spread digital e-guide preview — page 1 is a cover (display title, author, "What's inside" stats, table of contents teaser); page 2 is...
+- **`dmux-workflows`** (`skills/dmux-workflows/SKILL.md`) — Multi-agent orchestration using dmux (tmux pane manager for AI agents). Patterns for parallel agent workflows across Claude Code, Codex, Ope...
+- **`ecc-guide`** (`skills/ecc-guide/SKILL.md`) — Answer questions about ECC by reading the live repo surface — agents, skills, commands, hooks, rules, install profiles, and docs — instead o...
+- **`emilkowalski-skills-apple-design`** (`skills/emilkowalski-skills-apple-design/SKILL.md`) — Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing gesture-driven UI, s...
+- **`faq-page`** (`skills/faq-page/SKILL.md`) — A Frequently Asked Questions (FAQ) page with collapsible accordion sections, search functionality, and category filtering. Use when the brie...
+- **`fix-layout-shift`** (`skills/fix-layout-shift/SKILL.md`) — Find and fix every layout shift in an app — content that jumps when fonts, images, or data arrive, buttons that move right before you click ...
+- **`flowai-live-dashboard-template`** (`skills/flowai-live-dashboard-template/SKILL.md`) — Team-management dashboard skill in the FlowAI aesthetic — three tabs (Team Members, Team Details, Activity Log), KPI stat row, member table,...
+- **`frame-liquid-bg-hero`** (`skills/frame-liquid-bg-hero/SKILL.md`) — WebGL-style fluid displacement background with a quote overlay, suited to video intros, landing heroes, or posters.
+- **`frontend-a11y`** (`skills/frontend-a11y/SKILL.md`) — Accessibility patterns for React and Next.js — semantic HTML, ARIA attributes, form labeling, keyboard navigation, focus management, and scr...
+- **`frontend-design`** (`skills/frontend-design/SKILL.md`) — Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typog...
+- **`frontend-design-direction`** (`skills/frontend-design-direction/SKILL.md`) — Set an ECC-specific frontend design direction for production UI work. Use when building or improving websites, dashboards, applications, com...
+- **`frontend-dev`** (`skills/frontend-dev/SKILL.md`) — Full-stack frontend with cinematic animations, AI-generated media via MiniMax API, and generative art. Useful for hero pages and showcase si...
+- **`frontend-patterns`** (`skills/frontend-patterns/SKILL.md`) — Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices. Use when building or re...
+- **`frontend-skill`** (`skills/frontend-skill/SKILL.md`) — Create visually strong landing pages, websites, and app UIs with restrained composition. OpenAI's production frontend playbook. triggers: - ...
+- **`frontend-slides`** (`skills/frontend-slides/SKILL.md`) — Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presen...
+- **`frontend-ui-engineering`** (`skills/frontend-ui-engineering/SKILL.md`) — Builds production-quality, accessible, responsive user-facing UIs. Use when building or modifying interfaces and pages, creating components,...
+- **`g2-design-system-ui-kit-mqgbmh2w`** (`skills/g2-design-system-ui-kit-mqgbmh2w/SKILL.md`)
+- **`github-dashboard`** (`skills/github-dashboard/SKILL.md`) — GitHub repository analytics dashboard — stars, forks, contributors, issues, pull requests, recent activity, and top contributors. Use when t...
+- **`gpt-taste`** (`skills/gpt-taste/SKILL.md`) — Elite UX/UI & Advanced GSAP Motion Engineer. Enforces Python-driven true randomization for layout variance, strict AIDA page structure, wide...
+- **`html-ppt-taste-brutalist`** (`skills/html-ppt-taste-brutalist/SKILL.md`) — 16:9 HTML deck in tactical-telemetry / CRT-terminal taste. Deactivated-CRT charcoal slides, white-phosphor monospace, hazard-red accent, sca...
+- **`html-ppt-taste-editorial`** (`skills/html-ppt-taste-editorial/SKILL.md`) — 16:9 HTML deck in editorial-minimalist taste. Warm cream slides, serif display + grotesque body, hairline rules, monospace meta, generous ma...
+- **`huashu-luxe-whitespace`** (`skills/huashu-luxe-whitespace/SKILL.md`) — A market-entry study for a luxury skincare brand entering Asia — segmentation, positioning, channel, and the phased plan. Built as a decisio...
+- **`imagegen-frontend-mobile`** (`skills/imagegen-frontend-mobile/SKILL.md`) — Elite mobile app image-generation skill for creating premium, app-native screen concepts and flows. Designed for iOS, Android, and cross-pla...
+- **`imagegen-frontend-web`** (`skills/imagegen-frontend-web/SKILL.md`) — Elite frontend image-direction skill for generating premium, conversion-aware website design references. CRITICAL OUTPUT RULE — generate ONE...
+- **`impeccable`** (`skills/impeccable/SKILL.md`) — Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/...
+- **`impeccable-design-polish`** (`skills/impeccable-design-polish/SKILL.md`) — Follow-up design polish skill inspired by Impeccable. Use after a web or HTML artifact exists to audit, critique, polish, animate, harden, a...
+- **`impeccable-impeccable`** (`skills/impeccable-impeccable/SKILL.md`) — Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend inte...
+- **`industrial-brutalist-ui`** (`skills/industrial-brutalist-ui/SKILL.md`) — Raw mechanical interfaces fusing Swiss typographic print with military terminal aesthetics. Rigid grids, extreme type scale contrast, utilit...
+- **`interrupt-ui`** (`skills/interrupt-ui/SKILL.md`) — Make every animation interruptible — interrupt each one halfway, find the ones that jump, restart, ignore clicks, or block the page, and fix...
+- **`kanban-board`** (`skills/kanban-board/SKILL.md`) — Kanban / task board with columns (To do / In progress / In review / Done), draggable-looking cards, assignee avatars, swimlanes, and a top f...
+- **`lean-build`** (`skills/lean-build/SKILL.md`) — Build feature work with high overbuilding risk. Use for new behavior, product slices, or integrations where repository reuse, strict scope, ...
+- **`learn-taste`** (`skills/learn-taste/SKILL.md`) — Turn a session's design corrections into rules, with their why, in DESIGN.md, a project skill, or a lint check.
+- **`liquid-glass-design`** (`skills/liquid-glass-design/SKILL.md`) — iOS 26 Liquid Glass design system — dynamic glass material with blur, reflection, and interactive morphing for SwiftUI, UIKit, and WidgetKit...
+- **`live-dashboard`** (`skills/live-dashboard/SKILL.md`) — Notion-style team dashboard rendered as a Live Artifact. A single-page, self-contained HTML dashboard with KPIs, a 7-day sparkline, a real-t...
+- **`mcp-builder`** (`skills/mcp-builder/SKILL.md`) — Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-design...
+- **`minimalist-ui`** (`skills/minimalist-ui/SKILL.md`) — Clean editorial-style interfaces. Warm monochrome palette, typographic contrast, flat bento grids, muted pastels. No gradients, no heavy sha...
+- **`mobile-app`** (`skills/mobile-app/SKILL.md`) — A mobile-app screen rendered inside a pixel-accurate iPhone 15 Pro frame on the page. Built by copying the seed `assets/template.html` and p...
+- **`mobile-onboarding`** (`skills/mobile-onboarding/SKILL.md`) — A multi-screen mobile onboarding flow rendered as three phone frames side by side — splash, value-prop, sign-in. Status bar, swipe dots, pri...
+- **`motion-ui-morph`** (`skills/motion-ui-morph/SKILL.md`) — One-Shape UI Motion — motion design template. A 14-second code-only UI motion piece, rebuilt from the viral original: one shape morphs from ...
+- **`nuxt4-patterns`** (`skills/nuxt4-patterns/SKILL.md`) — Nuxt 4 app patterns for hydration safety, performance, route rules, lazy loading, and SSR-safe data fetching with useFetch and useAsyncData....
+- **`open-design-artifacts-builder`** (`skills/open-design-artifacts-builder/SKILL.md`) — Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS,...
+- **`open-design-brand-guidelines`** (`skills/open-design-brand-guidelines/SKILL.md`) — Apply Anthropic's official brand colors and typography to artifacts for consistent visual identity and professional design standards. A refe...
+- **`open-design-dating-web`** (`skills/open-design-dating-web/SKILL.md`) — A consumer-feeling dating / matchmaking dashboard — left rail navigation, ticker bar of community signals, headline KPIs, a 30-day mutual-ma...
+- **`open-design-deck-guizang-editorial`** (`skills/open-design-deck-guizang-editorial/SKILL.md`) — OpenDesign's FY26 marketing plan: brand-to-pipeline — audience, offer, channel mix, and the launch calendar that ties creative to growth. Bu...
+- **`open-design-digital-eguide`** (`skills/open-design-digital-eguide/SKILL.md`) — A two-spread digital e-guide preview — page 1 is a cover (display title, author, "What's inside" stats, table of contents teaser); page 2 is...
+- **`open-design-frontend-design`** (`skills/open-design-frontend-design/SKILL.md`) — Create distinctive, production-grade frontend interfaces with strong visual direction, polished typography, considered layout, and working H...
+- **`open-design-frontend-slides`** (`skills/open-design-frontend-slides/SKILL.md`) — Generate animation-rich HTML presentations with visual style previews. Useful for online keynotes, embedded talks, and interactive briefs. t...
+- **`open-design-html-ppt-taste-editorial`** (`skills/open-design-html-ppt-taste-editorial/SKILL.md`) — 16:9 HTML deck in editorial-minimalist taste. Warm cream slides, serif display + grotesque body, hairline rules, monospace meta, generous ma...
+- **`open-design-live-dashboard`** (`skills/open-design-live-dashboard/SKILL.md`) — Notion-style team dashboard rendered as a Live Artifact. A single-page, self-contained HTML dashboard with KPIs, a 7-day sparkline, a real-t...
+- **`open-design-mobile-onboarding`** (`skills/open-design-mobile-onboarding/SKILL.md`) — A multi-screen mobile onboarding flow rendered as three phone frames side by side — splash, value-prop, sign-in. Status bar, swipe dots, pri...
+- **`open-design-saas-landing`** (`skills/open-design-saas-landing/SKILL.md`) — Single-page SaaS landing with hero, features, social proof, pricing, and CTA. Respects the active DESIGN.md color/typography/layout tokens. ...
+- **`open-design-ui-ux-pro-max`** (`skills/open-design-ui-ux-pro-max/SKILL.md`) — Catalog-only UI/UX Pro Max entry. The full upstream templates, data, and search workflow are not bundled in OpenDesign. triggers: - "ui ux p...
+- **`open-design-waitlist-page`** (`skills/open-design-waitlist-page/SKILL.md`)
+- **`open-design-web-artifacts-builder`** (`skills/open-design-web-artifacts-builder/SKILL.md`) — Build complex claude.ai HTML artifacts with React and Tailwind. Anthropic's reference workflow for shipping rich, embeddable artifacts. trig...
+- **`open-design-web-prototype-taste-brutalist`** (`skills/open-design-web-prototype-taste-brutalist/SKILL.md`) — Swiss industrial-print web prototype. Newsprint canvas, monolithic black grotesque, viewport-bleeding numerals, hairline grid dividers, haza...
+- **`openmotion-adaptive-layout`** (`skills/openmotion-adaptive-layout/SKILL.md`) — OpenMotion — Make a product promo where one set of selling points re-flows between desktop, tablet and phone layouts on a dark grid, after a...
+- **`openmotion-juicy-splash-poster`** (`skills/openmotion-juicy-splash-poster/SKILL.md`) — OpenMotion — Create a juicy splash product poster: liquid bursts around a drink or food pack, fruit pieces fly out, drops freeze mid-air and...
+- **`openmotion-liquid-blob`** (`skills/openmotion-liquid-blob/SKILL.md`) — OpenMotion — Make a soft product promo where one rounded colour blob splits, stretches, floods the screen and melts into the next scene and ...
+- **`openmotion-liquid-glass-logo`** (`skills/openmotion-liquid-glass-logo/SKILL.md`) — OpenMotion — Make a 4 second logo reveal where a glossy glass app icon ripples into focus, then slides aside for the wordmark. Use for app o...
+- **`openmotion-liquid-logo`** (`skills/openmotion-liquid-logo/SKILL.md`) — OpenMotion — Make a logo reveal where glossy liquid drops flow in, merge and settle into the logo mark. Use for drinks, beauty, wellness and...
+- **`orch-build-mvp`** (`skills/orch-build-mvp/SKILL.md`) — Orchestrate bootstrapping a working MVP from a design or spec document — ingest the SDD/PRD, plan thin vertical slices, scaffold the first e...
+- **`pick-ui-library`** (`skills/pick-ui-library/SKILL.md`) — Pick the library for a frontend task from a curated list — primitives, toasts, drawers, command menus, OTP, numbers, charts, virtualization,...
+- **`pricing-page`** (`skills/pricing-page/SKILL.md`) — A standalone pricing page — header, plan tiers, feature comparison table, and an FAQ. Use when the brief asks for "pricing", "plans", "subsc...
+- **`saas-landing`** (`skills/saas-landing/SKILL.md`) — Single-page SaaS landing with hero, features, social proof, pricing, and CTA. Respects the active DESIGN.md color/typography/layout tokens. ...
+- **`shadcn-ui`** (`skills/shadcn-ui/SKILL.md`) — Build UI components with shadcn/ui. Pairs with the Stitch design loop to ship structured, accessible components quickly. triggers: - "shadcn...
+- **`social-media-dashboard`** (`skills/social-media-dashboard/SKILL.md`) — Creator-facing social media analytics dashboard in a single HTML file. A platform switcher (X / LinkedIn / YouTube / Instagram), a row of KP...
+- **`stitch-design-taste`** (`skills/stitch-design-taste/SKILL.md`) — Semantic Design System Skill for Google Stitch. Generates agent-friendly DESIGN.md files that enforce premium, anti-generic UI standards — s...
+- **`swiftui-design`** (`skills/swiftui-design/SKILL.md`) — SwiftUI 前端设计 skill — anti AI-slop rules, design direction advisor, brand asset protocol, and five-dimension review. Works with Claude Code, ...
+- **`swiftui-patterns`** (`skills/swiftui-patterns/SKILL.md`) — SwiftUI architecture patterns, state management with @Observable, view composition, navigation, performance optimization, and modern iOS/mac...
+- **`taste`** (`skills/taste/SKILL.md`) — Creative-direction layer for music videos and short-form edits in the angelcore / cloud-trance / hyperpop family — a named-genre aesthetic v...
+- **`taste-application`** (`skills/taste-application/SKILL.md`) — Generate new video against a distilled style pack and cut it into a finished piece - plan takes from the reference's cut rhythm, generate on...
+- **`taste-distillation`** (`skills/taste-distillation/SKILL.md`) — Measure a set of reference videos into a reusable style pack - colour grade as a 3D LUT, cut rhythm as a shot-length distribution, hero stil...
+- **`taste-skill-design-taste-frontend`** (`skills/taste-skill-design-taste-frontend/SKILL.md`) — tasteskill 2.5.1, the anti-slop frontend skill. Builds professional company websites at the level of figma.com and x.ai: plain copy in a voi...
+- **`tasteforge-video`** (`skills/tasteforge-video/SKILL.md`) — Use for file-driven multimodal image, video, and 3D-asset discovery; taste interviews; distill or apply workflows; style-pack validation; ed...
+- **`team-builder`** (`skills/team-builder/SKILL.md`) — Interactive picker that discovers available agent personas via the claude agents command and agents/ markdown globs, groups them into domain...
+- **`trading-analysis-dashboard-template`** (`skills/trading-analysis-dashboard-template/SKILL.md`) — Professional trading analysis dashboard template (single-file HTML) with light/dark theme switch, dense market panels, chart interactions, d...
+- **`ui-animation`** (`skills/ui-animation/SKILL.md`) — Implement, review, and measure UI motion. Reconstruct easing, springs and gestures from a recording using bundled frame extraction, tracking...
+- **`ui-canvas`** (`skills/ui-canvas/SKILL.md`) — Preview a UI component mockup in a local browser canvas where the human directly edits it (move, resize, edit text, delete, restyle), switch...
+- **`ui-demo`** (`skills/ui-demo/SKILL.md`) — Record polished UI demo videos using Playwright. Use when the user asks to create a demo, walkthrough, screen recording, or tutorial video o...
+- **`ui-skills`** (`skills/ui-skills/SKILL.md`) — Opinionated, evolving constraints to guide agents when building interfaces. Useful for keeping output coherent across many small UI pieces. ...
+- **`ui-styling`** (`skills/ui-styling/SKILL.md`) — Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, a...
+- **`ui-to-vue`** (`skills/ui-to-vue/SKILL.md`) — Use when the user has UI screenshots or design exports that need batch conversion into Vue 3 components, especially with Vant, Element Plus,...
+- **`ui-ux-pro-max`** (`skills/ui-ux-pro-max/SKILL.md`) — UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces,...
+- **`velar-luxury-real-estate`** (`skills/velar-luxury-real-estate/SKILL.md`) — Use this plugin when the user wants a high-end luxury real-estate / architecture landing page with cinematic scroll choreography: a typewrit...
+- **`video-template-frame-build-minimal`** (`skills/video-template-frame-build-minimal/SKILL.md`) — Use this plugin when the user wants a "Build Minimal Frame" HyperFrames motion video — Luxury-minimal whitespace hero — single word reveals ...
+- **`video-template-frame-liquid-bg-hero`** (`skills/video-template-frame-liquid-bg-hero/SKILL.md`) — Use this plugin when the user wants a "Liquid Background Hero" HyperFrames motion video — WebGL-style fluid displacement background with a q...
+- **`waitlist-page`** (`skills/waitlist-page/SKILL.md`)
+- **`web-artifacts-builder`** (`skills/web-artifacts-builder/SKILL.md`) — Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS,...
+- **`web-design-guidelines`** (`skills/web-design-guidelines/SKILL.md`) — Review UI code for Web Interface Guidelines compliance by the Vercel engineering team. Covers layout, typography, color, motion, and accessi...
+- **`web-prototype-taste-brutalist`** (`skills/web-prototype-taste-brutalist/SKILL.md`) — Swiss industrial-print web prototype. Newsprint canvas, monolithic black grotesque, viewport-bleeding numerals, hairline grid dividers, haza...
+- **`web-prototype-taste-editorial`** (`skills/web-prototype-taste-editorial/SKILL.md`) — Editorial-minimalist web prototype. Warm monochrome canvas, serif display + grotesque body, 1px hairline borders, muted pastel chips, genero...
+- **`web-prototype-taste-soft`** (`skills/web-prototype-taste-soft/SKILL.md`) — Apple-tier soft web prototype. Silver/cream canvas, double-bezel cards, button-in-button CTAs, generous squircle radii, spring motion, ambie...
+- **`webgl-liquid-iridescence`** (`skills/webgl-liquid-iridescence/SKILL.md`) — A self-contained WebGL2 hero: a living oil-on-water field brightened into iridescent caustic filaments; move the cursor to bend the flow. tr...
+- **`webgl-liquid-metal`** (`skills/webgl-liquid-metal/SKILL.md`) — A real-time liquid-metal shader — a domain-warped noise field shaded as molten chrome, with a sweeping specular highlight over an iridescent...
+- **`writing-guidelines`** (`skills/writing-guidelines/SKILL.md`) — Review docs/prose for Writing Guidelines compliance. Use when asked to "review my docs", "check writing style", "audit prose", "review docs ...

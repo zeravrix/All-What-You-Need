@@ -1,0 +1,12 @@
+{
+  "name": "all-what-you-need",
+  "version": "2.1.0",
+  "description": "2,036+ deduplicated AI agent skills, 19 /all-* domain meta-bundles, always-on rules, agy-fast MCP & 3,030+ offline playbooks.",
+  "author": {
+    "name": "zeravrix",
+    "url": "https://github.com/zeravrix"
+  },
+  "repository": "https://github.com/zeravrix/all-what-you-need",
+  "license": "MIT",
+  "skills": "./skills"
+}

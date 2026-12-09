@@ -1,0 +1,14 @@
+{
+  "name": "all-what-you-need",
+  "owner": {
+    "name": "zeravrix",
+    "url": "https://github.com/zeravrix"
+  },
+  "plugins": [
+    {
+      "name": "all-what-you-need",
+      "source": "./",
+      "description": "2,036+ deduplicated AI agent skills, 19 /all-* domain meta-bundles, always-on rules, and 3,030+ offline playbooks."
+    }
+  ]
+}

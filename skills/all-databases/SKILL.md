@@ -1,0 +1,29 @@
+---
+name: all-databases
+description: Activate and orchestrate ALL SQL, Postgres, BigQuery, Spanner, AlloyDB, Firestore, Redis, MySQL, Prisma, and migration skills. Use for /all-databases or any database schema or query task.
+---
+
+# All Database, SQL & Data Engineering Skills (9 Skills)
+
+**When to use:** Designing schemas, optimizing SQL queries, running migrations, or working with BigQuery/Postgres/Firestore/Redis.
+
+This meta-skill bundles **9** specialized skills so you and your AI agent can activate the entire domain with one command (`/all-databases`) instead of listing skills one by one.
+
+## Auto-Execution Protocol
+
+1. **Scan the Detailed Index Below**: Pick the 2–6 skills whose descriptions match the exact task at hand.
+2. **Load in Parallel**: Read their `SKILL.md` files in parallel (using `read_file` or `read_slices`).
+3. **Apply Combined Standards**: Follow all non-conflicting rules simultaneously, keeping active global rules (`i-have-adhd`, `ponytail`, `agy-fast`) in force.
+4. **Need More?**: Search the 3,030+ offline catalog with `python3 ~/.gemini/config/skills/agentic-awesome-skills/scripts/search.py "<keyword>"`.
+
+## Included Skills (9)
+
+- **`clickhouse-io`** (`skills/clickhouse-io/SKILL.md`) — ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-performance analytical workloads. ...
+- **`database-migrations`** (`skills/database-migrations/SKILL.md`) — Safe, reversible database migration patterns: forward-only production changes, expand-contract zero-downtime renames, concurrent indexes, ba...
+- **`mysql-patterns`** (`skills/mysql-patterns/SKILL.md`) — MySQL and MariaDB schema, query, indexing, transaction, replication, and connection-pool patterns for production backends. Use when designin...
+- **`postgres-patterns`** (`skills/postgres-patterns/SKILL.md`) — PostgreSQL database patterns for query optimization, schema design, indexing, and security. Based on Supabase best practices. Use when desig...
+- **`prisma-patterns`** (`skills/prisma-patterns/SKILL.md`) — Prisma ORM patterns for TypeScript backends — schema design, query optimization, transactions, pagination, and critical traps like updateMan...
+- **`redis-patterns`** (`skills/redis-patterns/SKILL.md`) — Redis data structure patterns, caching strategies, distributed locks, rate limiting, pub/sub, and connection management for production appli...
+- **`scientific-db-openalex-database`** (`skills/scientific-db-openalex-database/SKILL.md`) — OpenAlex REST API workflows for cross-disciplinary literature search, DOI/PMID lookup, open-access links, citation counts, and reproducible ...
+- **`scientific-db-pubmed-database`** (`skills/scientific-db-pubmed-database/SKILL.md`) — Direct PubMed and NCBI E-utilities search workflows for biomedical literature, MeSH queries, PMID lookup, citation retrieval, and API-backed...
+- **`scientific-db-uspto-database`** (`skills/scientific-db-uspto-database/SKILL.md`) — USPTO patent and trademark data workflow for official record lookup, PatentSearch queries, TSDR checks, assignment data, and reproducible IP...

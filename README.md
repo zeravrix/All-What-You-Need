@@ -4,35 +4,45 @@
 
 <br />
 
-[![Core Skills](https://img.shields.io/badge/Core_Skills-2,027-38bdf8?style=for-the-badge)](./CATALOG.md)
-[![Meta Bundles](https://img.shields.io/badge/Meta_Bundles-9%20(%2Fall--*)-f472b6?style=for-the-badge)](#-the-all--meta-skills)
+[![Core Skills](https://img.shields.io/badge/Core_Skills-2,037-38bdf8?style=for-the-badge)](./CATALOG.md)
+[![Meta Bundles](https://img.shields.io/badge/Meta_Bundles-19%20(%2Fall--*)-f472b6?style=for-the-badge)](#-the-19-all--meta-skills)
 [![Offline Catalog](https://img.shields.io/badge/Offline_Catalog-3,030%2B-818cf8?style=for-the-badge)](./catalog/skills)
 [![License](https://img.shields.io/badge/License-MIT-eab308?style=for-the-badge)](./LICENSE)
-[![Agents](https://img.shields.io/badge/Works_With-Antigravity%20%7C%20Claude%20%7C%20Codex%20%7C%20Cursor%20%7C%20Gemini-34d399?style=for-the-badge)](#-quick-install)
+[![skills.sh](https://img.shields.io/badge/skills.sh-npx%20skills%20add-34d399?style=for-the-badge)](#-quick-install)
 
-**One deduplicated repository containing every skill, `/all-*` domain bundle, always-on rule, MCP accelerator, and offline playbook an AI coding agent needs.**
+**One deduplicated repository containing every skill, 19 `/all-*` domain bundles, always-on rules, MCP accelerators, and offline playbooks an AI coding agent needs.**
 
-[Browse Full Catalog](./CATALOG.md) · [`/all-*` Meta-Skills](#-the-all--meta-skills) · [Quick Install](#-quick-install) · [Upstream Attribution](#-upstream-repositories--attribution)
+[Browse Full Catalog](./CATALOG.md) · [19 `/all-*` Meta-Skills](#-the-19-all--meta-skills) · [Quick Install](#-quick-install) · [Upstream Attribution](#-upstream-repositories--attribution)
 
 </div>
 
 ---
 
-## 🎯 The `/all-*` Meta-Skills
+## 🎯 The 19 `/all-*` Meta-Skills
 
-Instead of invoking individual skills one by one, invoke (or let the agent auto-trigger) a single `/all-*` meta-skill to orchestrate **all** skills of that domain together:
+Instead of invoking individual skills one by one, invoke (or let your AI agent auto-trigger) a single `/all-*` meta-skill. Each bundle includes a **detailed, annotated index** of every matching skill so the agent picks the exact right playbooks automatically:
 
-| Meta-Skill | Skills Included | Use When | Link |
+| Meta-Skill | Skills | Best For | Link |
 | :--- | :---: | :--- | :--- |
-| **`/all-ui`** | **308** | Any UI/UX, frontend design, animation, Apple HIG, logo, or design-system work | [`skills/all-ui`](./skills/all-ui/SKILL.md) |
-| **`/all-engineering`** | **265** | Debugging, TDD, code review, refactoring, planning, architecture, CI/CD | [`skills/all-engineering`](./skills/all-engineering/SKILL.md) |
-| **`/all-video`** | **204** | Video production, motion graphics, OpenMotion, Hyperframes, Stickman, Shotcraft, PixelFX | [`skills/all-video`](./skills/all-video/SKILL.md) |
-| **`/all-writing`** | **119** | Humanizer, anti-AI-slop, Obsidian/Wiki knowledge bases, docs, ADRs, brag docs | [`skills/all-writing`](./skills/all-writing/SKILL.md) |
-| **`/all-research`** | **54** | Deep research, `graphify` AST knowledge graph, `find-skills`, `SkillSpector`, idea refinement | [`skills/all-research`](./skills/all-research/SKILL.md) |
-| **`/all-security`** | **37** | OWASP, `vibesec`, Cloudflare `security-audit-skill`, hardening, auth & secrets | [`skills/all-security`](./skills/all-security/SKILL.md) |
-| **`/all-cloud-devops`** | **37** | GCP, AWS, Azure, Cloudflare, Kubernetes, Docker, Terraform, Firebase | [`skills/all-cloud-devops`](./skills/all-cloud-devops/SKILL.md) |
-| **`/all-rust`** | **5** | Rust engineering, systems programming, Cargo, `rust-anything` | [`skills/all-rust`](./skills/all-rust/SKILL.md) |
-| **`/all-skills`** | **All 2,027+** | Master router across every core skill and the 3,030+ offline catalog | [`skills/all-skills`](./skills/all-skills/SKILL.md) |
+| **`/all-ui`** | **113** | Web/mobile UIs, frontend design, `taste`, `impeccable`, Apple HIG, a11y, Tailwind | [`skills/all-ui`](./skills/all-ui/SKILL.md) |
+| **`/all-slides-decks`** | **163** | HTML PPTs, pitch decks, keynotes, editorial posters, X/Xiaohongshu cards | [`skills/all-slides-decks`](./skills/all-slides-decks/SKILL.md) |
+| **`/all-3d-webgl`** | **22** | WebGL shaders, Three.js, `pascal-3d`, `pixelfx`, 3D device mockups | [`skills/all-3d-webgl`](./skills/all-3d-webgl/SKILL.md) |
+| **`/all-video`** | **229** | OpenMotion, Hyperframes, Remotion, GSAP, Stickman, Video Shotcraft | [`skills/all-video`](./skills/all-video/SKILL.md) |
+| **`/all-image-audio`** | **53** | Imagen, Fal AI, Venice AI, SVG logo design, app icons, speech & music | [`skills/all-image-audio`](./skills/all-image-audio/SKILL.md) |
+| **`/all-brand-figma`** | **34** | Figma MCP workflows, design systems, design tokens, brand voice & colors | [`skills/all-brand-figma`](./skills/all-brand-figma/SKILL.md) |
+| **`/all-automation`** | **833** | SaaS, CRM, email, scraping, GitHub/Notion/Slack API automations | [`skills/all-automation`](./skills/all-automation/SKILL.md) |
+| **`/all-engineering`** | **41** | Architecture, API design, code review, refactoring, `ponytail`, `delete-comment` | [`skills/all-engineering`](./skills/all-engineering/SKILL.md) |
+| **`/all-testing-debug`** | **54** | TDD, E2E testing, systematic debugging, Playwright/DevTools, `unlazy` gates | [`skills/all-testing-debug`](./skills/all-testing-debug/SKILL.md) |
+| **`/all-planning`** | **50** | `planning-with-files`, specs, brainstorming, `grilling`, subagent orchestration | [`skills/all-planning`](./skills/all-planning/SKILL.md) |
+| **`/all-security`** | **34** | `vibesec`, Cloudflare `security-audit`, OWASP, hardening, auth & compliance | [`skills/all-security`](./skills/all-security/SKILL.md) |
+| **`/all-databases`** | **9** | Postgres, BigQuery, Spanner, AlloyDB, Firestore, Redis, MySQL, Prisma | [`skills/all-databases`](./skills/all-databases/SKILL.md) |
+| **`/all-cloud-devops`** | **18** | GCP, Firebase, Docker, Kubernetes, Terraform, CI/CD, Cloudflare, observability | [`skills/all-cloud-devops`](./skills/all-cloud-devops/SKILL.md) |
+| **`/all-languages`** | **58** | Python, TypeScript/JS, Go, Rust, Swift, Kotlin, Flutter/Dart, Java, C++, Rails | [`skills/all-languages`](./skills/all-languages/SKILL.md) |
+| **`/all-rust`** | **3** | Rust systems engineering, Cargo, async Rust, `rust-anything` | [`skills/all-rust`](./skills/all-rust/SKILL.md) |
+| **`/all-writing`** | **69** | `humanizer`, `no-ai-slop`, `brag`, technical docs, ADRs, DOCX/PDF/XLSX, `caveman` | [`skills/all-writing`](./skills/all-writing/SKILL.md) |
+| **`/all-obsidian-pkm`** | **15** | Obsidian Markdown, Bases, Canvas, `defuddle`, Wiki ingest/query/lint/fold | [`skills/all-obsidian-pkm`](./skills/all-obsidian-pkm/SKILL.md) |
+| **`/all-research`** | **38** | `graphify` AST knowledge graph, `find-skills`, `SkillSpector`, deep/market research | [`skills/all-research`](./skills/all-research/SKILL.md) |
+| **`/all-skills`** | **All 2,037+** | Master router across every `/all-*` bundle and the 3,030+ offline catalog | [`skills/all-skills`](./skills/all-skills/SKILL.md) |
 
 ---
 
@@ -42,31 +52,44 @@ Instead of invoking individual skills one by one, invoke (or let the agent auto-
 flowchart LR
     U["User Prompt"] --> R["Always-On Rules<br/>(i-have-adhd · ponytail · agy-fast)"]
     R --> D{"Agent Semantic Router"}
-    D -->|UI / Design| UI["/all-ui (308 skills)"]
-    D -->|Security / Audit| SEC["/all-security (37 skills)"]
-    D -->|Video / Motion| VID["/all-video (204 skills)"]
-    D -->|Engineering / Debug| ENG["/all-engineering (265 skills)"]
-    D -->|Writing / Obsidian| WRI["/all-writing (119 skills)"]
+    D -->|UI / Slides / 3D| UI["/all-ui · /all-slides-decks · /all-3d-webgl"]
+    D -->|Video / Image / Brand| VID["/all-video · /all-image-audio · /all-brand-figma"]
+    D -->|Code / Test / Plan| ENG["/all-engineering · /all-testing-debug · /all-planning"]
+    D -->|Security / Cloud / DB| SEC["/all-security · /all-cloud-devops · /all-databases"]
+    D -->|Writing / Obsidian| WRI["/all-writing · /all-obsidian-pkm"]
     D -->|Codebase / Speed| FAST["graphify · agy-fast MCP (5 eager tools)"]
-    D -->|Specialized Domain| CAT["agentic-awesome-skills (3,030+ offline)"]
+    D -->|Specialized Domain| CAT["/all-automation (833) · catalog (3,030+)"]
 ```
 
 ---
 
 ## 🚀 Quick Install
 
-### Option 1: One-Command Global Install (Antigravity / Gemini)
+### Option 1: `skills.sh` CLI (Claude, Cursor, Codex, Gemini, Antigravity)
+
+```bash
+# List all available skills in this repo
+npx skills add zeravrix/all-what-you-need --list
+
+# Install a specific /all-* bundle or individual skill
+npx skills add zeravrix/all-what-you-need@all-ui
+npx skills add zeravrix/all-what-you-need@all-security
+```
+
+### Option 2: Claude Code Plugin Marketplace
+
+```text
+/plugin marketplace add zeravrix/all-what-you-need
+```
+
+### Option 3: One-Command Full Global Install (Antigravity / Gemini)
 
 ```bash
 git clone --depth 1 https://github.com/zeravrix/all-what-you-need.git /tmp/all-what-you-need
 bash /tmp/all-what-you-need/install.sh
 ```
 
-### Option 2: Project-Scoped (Any Repo)
-
-Copy `skills/` into `.agents/skills/` (or `.claude/skills/`) at the root of your repository, or reference [`skills.json`](./skills.json).
-
-### Option 3: Search the 3,030+ Offline Catalog
+### Option 4: Search the 3,030+ Offline Catalog
 
 ```bash
 python3 skills/agentic-awesome-skills/scripts/search.py "kubernetes"

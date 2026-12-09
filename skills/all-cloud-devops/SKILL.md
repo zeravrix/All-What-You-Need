@@ -1,54 +1,38 @@
 ---
 name: all-cloud-devops
-description: Activate and orchestrate ALL cloud (GCP, AWS, Azure, Cloudflare, Firebase), Kubernetes, Docker, Terraform, and observability skills in this repository in one command. Use for /all-cloud-devops or any deployment/infrastructure task.
+description: Activate and orchestrate ALL GCP, Firebase, Docker, Kubernetes, Terraform, CI/CD, Cloudflare, and observability skills. Use for /all-cloud-devops or any deployment or infra task.
 ---
 
-# All Cloud, DevOps & Infrastructure Skills (37 Skills)
+# All Cloud, DevOps & Infrastructure Skills (18 Skills)
 
-This meta-skill bundles **37** specialized skills in this category so you never have to invoke them one by one.
+**When to use:** Deploying apps, writing Docker/Terraform/K8s configs, setting up CI/CD, or troubleshooting cloud pipelines.
 
-## Execution Protocol
+This meta-skill bundles **18** specialized skills so you and your AI agent can activate the entire domain with one command (`/all-cloud-devops`) instead of listing skills one by one.
 
-1. **Select & Load Relevant Skills**: Scan the list below for the skills matching the user's immediate task (usually 2–5 most relevant skills) and read their `SKILL.md` files in parallel.
-2. **Apply Combined Standards**: Enforce all non-conflicting rules from the loaded skills simultaneously (e.g., if `ponytail` or `i-have-adhd` rules are active, keep output minimal and action-first).
-3. **Fallback**: If a specialized sub-topic isn't listed below, query `skills/agentic-awesome-skills/scripts/search.py "<keyword>"` to search the 3,030+ offline catalog.
+## Auto-Execution Protocol
 
-## Included Skills (37)
+1. **Scan the Detailed Index Below**: Pick the 2–6 skills whose descriptions match the exact task at hand.
+2. **Load in Parallel**: Read their `SKILL.md` files in parallel (using `read_file` or `read_slices`).
+3. **Apply Combined Standards**: Follow all non-conflicting rules simultaneously, keeping active global rules (`i-have-adhd`, `ponytail`, `agy-fast`) in force.
+4. **Need More?**: Search the 3,030+ offline catalog with `python3 ~/.gemini/config/skills/agentic-awesome-skills/scripts/search.py "<keyword>"`.
 
-- `big-data-cloud-automation` (`skills/big-data-cloud-automation/SKILL.md`)
-- `cloudcart-automation` (`skills/cloudcart-automation/SKILL.md`)
-- `cloudconvert-automation` (`skills/cloudconvert-automation/SKILL.md`)
-- `cloudflare-api-key-automation` (`skills/cloudflare-api-key-automation/SKILL.md`)
-- `cloudflare-automation` (`skills/cloudflare-automation/SKILL.md`)
-- `cloudflare-browser-rendering-automation` (`skills/cloudflare-browser-rendering-automation/SKILL.md`)
-- `cloudinary-automation` (`skills/cloudinary-automation/SKILL.md`)
-- `cloudlayer-automation` (`skills/cloudlayer-automation/SKILL.md`)
-- `cloudpress-automation` (`skills/cloudpress-automation/SKILL.md`)
-- `deploy-vercel-static` (`skills/deploy-vercel-static/SKILL.md`)
-- `deployment-patterns` (`skills/deployment-patterns/SKILL.md`)
-- `docker-hub-automation` (`skills/docker-hub-automation/SKILL.md`)
-- `docker-patterns` (`skills/docker-patterns/SKILL.md`)
-- `docker_hub-automation` (`skills/docker_hub-automation/SKILL.md`)
-- `google-cloud-vision-automation` (`skills/google-cloud-vision-automation/SKILL.md`)
-- `googlebigquery-automation` (`skills/googlebigquery-automation/SKILL.md`)
-- `groqcloud-automation` (`skills/groqcloud-automation/SKILL.md`)
-- `homelab-network-readiness` (`skills/homelab-network-readiness/SKILL.md`)
-- `homelab-network-setup` (`skills/homelab-network-setup/SKILL.md`)
-- `homelab-pihole-dns` (`skills/homelab-pihole-dns/SKILL.md`)
-- `homelab-vlan-segmentation` (`skills/homelab-vlan-segmentation/SKILL.md`)
-- `homelab-wireguard-vpn` (`skills/homelab-wireguard-vpn/SKILL.md`)
-- `huashu-sparkline-arc` (`skills/huashu-sparkline-arc/SKILL.md`)
-- `icims-talent-cloud-automation` (`skills/icims-talent-cloud-automation/SKILL.md`)
-- `influxdb-cloud-automation` (`skills/influxdb-cloud-automation/SKILL.md`)
-- `jigsawstack-automation` (`skills/jigsawstack-automation/SKILL.md`)
-- `jumpcloud-automation` (`skills/jumpcloud-automation/SKILL.md`)
-- `kubernetes-patterns` (`skills/kubernetes-patterns/SKILL.md`)
-- `network-bgp-diagnostics` (`skills/network-bgp-diagnostics/SKILL.md`)
-- `network-config-validation` (`skills/network-config-validation/SKILL.md`)
-- `network-interface-health` (`skills/network-interface-health/SKILL.md`)
-- `observability-and-instrumentation` (`skills/observability-and-instrumentation/SKILL.md`)
-- `salesforce-marketing-cloud-automation` (`skills/salesforce-marketing-cloud-automation/SKILL.md`)
-- `salesforce-service-cloud-automation` (`skills/salesforce-service-cloud-automation/SKILL.md`)
-- `sendspark-automation` (`skills/sendspark-automation/SKILL.md`)
-- `terraform-patterns` (`skills/terraform-patterns/SKILL.md`)
-- `uncloud` (`skills/uncloud/SKILL.md`)
+## Included Skills (18)
+
+- **`deployment-patterns`** (`skills/deployment-patterns/SKILL.md`) — Deployment workflows, CI/CD pipeline patterns, Docker containerization, health checks, rollback strategies, and production readiness checkli...
+- **`docker-patterns`** (`skills/docker-patterns/SKILL.md`) — Docker and Docker Compose patterns for local development, hardened CLI installer harnesses, container security, networking, volumes, and mul...
+- **`git-workflow`** (`skills/git-workflow/SKILL.md`) — Git workflow patterns including branching strategies, commit conventions, keeping history clean and readable, tidying local commits before m...
+- **`git-workflow-and-versioning`** (`skills/git-workflow-and-versioning/SKILL.md`) — Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, splitting uncommitt...
+- **`homelab-network-readiness`** (`skills/homelab-network-readiness/SKILL.md`) — Readiness checklist for homelab VLAN segmentation, local DNS filtering (Pi-hole, AdGuard Home), and WireGuard-style remote access. Use when ...
+- **`homelab-network-setup`** (`skills/homelab-network-setup/SKILL.md`) — Practical home and homelab network planning for gateways, switches, access points, IP ranges, DHCP reservations, DNS, cabling, and common be...
+- **`homelab-pihole-dns`** (`skills/homelab-pihole-dns/SKILL.md`) — Pi-hole installation, blocklist management, DNS-over-HTTPS setup, DHCP integration, local DNS records, and troubleshooting broken DNS resolu...
+- **`homelab-vlan-segmentation`** (`skills/homelab-vlan-segmentation/SKILL.md`) — Segmenting home networks into VLANs for IoT, guest, trusted, and server traffic using UniFi, pfSense/OPNsense, and MikroTik — including swit...
+- **`homelab-wireguard-vpn`** (`skills/homelab-wireguard-vpn/SKILL.md`) — WireGuard VPN server setup, peer configuration, key generation, split tunneling vs full tunnel routing, and remote access to a home network ...
+- **`huashu-sparkline-arc`** (`skills/huashu-sparkline-arc/SKILL.md`) — OpenDesign's revenue-driver narrative: what actually moves ARR, the leverage points, and the forecast. Built as a decision-grade data & fina...
+- **`kubernetes-patterns`** (`skills/kubernetes-patterns/SKILL.md`) — Kubernetes workload patterns, resource management, RBAC, probes, autoscaling, ConfigMap/Secret handling, and kubectl debugging for productio...
+- **`network-bgp-diagnostics`** (`skills/network-bgp-diagnostics/SKILL.md`) — Diagnostics-only BGP troubleshooting patterns for neighbor state, route exchange, prefix policy, AS path inspection, and safe evidence colle...
+- **`network-config-validation`** (`skills/network-config-validation/SKILL.md`) — Pre-deployment checks for router and switch configuration, including dangerous commands, duplicate addresses, subnet overlaps, stale referen...
+- **`network-interface-health`** (`skills/network-interface-health/SKILL.md`) — Diagnose interface errors, drops, CRCs, duplex mismatches, flapping, speed negotiation issues, and counter trends on routers, switches, and ...
+- **`observability-and-instrumentation`** (`skills/observability-and-instrumentation/SKILL.md`) — Instruments code so production behavior is visible and diagnosable. Use when adding logging, metrics, tracing, or alerting. Use when shippin...
+- **`shipping-and-launch`** (`skills/shipping-and-launch/SKILL.md`) — Prepares production launches. Use when preparing to deploy to production, or when asking what needs to be in place before shipping. Use when...
+- **`terraform-patterns`** (`skills/terraform-patterns/SKILL.md`) — Terraform and OpenTofu infrastructure-as-code patterns for project layout, remote state, modules, variables, secrets, safe plan/apply workfl...
+- **`uncloud`** (`skills/uncloud/SKILL.md`) — Use when managing an Uncloud cluster — deploying services, configuring Caddy ingress, adding static proxy routes for non-cluster devices, pu...

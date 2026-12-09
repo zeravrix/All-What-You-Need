@@ -1,9 +1,9 @@
-# Complete Skill Catalog (2027 Installed + 3,030 Offline Catalog)
+# Complete Skill Catalog (2037 Core & Meta-Skills + 3,030 Offline Catalog)
 
 Every skill in [`skills/`](./skills/) is deduplicated and ready for automatic agent discovery.
-Use the **`/all-*` meta-skills** (`all-ui`, `all-security`, `all-video`, `all-engineering`, `all-writing`, `all-cloud-devops`, `all-research`, `all-rust`, `all-skills`) to automatically apply all skills of a domain at once.
+Use any of the **19 `/all-*` meta-skills** (`all-ui`, `all-slides-decks`, `all-3d-webgl`, `all-video`, `all-image-audio`, `all-brand-figma`, `all-automation`, `all-engineering`, `all-testing-debug`, `all-planning`, `all-security`, `all-databases`, `all-cloud-devops`, `all-languages`, `all-rust`, `all-writing`, `all-obsidian-pkm`, `all-research`, `all-skills`) to automatically activate all skills of that category at once.
 
-## Installed Core & Meta-Skills (2027)
+## Installed Core & Meta-Skills (2037)
 
 | Skill | Description |
 | :--- | :--- |
@@ -61,16 +61,26 @@ Use the **`/all-*` meta-skills** (`all-ui`, `all-security`, `all-video`, `all-en
 | [`algodocs-automation`](./skills/algodocs-automation/SKILL.md) | Automate Algodocs tasks via Rube MCP (Composio). Always search tools first for current schemas. |
 | [`algolia-automation`](./skills/algolia-automation/SKILL.md) | Automate Algolia tasks via Rube MCP (Composio). Always search tools first for current schemas. |
 | [`algorithmic-art`](./skills/algorithmic-art/SKILL.md) | Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic ... |
-| [`all-cloud-devops`](./skills/all-cloud-devops/SKILL.md) | Activate and orchestrate ALL cloud (GCP, AWS, Azure, Cloudflare, Firebase), Kubernetes, Docker, Terraform, and observability skills in this repository in one command. Use for /all-... |
-| [`all-engineering`](./skills/all-engineering/SKILL.md) | Activate and orchestrate ALL software engineering, debugging, TDD, architecture, planning, refactoring, code review, and git workflow skills in this repository in one command. Use ... |
+| [`all-3d-webgl`](./skills/all-3d-webgl/SKILL.md) | Activate and orchestrate ALL WebGL, GLSL shader, Three.js, Pascal 3D, and PixelFX skills. Use for /all-3d-webgl or any 3D scene, shader, or WebGL visual effect task. |
+| [`all-automation`](./skills/all-automation/SKILL.md) | Activate and orchestrate ALL 800+ SaaS, CRM, Email, Productivity, and API automation skills. Use for /all-automation or any third-party service integration or workflow automation t... |
+| [`all-brand-figma`](./skills/all-brand-figma/SKILL.md) | Activate and orchestrate ALL Figma MCP, design system, design token, brand identity, and typography/color skills. Use for /all-brand-figma or any Figma-to-code, branding, or token ... |
+| [`all-cloud-devops`](./skills/all-cloud-devops/SKILL.md) | Activate and orchestrate ALL GCP, Firebase, Docker, Kubernetes, Terraform, CI/CD, Cloudflare, and observability skills. Use for /all-cloud-devops or any deployment or infra task. |
+| [`all-databases`](./skills/all-databases/SKILL.md) | Activate and orchestrate ALL SQL, Postgres, BigQuery, Spanner, AlloyDB, Firestore, Redis, MySQL, Prisma, and migration skills. Use for /all-databases or any database schema or quer... |
+| [`all-engineering`](./skills/all-engineering/SKILL.md) | Activate and orchestrate ALL software engineering, code review, refactoring, architecture, API design, and clean-code skills. Use for /all-engineering or any coding, architecture, ... |
+| [`all-image-audio`](./skills/all-image-audio/SKILL.md) | Activate and orchestrate ALL AI image generation (Imagen, Fal, Venice), logo design, icon generation, speech, music, and media skills. Use for /all-image-audio or any image, logo, ... |
 | [`all-images-ai-automation`](./skills/all-images-ai-automation/SKILL.md) | Automate All Images AI tasks via Rube MCP (Composio). Always search tools first for current schemas. |
-| [`all-research`](./skills/all-research/SKILL.md) | Activate and orchestrate ALL research, codebase knowledge graph (graphify), skill discovery (find-skills), and analysis skills in this repository in one command. Use for /all-resea... |
-| [`all-rust`](./skills/all-rust/SKILL.md) | Activate and orchestrate ALL Rust programming, systems engineering, testing, and Cargo skills in this repository in one command. Use for /all-rust or any Rust project task. |
-| [`all-security`](./skills/all-security/SKILL.md) | Activate and orchestrate ALL security, vulnerability scanning, OWASP, Cloudflare security audit, hardening, and auth skills in this repository in one command. Use for /all-security... |
-| [`all-skills`](./skills/all-skills/SKILL.md) | Master router for ALL 2017 installed skills + 3,030+ catalog skills. Use when the user asks for /all-skills or needs multi-domain orchestration across UI, security, video, engineer... |
-| [`all-ui`](./skills/all-ui/SKILL.md) | Activate and orchestrate ALL UI, UX, frontend design, animation, Apple HIG, logo, and design-system skills in this repository in one command. Use for /all-ui or any frontend, UI/UX... |
-| [`all-video`](./skills/all-video/SKILL.md) | Activate and orchestrate ALL video production, motion graphics, OpenMotion, Hyperframes, stickman, shotcraft, and visual FX skills in this repository in one command. Use for /all-v... |
-| [`all-writing`](./skills/all-writing/SKILL.md) | Activate and orchestrate ALL writing, humanizer, anti-AI-slop, documentation, copywriting, and knowledge-base (Obsidian/Wiki/Brag) skills in this repository in one command. Use for... |
+| [`all-languages`](./skills/all-languages/SKILL.md) | Activate and orchestrate ALL language & framework playbooks (Python, TypeScript, Go, Rust, Swift, Kotlin, Flutter/Dart, Java/Spring, C++, Rails, Laravel, Django). Use for /all-lang... |
+| [`all-obsidian-pkm`](./skills/all-obsidian-pkm/SKILL.md) | Activate and orchestrate ALL Obsidian Markdown, Bases, Canvas, Defuddle, and Wiki ingest/query/lint/fold skills. Use for /all-obsidian-pkm or any Obsidian vault or knowledge wiki t... |
+| [`all-planning`](./skills/all-planning/SKILL.md) | Activate and orchestrate ALL planning-with-files, spec-driven development, brainstorming, task breakdown, and multi-agent orchestration skills. Use for /all-planning or any project... |
+| [`all-research`](./skills/all-research/SKILL.md) | Activate and orchestrate ALL deep research, Graphify AST knowledge graph, SkillSpector, find-skills, and offline catalog search skills. Use for /all-research or any exploration, re... |
+| [`all-rust`](./skills/all-rust/SKILL.md) | Activate and orchestrate ALL Rust programming, systems engineering, testing, and Cargo skills. Use for /all-rust or any Rust project task. |
+| [`all-security`](./skills/all-security/SKILL.md) | Activate and orchestrate ALL security auditing, VibeSec, Cloudflare security-audit, OWASP, hardening, and compliance skills. Use for /all-security or any security review or audit t... |
+| [`all-skills`](./skills/all-skills/SKILL.md) | Master router for ALL 2017 deduplicated skills across 18 /all-* domain bundles + 3,030+ offline catalog skills. Use when the user invokes /all-skills or needs multi-domain orchestr... |
+| [`all-slides-decks`](./skills/all-slides-decks/SKILL.md) | Activate and orchestrate ALL presentation, HTML PPT, pitch deck, keynote, poster, and social card skills. Use for /all-slides-decks or any slide deck, poster, or social card task. |
+| [`all-testing-debug`](./skills/all-testing-debug/SKILL.md) | Activate and orchestrate ALL TDD, E2E testing, systematic debugging, browser DevTools, verification, and eval harness skills. Use for /all-testing-debug or any bug hunt, test suite... |
+| [`all-ui`](./skills/all-ui/SKILL.md) | Activate and orchestrate ALL UI, UX, frontend design, taste, impeccable polish, Apple HIG, accessibility, and component skills. Use for /all-ui or any frontend, UI/UX, or visual in... |
+| [`all-video`](./skills/all-video/SKILL.md) | Activate and orchestrate ALL video production, motion graphics, OpenMotion, Hyperframes, Remotion, GSAP, Stickman, and Shotcraft skills. Use for /all-video or any video, animation,... |
+| [`all-writing`](./skills/all-writing/SKILL.md) | Activate and orchestrate ALL humanizer, anti-AI-slop, copywriting, technical docs, ADRs, brag docs, and Office (DOCX/PDF/XLSX) skills. Use for /all-writing or any writing or docume... |
 | [`alpha-vantage-automation`](./skills/alpha-vantage-automation/SKILL.md) | Automate Alpha Vantage tasks via Rube MCP (Composio). Always search tools first for current schemas. |
 | [`altoviz-automation`](./skills/altoviz-automation/SKILL.md) | Automate Altoviz tasks via Rube MCP (Composio). Always search tools first for current schemas. |
 | [`alttext-ai-automation`](./skills/alttext-ai-automation/SKILL.md) | Automate Alttext AI tasks via Rube MCP (Composio). Always search tools first for current schemas. |
