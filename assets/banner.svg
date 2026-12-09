@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f19" />
+      <stop offset="50%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#f472b6" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="16" fill="url(#bg)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Glow accents -->
+  <circle cx="180" cy="70" r="140" fill="#38bdf8" opacity="0.08" />
+  <circle cx="1020" cy="250" r="160" fill="#818cf8" opacity="0.08" />
+
+  <!-- Top accent bar -->
+  <rect x="64" y="44" width="84" height="4" rx="2" fill="url(#accent)" />
+
+  <!-- Title -->
+  <text x="64" y="112" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="52" font-weight="800" fill="#f8fafc" letter-spacing="-1">
+    all-what-you-need
+  </text>
+
+  <!-- Subtitle -->
+  <text x="64" y="156" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="400" fill="#94a3b8">
+    Universal AI Agent Skills, Always-On Rules, MCP Tools &amp; 3,000+ Offline Playbooks
+  </text>
+
+  <!-- Stat Pills -->
+  <g transform="translate(64, 200)">
+    <rect x="0" y="0" width="210" height="68" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <text x="20" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="700" fill="#38bdf8">575</text>
+    <text x="20" y="52" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#cbd5e1">Installed Core Skills</text>
+
+    <rect x="230" y="0" width="230" height="68" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <text x="250" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="700" fill="#818cf8">3,030+</text>
+    <text x="250" y="52" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#cbd5e1">Offline Catalog Skills</text>
+
+    <rect x="480" y="0" width="210" height="68" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <text x="500" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="700" fill="#f472b6">3</text>
+    <text x="500" y="52" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#cbd5e1">Always-On Rule Sets</text>
+
+    <rect x="710" y="0" width="240" height="68" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <text x="730" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="700" fill="#34d399">Auto</text>
+    <text x="730" y="52" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#cbd5e1">Zero-Config Discovery</text>
+  </g>
+</svg>

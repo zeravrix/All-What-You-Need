@@ -1,0 +1,16 @@
+{
+  "fixture": "evals/sample.js",
+  "expected_scan": {"comments": 5, "lines_shed": 5, "trailing": 1},
+  "expected_labels": {
+    "3": "tautology",
+    "5": "excuse",
+    "7": "decision record",
+    "9": "tautology",
+    "10": "tautology"
+  },
+  "prompts": [
+    "/delete-comment evals/",
+    "/delete-comment src/payments",
+    "remove all comments from this repo but keep anything that explains why"
+  ]
+}
