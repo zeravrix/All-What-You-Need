@@ -1,3 +1,8 @@
+---
+name: motion-tixfox-ticket-promo
+description: "从 example.html 开始制作；此文件是完整画面与唯一时间逻辑入口。 Arc: 提问 → 费用问题 → 品牌 → 定价 → 建活动与销售 → 购票 → 收款 → 检票 → 品牌收尾 保留 assets/gsap.min.js、assets/Roboto-regular.ttf、assets/Roboto-OFL.txt、assets/fox-logo.png、assets/fox-coin.png、assets/micropho"
+---
+
 # TixFox 票务宣传片
 
 从 `example.html` 开始制作；此文件是完整画面与唯一时间逻辑入口。

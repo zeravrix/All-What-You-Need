@@ -89,7 +89,7 @@ parameters:
     type: enum
     values: [fal, azure]
     default: fal
-    description: Provider for `image_strategy: generate`. fal.ai is faster.
+    description: "Provider for `image_strategy: generate`. fal.ai is faster."
 outputs:
   - path: <out>/index.html
     description: Self-contained HTML with Atelier Zero CSS inlined.

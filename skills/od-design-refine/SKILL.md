@@ -1,3 +1,8 @@
+---
+name: od-design-refine
+description: "Use this plugin when the user wants to improve an existing OpenDesign artifact rather than create a new one. 1. Inspect the current artifact and identify the highest-leverage refinement target."
+---
+
 # Design Refine
 
 Use this plugin when the user wants to improve an existing OpenDesign artifact rather than create a new one.

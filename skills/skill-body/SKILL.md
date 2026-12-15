@@ -1,4 +1,6 @@
 ---
+name: skill-body
+description: "ego-browser usage guide for TaskSpace, Page, and Node.js browser automation."
 version: "2.3.1"
 date: "2026-11-29"
 ---

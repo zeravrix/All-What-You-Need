@@ -1,3 +1,8 @@
+---
+name: motion-claude-design-team
+description: "从 example.html 开始修改，这是可确定性逐帧寻址的画布影片。 Arc: 引子 → 打字标题 → 请求 → 并行任务 → 设计团队 → 实时预览 → 配色变化 → 完成 → 收尾 关键 cue：title-typed（打字完成）、prompt-typed（请求完成）、prompt-submit（提交推近）、preview-launch（预览标题）、preview-feedback（换色请求）、palette-finished（"
+---
+
 # Claude 动效设计团队
 
 从 `example.html` 开始修改，这是可确定性逐帧寻址的画布影片。

@@ -1,3 +1,8 @@
+---
+name: motion-windows-studio-launch
+description: "从 example.html 开始，保留本地 assets 路径。该文件是可直接播放和定位时间的完整影片。 Arc: 启动 → 发布 → 期待 → 演示 → 安装 → 反馈 → 品牌收尾"
+---
+
 # Windows Studio Launch
 
 从 `example.html` 开始，保留本地 assets 路径。该文件是可直接播放和定位时间的完整影片。

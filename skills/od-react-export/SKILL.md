@@ -1,3 +1,8 @@
+---
+name: od-react-export
+description: "Use this plugin when the user wants to hand an accepted OpenDesign artifact to a React app. 1. Inspect the current artifact and identify the smallest React component boundary that preserves the design."
+---
+
 # Export To React
 
 Use this plugin when the user wants to hand an accepted OpenDesign artifact to a React app.

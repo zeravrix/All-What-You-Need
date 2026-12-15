@@ -1,3 +1,8 @@
+---
+name: motion-flowdrive-motion-reel
+description: "从 example.html 开始制作。此文件是影片源；拷贝 assets/ 中所有图像、字体、许可证和 gsap.min.js，并读取 references/sound.json。参考原片保留 Flowdrive、Anthropic、Claude Code 和原文案。"
+---
+
 # Flowdrive 动效展示
 
 从 `example.html` 开始制作。此文件是影片源；拷贝 `assets/` 中所有图像、字体、许可证和 `gsap.min.js`，并读取 `references/sound.json`。参考原片保留 Flowdrive、Anthropic、Claude Code 和原文案。

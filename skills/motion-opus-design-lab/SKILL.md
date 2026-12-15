@@ -1,3 +1,8 @@
+---
+name: motion-opus-design-lab
+description: "从 example.html 开始制作影片。它是一段 15.125 秒的浏览器工作台式动效实验室：上方是演示舞台，中间的像素向导指向当前控制项，下方是始终可见的六格代码面板。 Arc: spacing → typography → motion blur → easing → follow-through → anticipation → final delivery"
+---
+
 # Opus Motion Design Lab
 
 从 `example.html` 开始制作影片。它是一段 15.125 秒的浏览器工作台式动效实验室：上方是演示舞台，中间的像素向导指向当前控制项，下方是始终可见的六格代码面板。

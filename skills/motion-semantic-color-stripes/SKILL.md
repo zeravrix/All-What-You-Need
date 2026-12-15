@@ -1,3 +1,8 @@
+---
+name: motion-semantic-color-stripes
+description: "从 example.html 开始修改。这是一段将原片词语输入与色带占比变化重建在单个 canvas 上的演示。 Arc: 番茄 → 霓虹 → 年代与游戏词语 → 城市 → 蓝色语义 → 自然意象 复制 example.html、assets/gsap.min.js、assets/motion-data.js、assets/NotoSansMono-variable.woff2 与 assets/NotoSansMono-OFL.txt"
+---
+
 从 `example.html` 开始修改。这是一段将原片词语输入与色带占比变化重建在单个 canvas 上的演示。
 
 **Arc:** 番茄 → 霓虹 → 年代与游戏词语 → 城市 → 蓝色语义 → 自然意象

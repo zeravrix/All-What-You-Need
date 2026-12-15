@@ -1,6 +1,6 @@
 ---
 name: video-template-frame-product-promo-30s
-description: Use this plugin when the user wants a "Product Promo · 30s" HyperFrames motion video — Multi-scene 30-second product promo: problem-type intro, brand reveal, benefits flowchart, product surfaces, value pillars, foundation, CTA outro. Forked from Nate Herk's hyperframes-student-kit (linear-promo-30s); brand-specific copy + assets replaced with generic placeholders.
+description: "Use this plugin when the user wants a \"Product Promo \u00b7 30s\" HyperFrames motion video \u2014 Multi-scene 30-second product promo: problem-type intro, brand reveal, benefits flowchart, product surfaces, value pillars, foundation, CTA outro."
 license: MIT
 metadata:
   author: Nate Herk

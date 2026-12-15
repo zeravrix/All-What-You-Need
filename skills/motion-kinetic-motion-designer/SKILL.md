@@ -1,3 +1,8 @@
+---
+name: motion-kinetic-motion-designer
+description: "从 example.html 开始改编。保留目录中的 assets/Anton-400.ttf、assets/Anton-OFL.txt、assets/Caveat-400.ttf、assets/Caveat-OFL.txt、assets/gsap.min.js、assets/cover.jpg 和 references/sound.json。原音轨 assets/soundtrack.mp3 由 runner 添加。"
+---
+
 # 动效设计师名片
 
 从 `example.html` 开始改编。保留目录中的 `assets/Anton-400.ttf`、`assets/Anton-OFL.txt`、`assets/Caveat-400.ttf`、`assets/Caveat-OFL.txt`、`assets/gsap.min.js`、`assets/cover.jpg` 和 `references/sound.json`。原音轨 `assets/soundtrack.mp3` 由 runner 添加。

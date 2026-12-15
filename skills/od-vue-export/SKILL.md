@@ -1,3 +1,8 @@
+---
+name: od-vue-export
+description: "Use this plugin when the user wants to hand an accepted OpenDesign artifact to a Vue 3 project. 1. Convert the artifact into a Vue 3 single-file component with a clear template, script, and style boundary."
+---
+
 # Export To Vue
 
 Use this plugin when the user wants to hand an accepted OpenDesign artifact to a Vue 3 project.

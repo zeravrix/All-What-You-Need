@@ -1,3 +1,8 @@
+---
+name: design-system-source-context-mr0bb87z
+description: "This file is generated during setup and should be treated as source evidence for the design-system project. Use it before writing or revising DESIGN.md, previews, tokens, UI kit examples, or assets."
+---
+
 # Design System Source Context
 
 This file is generated during setup and should be treated as source evidence for the design-system project. Use it before writing or revising DESIGN.md, previews, tokens, UI kit examples, or assets.

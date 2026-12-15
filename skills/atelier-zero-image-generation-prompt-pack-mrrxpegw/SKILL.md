@@ -1,3 +1,8 @@
+---
+name: atelier-zero-image-generation-prompt-pack-mrrxpegw
+description: "This pack is consumed by the open-design-landing skill. Every page-level image is rendered with gpt-image-fal (preferred) or gpt-image-azure."
+---
+
 # Atelier Zero — Image Generation Prompt Pack
 
 This pack is consumed by the `open-design-landing` skill. Every page-level

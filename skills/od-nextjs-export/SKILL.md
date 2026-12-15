@@ -1,3 +1,8 @@
+---
+name: od-nextjs-export
+description: "Use this plugin when the user wants to hand an accepted OpenDesign artifact to a Next.js App Router project. 1. Decide whether the result should be a route, layout fragment, or reusable component."
+---
+
 # Export To Next.js
 
 Use this plugin when the user wants to hand an accepted OpenDesign artifact to a Next.js App Router project.
