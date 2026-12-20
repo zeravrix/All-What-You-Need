@@ -1,29 +1,25 @@
 ---
 name: all-obsidian-pkm
-description: Activate and orchestrate ALL Obsidian Markdown, Bases, Canvas, Defuddle, and Wiki ingest/query/lint/fold skills. Use for /all-obsidian-pkm or any Obsidian vault or knowledge wiki task.
+description: "Activate and orchestrate ALL Obsidian Markdown, Bases, Canvas, Defuddle, and Wiki ingest/query/lint/fold skills. Use for /all-obsidian-pkm or any Obsidian vault or knowledge wiki task."
 ---
 
-# All Obsidian, Wiki & Knowledge Base Skills (15 Skills)
+# All Obsidian, Wiki & Knowledge Base Skills (14 Skills)
 
 **When to use:** Managing Obsidian vaults, building personal wikis, clipping web pages with defuddle, or organizing knowledge bases.
 
-This meta-skill bundles **15** specialized skills so you and your AI agent can activate the entire domain with one command (`/all-obsidian-pkm`) instead of listing skills one by one.
-
 ## Auto-Execution Protocol
 
-1. **Scan the Detailed Index Below**: Pick the 2–6 skills whose descriptions match the exact task at hand.
-2. **Load in Parallel**: Read their `SKILL.md` files in parallel (using `read_file` or `read_slices`).
-3. **Apply Combined Standards**: Follow all non-conflicting rules simultaneously, keeping active global rules (`i-have-adhd`, `ponytail`, `agy-fast`) in force.
-4. **Need More?**: Search the 3,030+ offline catalog with `python3 ~/.gemini/config/skills/agentic-awesome-skills/scripts/search.py "<keyword>"`.
+1. Pick the 2–6 most relevant skills from the index below.
+2. Read their `SKILL.md` files in parallel.
+3. Apply all non-conflicting rules simultaneously.
 
-## Included Skills (15)
+## Included Skills (14)
 
 - **`defuddle`** (`skills/defuddle/SKILL.md`) — Plan optional Defuddle extraction and retain already available local source files through reviewed filesystem capture. Use for defuddle, cle...
 - **`html-ppt-obsidian-claude-gradient`** (`skills/html-ppt-obsidian-claude-gradient/SKILL.md`) — OpenDesign's enterprise AI-adoption brief: local-first agents at work, the risk controls, the ROI, and the rollout plan. Built as a decision...
 - **`knowledge-ops`** (`skills/knowledge-ops/SKILL.md`) — Knowledge base management, ingestion, sync, and retrieval across multiple storage layers (local files, MCP memory, vector stores, Git repos)...
 - **`obsidian-bases`** (`skills/obsidian-bases/SKILL.md`) — Explain, draft, and validate Obsidian Bases .base files with filters, formulas, properties, summaries, and table, card, list, or version-gat...
 - **`obsidian-markdown`** (`skills/obsidian-markdown/SKILL.md`) — Explain, draft, or validate Obsidian Flavored Markdown syntax: properties, wikilinks, embeds, callouts, tags, comments, highlights, block re...
-- **`open-design-html-ppt-obsidian-claude-gradient`** (`skills/open-design-html-ppt-obsidian-claude-gradient/SKILL.md`) — OpenDesign's enterprise AI-adoption brief: local-first agents at work, the risk controls, the ROI, and the rollout plan. Built as a decision...
 - **`unified-memory`** (`skills/unified-memory/SKILL.md`) — Share durable, inspectable context and handoffs between Claude, Codex, Hermes, Cursor, OpenCode, and other agents through the local ECC Memo...
 - **`wiki`** (`skills/wiki/SKILL.md`) — Initialize, adopt, and route work for a separate Obsidian knowledge vault through the portable claude-obsidian core. Use for vault setup, sc...
 - **`wiki-cli`** (`skills/wiki-cli/SKILL.md`) — Detect and use the official Obsidian command-line interface as a read-only vault transport; use for wiki-cli, Obsidian CLI, Obsidian read, O...

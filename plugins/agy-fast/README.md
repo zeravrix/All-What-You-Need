@@ -19,6 +19,7 @@
 [![MIT License](https://img.shields.io/badge/license-MIT-22C55E?style=flat-square&labelColor=0F172A)](LICENSE)
 [![Glama MCP Server](https://glama.ai/mcp/servers/INK-Q/agy-fast/badges/score.svg)](https://glama.ai/mcp/servers/INK-Q/agy-fast)
 [![HOL Guard Verified](https://img.shields.io/endpoint?url=https%3A%2F%2Fhol.org%2Fapi%2Fregistry%2Fbadges%2Fplugin%3Fslug%3Dink-q%252Fagy-fast%26metric%3Dscore&style=flat-square&labelColor=0F172A)](https://hol.org/registry/plugins/ink-q%2Fagy-fast?utm_source=hol_marketplace&utm_medium=plugins_badge&utm_campaign=plugins&utm_content=ink-q%2Fagy-fast&ref=plugin-author-5dc88d78)
+[![Sponsored by Qoder Dev Pass](https://img.shields.io/badge/sponsored%20by-Qoder%20Dev%20Pass-22C55E?style=flat-square&labelColor=0F172A&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGZpbGw9IiNGRkZGRkYiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIwLjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik0xMi4yIDEuN0wxOS44IDUuN0wyMC41IDYuMkwyMS41IDcuMUwyMi4xIDguNEwyMi40IDkuMUwyMi41IDEwLjdMMjIuNSAyMC4yTDIyLjUgMjAuOEwyMi4zIDIxLjNMMjIgMjEuN0wyMS41IDIyLjFMMjEgMjIuM0wyMC41IDIyLjRMMjAgMjIuNEwxOC4xIDIxLjZMMTYuOCAyMi4zTDE1IDIyLjdMMTMuNyAyMi44TDEyLjQgMjIuNUwxMS43IDIyLjJMMy44IDE4LjFMMi45IDE3LjNMMi4xIDE2LjFMMS43IDE1LjNMMS41IDE0LjRMMS41IDEzLjRMMS41IDkuMkwxLjcgOC4xTDIgN0wyLjUgNi4xTDMuMiA0LjlMNC4xIDMuOEw1IDNMNi4xIDIuM0w3LjIgMS44TDguNyAxLjNMOS45IDEuMkwxMSAxLjNaTTEyLjMgMjAuOEwxMi45IDIxLjFMMTMuNCAyMS4yTDE0LjcgMjEuM0wxNi40IDIwLjhMMTggMjBMMTguNCAyMC4xTDIwLjIgMjAuOUwyMC41IDIwLjlMMjEgMjAuNUwyMSAyMC4yTDIxIDEwLjdMMjAuOSA5LjVMMjAuNiA4LjVMMjAgNy43TDE5LjEgN0wxOC4yIDYuN0wxNy4yIDYuN0wxNi4zIDYuOEwxNC44IDcuM0wxNC44IDEwLjhMMTQuNiAxMkwxNC4yIDEzLjJMMTMuNSAxNC41TDEyLjcgMTUuNkwxMS42IDE2LjdMMTAuNSAxNy41TDEwLjYgMTguNkwxMSAxOS41TDExLjUgMjAuM1pNOS4zIDE5LjNMOSAxNy44TDkgMTMuNkw5LjMgMTJMOS44IDEwLjRMMTAuOSA4LjdMMTEuNiA3LjhMMTIuMyA3LjJMMTMuMSA2LjZMMTQgNi4xTDE0LjggNS43TDE1LjkgNS40TDExLjQgM0wxMC44IDIuOEwxMC4xIDIuN0w5IDIuOEw3LjUgMy4zTDYuNCAzLjhMNS4zIDQuN0w0LjQgNS44TDMuNiA3LjFMMy4yIDguNEwzIDkuN0wzIDE0LjFMMy4xIDE0LjhMMy40IDE1LjRMMy43IDE1LjlMNC4yIDE2LjRMNC43IDE2LjhaTTEwLjUgMTUuN0wxMS4zIDE0LjlMMTIgMTQuMUwxMi41IDEzLjJMMTIuOSAxMi4zTDEzLjIgMTEuNEwxMy4zIDEwLjdMMTMuMyA4LjNMMTIuNiA5TDExLjkgOS45TDExLjQgMTAuN0wxMC45IDExLjZMMTAuNyAxMi41TDEwLjUgMTMuNFoiLz48L3N2Zz4%3D)](https://qoder.com/open-source-activity)
 
 <p>
   <a href="https://trendshift.io/repositories/369092?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-369092" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/369092/daily?language=TypeScript" alt="INK-Q%2Fagy-fast | Trendshift" width="250" height="55"/></a>
@@ -74,6 +75,25 @@ npx -y agy-fast install
 > ```
 >
 > *(Official `agy` flag that auto-approves all tool permission requests without prompting — use only in trusted repositories, or pair with `--sandbox`.)*
+
+### Updates (Manual by Default)
+
+> [!IMPORTANT]
+> **Updates are manual (`notify`-only) by default:** `agy-fast` checks for new releases in the background and shows a one-time notice when an update is available, without silently overwriting your local files.
+
+- **Update manually anytime:**
+  ```bash
+  node ~/.gemini/config/plugins/agy-fast/scripts/install.mjs update
+  # or via npx:
+  npx -y agy-fast update
+  ```
+- **Enable background auto-update:**
+  ```bash
+  node ~/.gemini/config/plugins/agy-fast/scripts/install.mjs config --auto-update auto
+  # or via npx:
+  npx -y agy-fast config --auto-update auto
+  ```
+  *(Even in `auto` mode, updates verify `SHA256SUMS.txt` and pass a live MCP smoke test before atomically replacing files. Switch back anytime with `--auto-update notify`, or disable checks with `--auto-update off`.)*
 
 <details>
 <summary>More installation options (standalone MCP via <code>npx</code>, local clone, direct git clone, <code>agy</code> CLI, per-repo team install, or ask Antigravity)</summary>
@@ -247,12 +267,14 @@ node dist/benchmark.mjs compare --before ./run-before/transcript.jsonl --after .
 | Run ≥2 independent build, lint, test, or diagnostic commands | **`run_checks`** | Concurrent execution with head-tail folded error-focused output |
 
 > [!NOTE]
-> **Antigravity eager loading:** Antigravity is the first-class plugin target — `agy-fast` ships its `hooks.json` hooks, `rules/AGENTS.md` rules, installer, and zero-latency auto-updater for it. Under eager loading, the host injects a required `toolSummary` argument into every `mcp_agy-fast_fast_*` call (see [`rules/AGENTS.md` Rule 1](rules/AGENTS.md)); this injection is an Antigravity eager-loading behavior — it does not apply to lazy `call_mcp_tool` calls or standalone MCP hosts. Include it (a short summary of what the call does) or the first call fails with `missing property 'toolSummary'`.
+> **Antigravity eager loading:** Antigravity is the first-class plugin target — `agy-fast` ships its `hooks.json` hooks, `rules/AGENTS.md` rules, installer, and zero-latency auto-updater for it. Under eager loading, the host injects a required `toolSummary` argument into every `mcp_agy-fast_fast_*` call (see [`rules/AGENTS.md` Rule 1](rules/AGENTS.md)); this injection is an Antigravity eager-loading behavior — it does not apply to lazy `call_mcp_tool` calls or standalone MCP hosts. Include it (a short summary of what the call does) or the first call fails with `missing property 'toolSummary'`. *(On Antigravity ACP / T3 Code `1.5.25+`, eager declarations in `mcp_config.json` can cause `"tool ... is not enabled for server agy-fast_fast"`; switch to `lazy` with `node ~/.gemini/config/plugins/agy-fast/scripts/install.mjs config --tool-loading lazy` while Desktop 2.0 / IDE continue using `eager`.)*
 >
 > **Standard MCP hosts (Codex, Claude Code, etc.):** mount the same server via `npx -y agy-fast mcp` (or `node <plugin-dir>/scripts/install.mjs mcp`) and print host-agnostic routing rules with `npx -y agy-fast mcp-config --rules` (or see the standalone MCP section of Quick Start) — no manual wiring of `dist/mcp-server.mjs` — optionally passing `--tools` (tool subset) and/or `--schema-compat=minimal` (strict JSON Schema subset hosts; runtime validation stays unchanged).
+>
+> **Claude Code:** register the server with `claude mcp add agy-fast -- npx -y agy-fast mcp`. Claude Code defers MCP tools behind tool search, so models rarely reach for deferred tools; `agy-fast` therefore marks its tools `_meta["anthropic/alwaysLoad"]` when the client reports `clientInfo.name = "claude-code"`, so they are listed up front (Claude Code then waits up to 5 s for the server to connect at startup). Set `AGY_FAST_ALWAYS_LOAD=0` to opt out (`1` forces it for any client). On older Claude Code versions that ignore the `_meta` flag, add `"alwaysLoad": true` to the `agy-fast` entry under `mcpServers` in `.mcp.json` (or `~/.claude.json`); a user-config `alwaysLoad` overrides the server-side flag.
 
 ### 1. `batch_search` — Concurrent Code, Path & Read-Only Git Search
-- **Up to 20 mixed queries per call:** `text`, `regex`, `glob`, `fuzzy`, and read-only `git` (`status`, `diff`, `log`, `show`, `branch`, `rev-parse`, `ls-files`, `blame`, `shortlog`, `describe`, `tag --list`, `remote -v`), including cross-repo lookups via per-query `path`.
+- **Up to 20 mixed queries per call:** `text`, `regex`, `glob`, `fuzzy`, and read-only `git` (`status`, `diff`, `log`, `show`, `branch`, `rev-parse`, `ls-files`, `ls-tree`, `blame`, `shortlog`, `describe`, `tag --list`, `remote -v`, `grep`, `rev-list`, `cat-file`), including cross-repo lookups via per-query `path`.
 - **Precision controls:** Filter by `fileType` (e.g., `typescript`, `python`, `gdscript`) or `glob`, switch `outputMode` (`content` | `files_with_matches` | `count`), enable cross-line `multiline: true` (where `count` reports occurrences per file), use `type: "fuzzy"` for case-insensitive path matching, or pass `sortBy: "mtime"` on `glob` queries for newest-first results.
 - **Resilient & inline-safe:** Uses `rg` when installed with automatic Node.js fallback, auto-recovers common LLM `glob` mistakes (`|` alternation and bare keywords), and enforces the `≤8.8 KB` UTF-8 cap.
 
@@ -262,7 +284,7 @@ node dist/benchmark.mjs compare --before ./run-before/transcript.jsonl --after .
 - **Inline `verify`:** Optionally runs a build/typecheck/test command right after writing, stripping noisy logs (e.g., Pino/Bunyan info JSON, Maven footers) so root causes stay within budget.
 
 ### 3. `quick_outline` — Flat Multi-Language Symbol Outlines
-- **Up to 40 files per call** *(10–20 recommended per batch)*: Takes a flat `paths: string[]` array to extract exact `[startLine, endLine]` symbol/section maps for **TypeScript / JavaScript** *(incl. Fastify/Express routes & test blocks)*, **HTML / Vue / Svelte**, **CSS / SCSS / Less**, **Python**, **Godot GDScript (`.gd`)**, **Go**, **Rust**, **Java / Kotlin / C# / Swift / C / C++**, **Shell**, **Markdown**, and **JSON / YAML**—making outline-first exploration effortless before parallel built-in `read_file`. *(Zero-dependency regex/lexical heuristic index—not a full AST/LSP; complex macros or dynamic syntax may omit symbols, so use it as a fast map alongside `read_file` for full context.)*
+- **Up to 40 files per call** *(5–8 medium/large files recommended per batch; larger batches for small files or `mode: "skeleton"`)*: Takes a flat `paths: string[]` array (and optional `mode: "outline" | "skeleton"` for signatures without bodies) to extract exact `[startLine, endLine]` symbol/section maps for **TypeScript / JavaScript** *(incl. Fastify/Express routes & test blocks)*, **HTML / Vue / Svelte**, **CSS / SCSS / Less**, **Python**, **Godot GDScript (`.gd`)**, **Go**, **Rust**, **Java / Kotlin / C# / Swift / C / C++**, **Shell**, **Markdown**, and **JSON / YAML**—making outline-first exploration effortless before parallel built-in `read_file`. *(Zero-dependency regex/lexical heuristic index—not a full AST/LSP; complex macros or dynamic syntax may omit symbols, so use it as a fast map alongside `read_file` for full context.)*
 
 ### 4. `read_slices` — Symbol Outlines + Targeted Line Slices
 - **Outlines + piggybacked slices:** Supports the same 15-format outlines (with breadth-first water-filling per file) plus optional tiny `[startLine, endLine]` slices in one call under the `≤8.8 KB` UTF-8 budget, while steering bulk range reads (`>150` lines) to parallel built-in `read_file`.
@@ -270,6 +292,7 @@ node dist/benchmark.mjs compare --before ./run-before/transcript.jsonl --after .
 ### 5. `run_checks` — Concurrent Build, Lint, Test & Diagnostic Runner
 - **Up to 12 commands per call:** Executes independent non-interactive shell commands in a bounded worker pool (`concurrency: 1..8`) with per-command timeouts (`1..150 s`, sharing a `150 s` call budget under Antigravity's `180 s` MCP limit), ANSI escape stripping, and transparent Windows unwrapping of trivial `powershell -Command "..."` wrappers around allowlisted binaries (`git`, `npm`, `node`, `rg`, `pytest`, `cargo`, etc.) to skip PowerShell cold-start overhead while leaving PowerShell cmdlets/aliases untouched.
 - **Head-Tail adaptive output modes:** `compact` (default) collapses passing commands to 1-line summaries and uses **Head-Tail folding** on large failures so both initial root-cause errors and final summary/stack tails survive the `≤8.8 KB` inline cap; `full` preserves stdout for diagnostic or audit scripts with Head-Tail folding when capped.
+- **Non-interactive `CI=1` default & watch-mode timeout hints:** Both `run_checks` and `apply_edits(verify)` default `CI=1` when `CI` is unset (so runners like Vitest/Jest exit cleanly instead of entering watch mode) and emit a watch-mode hint if a watch/dev-server command still times out. Because `CI=1` can alter tool behavior (e.g. CRA warnings-as-errors, Playwright `forbidOnly`/`retries`, `pnpm install --frozen-lockfile`, Jest snapshots), override with an empty `CI=` when local non-CI behavior is needed (`CI= <cmd>` on POSIX, `set "CI=" && <cmd>` in `cmd.exe`, `$env:CI=''; <cmd>` in PowerShell, or set `CI=""` in your environment).
 
 <details>
 <summary>Example batched MCP calls (JSON payloads)</summary>
@@ -309,11 +332,13 @@ node dist/benchmark.mjs compare --before ./run-before/transcript.jsonl --after .
 | **Check for updates** *(read-only)* | `node ~/.gemini/config/plugins/agy-fast/scripts/install.mjs update --check` |
 | **Update now** *(stages & runs MCP smoke test before swapping)* | `node ~/.gemini/config/plugins/agy-fast/scripts/install.mjs update` |
 | **Interactive update / skip a version** *(`[y]es/[n]o/[s]kip`, or `none` to clear)* | `node ~/.gemini/config/plugins/agy-fast/scripts/install.mjs update --prompt` *(or `update --skip-version <ver\|none>`)* |
-| **Configure auto-update** *(`auto` \| `notify` \| `off`)* | `node ~/.gemini/config/plugins/agy-fast/scripts/install.mjs config --auto-update notify --interval 24` |
-| **Switch MCP tool loading / edits format** *(`--tool-loading eager\|lazy`, `--edits-format auto\|array\|string`; preserved across updates)* | `node ~/.gemini/config/plugins/agy-fast/scripts/install.mjs config --tool-loading lazy` *(or `config --edits-format array`)* |
+| **Enable / configure auto-update** *(`auto` \| `notify` [default] \| `off`)* | `node ~/.gemini/config/plugins/agy-fast/scripts/install.mjs config --auto-update auto` *(or `--auto-update notify --interval 24`)* |
+| **Switch MCP tool loading / edits format / rules profile** *(`--tool-loading eager\|lazy`, `--edits-format auto\|array\|string`, `--rules-profile default\|compact`; preserved across updates)* | `node ~/.gemini/config/plugins/agy-fast/scripts/install.mjs config --rules-profile compact` *(or `--tool-loading lazy` / `--edits-format array`)* |
+| **Auto-inject Swarm Worker CLI rules (`GEMINI.md`)** *(opt-in via `SessionStart`; git-safe via `.git/info/exclude`, skips tracked `GEMINI.md`, auto-cleaned on `off`/`uninstall`)* | `node ~/.gemini/config/plugins/agy-fast/scripts/install.mjs config --swarm-rules on` *(pair with `install --bin-shim` for `agy-fast-mcp` on `PATH`)* |
 | **Direct CLI mode** *(for Swarm workers & non-MCP scripts)* | `node ~/.gemini/config/plugins/agy-fast/dist/mcp-server.mjs --cli <search\|outline\|slice\|edit\|check>` |
 | **Standalone MCP stdio server** *(standard MCP hosts; forwards `--tools`, `--schema-compat=minimal`, `--cli`)* | `npx -y agy-fast mcp` *(or `node ~/.gemini/config/plugins/agy-fast/scripts/install.mjs mcp`)* |
 | **Generate MCP config / generic rules** *(`--host mcp-only\|json\|generic\|antigravity`, `--tools`, `--rules`)* | `npx -y agy-fast mcp-config --rules` *(or `node .../scripts/install.mjs mcp-config`)* |
+| **Print worker / Swarm `--cli` brief** *(OS-aware paths, supports `--tools`, `--profile`, `--target`)* | `npx -y agy-fast swarm-brief` *(or `node .../scripts/install.mjs swarm-brief`)* |
 | **Uninstall cleanly** | `node ~/.gemini/config/plugins/agy-fast/scripts/install.mjs uninstall` |
 
 > From a local repository clone, `./install.sh <command>` (macOS/Linux) and `.\install.ps1 <command>` (Windows) accept the same subcommands (`doctor`, `update`, `config`, `uninstall`).
@@ -337,11 +362,15 @@ node dist/benchmark.mjs compare --before ./run-before/transcript.jsonl --after .
 | `AGY_FAST_TOOL_LOADING` | `eager` *(default)* \| `lazy` | Overrides the MCP tool loading mode written to `mcp_config.json` during install/update (also `config --tool-loading`) |
 | `AGY_FAST_CACHE_DIR` | Directory path *(default: `~/.gemini/cache/agy-fast`)* | Overrides the local cache directory for `config.json`, update state, lock files, and overflow `spills/` |
 | `AGY_FAST_SPILL` | `1` *(default)* \| `0` \| `off` | Enables/disables zero-dep spill-on-overflow saving full output of truncated `run_checks` / `apply_edits(verify)` / `batch_search` calls under `<cache>/spills/` (capped at 2 MiB/file, 20-file FIFO rotation) |
+| `AGY_FAST_RULES_PROFILE` | `default` *(default)* \| `compact` | Overrides bundled `rules/AGENTS.md` preset (`compact` is ~2.5 KB vs. ~8.1 KB default; also `config --rules-profile`) |
+| `AGY_FAST_SWARM_RULES` | `off` *(default)* \| `on` | Opt-in workspace `GEMINI.md` Swarm Worker CLI injection during `SessionStart` (git-safe via `.git/info/exclude`; skips git-tracked `GEMINI.md`; also `config --swarm-rules on\|off`) |
+| `AGY_FAST_ALWAYS_LOAD` | auto *(Claude Code: `1`)* \| `0` \| `1` | Controls `_meta["anthropic/alwaysLoad"]` on `tools/list` (`0` opts out; `1` forces for any client) |
 | `AGY_FAST_ALLOW_OUTSIDE_CWD` | `0` *(default)* \| `1` | By default `apply_edits` blocks file writes and `verify.cwd` outside workspace `cwd` (including symlink escapes); set to `1` only if cross-workspace writes are intentional |
 | `AGY_FAST_EDITS_FORMAT` | `auto` *(default)* \| `array` \| `string` | Controls `apply_edits.edits` schema (`auto` uses token-saving native arrays on eager-capable CLI ≥1.5.8, Desktop 2.0, IDE, and third-party hosts, and switches to JSON array strings on pre-eager CLI 1.5.0–1.5.7; server always accepts both) |
 | `AGY_FAST_HOST` | e.g. `cli@1.5.14`, `ide@2.7.0`, `desktop@2.34.0` | Overrides auto-detected Antigravity host surface & version |
 | `AGY_FAST_TOOLS` | Comma-separated tool names *(default: all 5)* | Exposes only the specified MCP tool subset (also `--tools <list>`; e.g. `batch_search,quick_outline,read_slices` for read-only mode) |
 | `AGY_FAST_SCHEMA_COMPAT` | `standard` *(default)* \| `minimal` | Strips numeric/array range keywords (`minimum`/`maximum`/`minItems`/`maxItems`) from `tools/list` for strict JSON Schema subset hosts (also `--schema-compat=minimal`; runtime validation stays unchanged) |
+| `AGY_FAST_SEARCH_ENGINE` | `auto` *(default)* \| `rg` \| `node` | Selects the `batch_search` content engine (`node` forces the pure-Node engine; `auto` and `rg` prefer `ripgrep` with automatic Node fallback when unavailable) |
 
 **Applying updates:** Updated `rules/AGENTS.md` and `dist/session-start.mjs` take effect automatically on the next new session. In Antigravity Desktop 2.0 / IDE, reload or restart the window once to refresh the resident MCP server process.
 
@@ -395,7 +424,7 @@ Override Rule 3: Always allow direct image reads in the main session for UI/desi
 ```
 
 ### Which Antigravity editions and operating systems are supported?
-`agy-fast` supports **Antigravity CLI (`agy`)**, **Antigravity Desktop 2.0**, and **Antigravity IDE** across **macOS, Linux, and Windows**. It requires **Node.js >= 20** with zero runtime dependencies (optional `ripgrep`/`rg` with automatic pure-Node.js fallback).
+`agy-fast` supports **Antigravity CLI (`agy`)**, **Antigravity ACP** *(T3 Code; switch to `--tool-loading lazy` on `1.5.25+` if eager tools report `not enabled`)*, **Antigravity Desktop 2.0**, and **Antigravity IDE** across **macOS, Linux, and Windows**. It requires **Node.js >= 20** with zero runtime dependencies (optional `ripgrep`/`rg` with automatic pure-Node.js fallback).
 
 ### Does `agy-fast` send any code or transcript data to external servers?
 No. All MCP tools, the `SessionStart` snapshot hook, and the transcript benchmark CLI operate 100% locally. The only optional network request is the notify-only background update checker checking public GitHub release tags once every 4 hours (never modifying local files unless you run `update` or opt in via `config --auto-update auto`), which can be disabled completely via `config --auto-update off` or `AGY_FAST_AUTO_UPDATE=off`.
@@ -469,6 +498,18 @@ npm run validate    # Run `agy plugin validate --strict .`
     <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=INK-Q/agy-fast&type=Date&theme=dark" />
     <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=INK-Q/agy-fast&type=Date" />
     <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=INK-Q/agy-fast&type=Date" />
+  </picture>
+</a>
+
+## Sponsors
+
+This project is sponsored by [**Qoder Dev Pass**](https://qoder.com/open-source-activity) through the Qoder Open Source Contributor Program:
+
+<a href="https://qoder.com/open-source-activity" target="_blank" rel="noopener noreferrer">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/sponsor-qoder-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/sponsor-qoder-light.svg" />
+    <img src="assets/sponsor-qoder-dark.svg" alt="Sponsored by Qoder Dev Pass" width="360" height="72" />
   </picture>
 </a>
 

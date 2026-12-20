@@ -1,20 +1,17 @@
 ---
 name: all-languages
-description: Activate and orchestrate ALL language & framework playbooks (Python, TypeScript, Go, Rust, Swift, Kotlin, Flutter/Dart, Java/Spring, C++, Rails, Laravel, Django). Use for /all-languages or any stack-specific coding task.
+description: "Activate and orchestrate ALL language & framework playbooks (Python, TypeScript, Go, Rust, Swift, Kotlin, Flutter/Dart, Java/Spring, C++, Rails, Laravel, Django). Use for /all-languages or any stack-specific coding task."
 ---
 
 # All Language-Specific Engineering Skills (58 Skills)
 
 **When to use:** Applying idiomatic patterns for Python, TypeScript, Go, Rust, Swift/SwiftUI, Kotlin, Flutter/Dart, Java, C++, or PHP/Ruby.
 
-This meta-skill bundles **58** specialized skills so you and your AI agent can activate the entire domain with one command (`/all-languages`) instead of listing skills one by one.
-
 ## Auto-Execution Protocol
 
-1. **Scan the Detailed Index Below**: Pick the 2–6 skills whose descriptions match the exact task at hand.
-2. **Load in Parallel**: Read their `SKILL.md` files in parallel (using `read_file` or `read_slices`).
-3. **Apply Combined Standards**: Follow all non-conflicting rules simultaneously, keeping active global rules (`i-have-adhd`, `ponytail`, `agy-fast`) in force.
-4. **Need More?**: Search the 3,030+ offline catalog with `python3 ~/.gemini/config/skills/agentic-awesome-skills/scripts/search.py "<keyword>"`.
+1. Pick the 2–6 most relevant skills from the index below.
+2. Read their `SKILL.md` files in parallel.
+3. Apply all non-conflicting rules simultaneously.
 
 ## Included Skills (58)
 
@@ -29,7 +26,7 @@ This meta-skill bundles **58** specialized skills so you and your AI agent can a
 - **`django-tdd`** (`skills/django-tdd/SKILL.md`) — Django testing strategies with pytest-django, TDD methodology, factory_boy, mocking, coverage, and testing Django REST Framework APIs. Use w...
 - **`django-verification`** (`skills/django-verification/SKILL.md`) — Run the full Django verification loop — environment check, mypy/ruff/black linting, migration safety, pytest with coverage targets, pip-audi...
 - **`fastapi-patterns`** (`skills/fastapi-patterns/SKILL.md`) — FastAPI best practices covering project structure, Pydantic v2 schemas, dependency injection, async handlers, authentication, authorization,...
-- **`flutter-animating-apps`** (`skills/flutter-animating-apps/SKILL.md`) — Implement animated effects, transitions, and motion in Flutter apps. Useful for native iOS/Android motion design. triggers: - "flutter anima...
+- **`flutter-animating-apps`** (`skills/flutter-animating-apps/SKILL.md`) — Implement animated effects, transitions, and motion in Flutter apps. Useful for native iOS/Android motion design.
 - **`flutter-dart-code-review`** (`skills/flutter-dart-code-review/SKILL.md`) — Library-agnostic Flutter/Dart code review checklist covering widget best practices, state management patterns (BLoC, Riverpod, Provider, Get...
 - **`fsharp-testing`** (`skills/fsharp-testing/SKILL.md`) — F# testing patterns with xUnit, FsUnit, Unquote, FsCheck property-based testing, integration tests, and test organization best practices. Us...
 - **`generating-python-installer`** (`skills/generating-python-installer/SKILL.md`) — Commercial-grade Python installer expert for Windows: Nuitka extreme compilation, dist slimming, DLL footprint analysis, and Inno Setup pack...

@@ -4,7 +4,7 @@
 
 <br />
 
-[![Core Skills](https://img.shields.io/badge/Core_Skills-2,037-38bdf8?style=for-the-badge)](./CATALOG.md)
+[![Core Skills](https://img.shields.io/badge/Core_Skills-1,944-38bdf8?style=for-the-badge)](./CATALOG.md)
 [![Meta Bundles](https://img.shields.io/badge/Meta_Bundles-19%20(%2Fall--*)-f472b6?style=for-the-badge)](#-the-19-all--meta-skills)
 [![Offline Catalog](https://img.shields.io/badge/Offline_Catalog-3,030%2B-818cf8?style=for-the-badge)](./catalog/skills)
 [![License](https://img.shields.io/badge/License-MIT-eab308?style=for-the-badge)](./LICENSE)
@@ -42,7 +42,7 @@ Instead of invoking individual skills one by one, invoke (or let your AI agent a
 | **`/all-writing`** | **69** | `humanizer`, `no-ai-slop`, `brag`, technical docs, ADRs, DOCX/PDF/XLSX, `caveman` | [`skills/all-writing`](./skills/all-writing/SKILL.md) |
 | **`/all-obsidian-pkm`** | **15** | Obsidian Markdown, Bases, Canvas, `defuddle`, Wiki ingest/query/lint/fold | [`skills/all-obsidian-pkm`](./skills/all-obsidian-pkm/SKILL.md) |
 | **`/all-research`** | **38** | `graphify` AST knowledge graph, `find-skills`, `SkillSpector`, deep/market research | [`skills/all-research`](./skills/all-research/SKILL.md) |
-| **`/all-skills`** | **All 2,037+** | Master router across every `/all-*` bundle and the 3,030+ offline catalog | [`skills/all-skills`](./skills/all-skills/SKILL.md) |
+| **`/all-skills`** | **All 1,944+** | Master router across every `/all-*` bundle and the 3,030+ offline catalog | [`skills/all-skills`](./skills/all-skills/SKILL.md) |
 
 ---
 

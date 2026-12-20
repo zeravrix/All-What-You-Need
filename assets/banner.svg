@@ -33,7 +33,7 @@
 
   <g transform="translate(64, 200)">
     <rect x="0" y="0" width="220" height="68" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1" />
-    <text x="20" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="700" fill="#38bdf8">2,037</text>
+    <text x="20" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="700" fill="#38bdf8">1,944</text>
     <text x="20" y="52" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#cbd5e1">Deduplicated Core Skills</text>
 
     <rect x="240" y="0" width="230" height="68" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1" />

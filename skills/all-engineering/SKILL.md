@@ -1,22 +1,19 @@
 ---
 name: all-engineering
-description: Activate and orchestrate ALL software engineering, code review, refactoring, architecture, API design, and clean-code skills. Use for /all-engineering or any coding, architecture, or review task.
+description: "Activate and orchestrate ALL software engineering, code review, refactoring, architecture, API design, and clean-code skills. Use for /all-engineering or any coding, architecture, or review task."
 ---
 
-# All Software Engineering & Architecture Skills (41 Skills)
+# All Software Engineering & Architecture Skills (42 Skills)
 
 **When to use:** Designing APIs, refactoring code, reviewing PRs, simplifying codebases, or enforcing engineering standards.
 
-This meta-skill bundles **41** specialized skills so you and your AI agent can activate the entire domain with one command (`/all-engineering`) instead of listing skills one by one.
-
 ## Auto-Execution Protocol
 
-1. **Scan the Detailed Index Below**: Pick the 2–6 skills whose descriptions match the exact task at hand.
-2. **Load in Parallel**: Read their `SKILL.md` files in parallel (using `read_file` or `read_slices`).
-3. **Apply Combined Standards**: Follow all non-conflicting rules simultaneously, keeping active global rules (`i-have-adhd`, `ponytail`, `agy-fast`) in force.
-4. **Need More?**: Search the 3,030+ offline catalog with `python3 ~/.gemini/config/skills/agentic-awesome-skills/scripts/search.py "<keyword>"`.
+1. Pick the 2–6 most relevant skills from the index below.
+2. Read their `SKILL.md` files in parallel.
+3. Apply all non-conflicting rules simultaneously.
 
-## Included Skills (41)
+## Included Skills (42)
 
 - **`agent-architecture-audit`** (`skills/agent-architecture-audit/SKILL.md`) — Full-stack diagnostic for agent and LLM applications. Audits the 12-layer agent stack for wrapper regression, memory pollution, tool discipl...
 - **`android-clean-architecture`** (`skills/android-clean-architecture/SKILL.md`) — Clean Architecture patterns for Android and Kotlin Multiplatform projects — module structure, dependency rules, UseCases, Repositories, and ...
@@ -51,6 +48,7 @@ This meta-skill bundles **41** specialized skills so you and your AI agent can a
 - **`ponytail-gain`** (`skills/ponytail-gain/SKILL.md`) — Show ponytail's measured savings (code, cost, speed) from the benchmark. One-shot display. Use for /ponytail-gain, "what does ponytail save"...
 - **`ponytail-help`** (`skills/ponytail-help/SKILL.md`) — Quick reference for ponytail levels, skills and commands. One-shot display. Use for /ponytail-help, "ponytail help", "how do I use ponytail"...
 - **`ponytail-review`** (`skills/ponytail-review/SKILL.md`) — Quality review of a change: is the logic right, is it safe, does it hold under real load, is risky code tested, is it fast enough, and is ev...
+- **`ponytail-task-to-pr`** (`skills/ponytail-task-to-pr/SKILL.md`) — Turns a task into a GitHub PR, then reviews and fixes it until nothing is left: worktree, branch, code, tests, PR, and up to 10 review round...
 - **`receiving-code-review`** (`skills/receiving-code-review/SKILL.md`) — Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable -...
 - **`recsys-pipeline-architect`** (`skills/recsys-pipeline-architect/SKILL.md`) — Design composable recommendation, ranking, and feed pipelines using the six-stage Source→Hydrator→Filter→Scorer→Selector→SideEffect framewor...
 - **`requesting-code-review`** (`skills/requesting-code-review/SKILL.md`) — Use when completing tasks, implementing major features, or before merging to verify work meets requirements
