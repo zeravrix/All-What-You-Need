@@ -1,99 +1,44 @@
-<div align="center">
+# All What You Need
 
-<img src="./assets/banner.svg" alt="all-what-you-need banner" width="100%" />
+A cross-agent collection of reusable skills for software engineering, design, research, writing, and automation. Install the collection as a plugin or pick individual skills. Use the manual router on any host that can read skill files.
 
-<br />
+## Quick start
 
-[![Core Skills](https://img.shields.io/badge/Core_Skills-1,944-38bdf8?style=for-the-badge)](./CATALOG.md)
-[![Meta Bundles](https://img.shields.io/badge/Meta_Bundles-19%20(%2Fall--*)-f472b6?style=for-the-badge)](#-the-19-all--meta-skills)
-[![Offline Catalog](https://img.shields.io/badge/Offline_Catalog-3,030%2B-818cf8?style=for-the-badge)](./catalog/skills)
-[![License](https://img.shields.io/badge/License-MIT-eab308?style=for-the-badge)](./LICENSE)
-[![skills.sh](https://img.shields.io/badge/skills.sh-npx%20skills%20add-34d399?style=for-the-badge)](#-quick-install)
+| Agent | Install |
+| --- | --- |
+| Codex desktop | Open this checkout as a project and install **All What You Need** from its marketplace in Plugins. |
+| Claude Code | Run `/plugin marketplace add .` from the checkout, then `/plugin install all-what-you-need@all-what-you-need`. |
+| Gemini CLI | Run `gemini extensions install .` from the checkout. |
+| Cursor, VS Code, Copilot, OpenCode, Antigravity and other agents | See [installation by agent](docs/agent-compatibility.md) for marketplace, plugin, and individual skill options. |
 
-**One deduplicated repository containing every skill, 19 `/all-*` domain bundles, always-on rules, MCP accelerators, and offline playbooks an AI coding agent needs.**
+To install a few skills from a local checkout into a project, run this from the project directory:
 
-[Browse Full Catalog](./CATALOG.md) · [19 `/all-*` Meta-Skills](#-the-19-all--meta-skills) · [Quick Install](#-quick-install) · [Upstream Attribution](#-upstream-repositories--attribution)
-
-</div>
-
----
-
-## 🎯 The 19 `/all-*` Meta-Skills
-
-Instead of invoking individual skills one by one, invoke (or let your AI agent auto-trigger) a single `/all-*` meta-skill. Each bundle includes a **detailed, annotated index** of every matching skill so the agent picks the exact right playbooks automatically:
-
-| Meta-Skill | Skills | Best For | Link |
-| :--- | :---: | :--- | :--- |
-| **`/all-ui`** | **113** | Web/mobile UIs, frontend design, `taste`, `impeccable`, Apple HIG, a11y, Tailwind | [`skills/all-ui`](./skills/all-ui/SKILL.md) |
-| **`/all-slides-decks`** | **163** | HTML PPTs, pitch decks, keynotes, editorial posters, X/Xiaohongshu cards | [`skills/all-slides-decks`](./skills/all-slides-decks/SKILL.md) |
-| **`/all-3d-webgl`** | **22** | WebGL shaders, Three.js, `pascal-3d`, `pixelfx`, 3D device mockups | [`skills/all-3d-webgl`](./skills/all-3d-webgl/SKILL.md) |
-| **`/all-video`** | **229** | OpenMotion, Hyperframes, Remotion, GSAP, Stickman, Video Shotcraft | [`skills/all-video`](./skills/all-video/SKILL.md) |
-| **`/all-image-audio`** | **53** | Imagen, Fal AI, Venice AI, SVG logo design, app icons, speech & music | [`skills/all-image-audio`](./skills/all-image-audio/SKILL.md) |
-| **`/all-brand-figma`** | **34** | Figma MCP workflows, design systems, design tokens, brand voice & colors | [`skills/all-brand-figma`](./skills/all-brand-figma/SKILL.md) |
-| **`/all-automation`** | **833** | SaaS, CRM, email, scraping, GitHub/Notion/Slack API automations | [`skills/all-automation`](./skills/all-automation/SKILL.md) |
-| **`/all-engineering`** | **41** | Architecture, API design, code review, refactoring, `ponytail`, `delete-comment` | [`skills/all-engineering`](./skills/all-engineering/SKILL.md) |
-| **`/all-testing-debug`** | **54** | TDD, E2E testing, systematic debugging, Playwright/DevTools, `unlazy` gates | [`skills/all-testing-debug`](./skills/all-testing-debug/SKILL.md) |
-| **`/all-planning`** | **50** | `planning-with-files`, specs, brainstorming, `grilling`, subagent orchestration | [`skills/all-planning`](./skills/all-planning/SKILL.md) |
-| **`/all-security`** | **34** | `vibesec`, Cloudflare `security-audit`, OWASP, hardening, auth & compliance | [`skills/all-security`](./skills/all-security/SKILL.md) |
-| **`/all-databases`** | **9** | Postgres, BigQuery, Spanner, AlloyDB, Firestore, Redis, MySQL, Prisma | [`skills/all-databases`](./skills/all-databases/SKILL.md) |
-| **`/all-cloud-devops`** | **18** | GCP, Firebase, Docker, Kubernetes, Terraform, CI/CD, Cloudflare, observability | [`skills/all-cloud-devops`](./skills/all-cloud-devops/SKILL.md) |
-| **`/all-languages`** | **58** | Python, TypeScript/JS, Go, Rust, Swift, Kotlin, Flutter/Dart, Java, C++, Rails | [`skills/all-languages`](./skills/all-languages/SKILL.md) |
-| **`/all-rust`** | **3** | Rust systems engineering, Cargo, async Rust, `rust-anything` | [`skills/all-rust`](./skills/all-rust/SKILL.md) |
-| **`/all-writing`** | **69** | `humanizer`, `no-ai-slop`, `brag`, technical docs, ADRs, DOCX/PDF/XLSX, `caveman` | [`skills/all-writing`](./skills/all-writing/SKILL.md) |
-| **`/all-obsidian-pkm`** | **15** | Obsidian Markdown, Bases, Canvas, `defuddle`, Wiki ingest/query/lint/fold | [`skills/all-obsidian-pkm`](./skills/all-obsidian-pkm/SKILL.md) |
-| **`/all-research`** | **38** | `graphify` AST knowledge graph, `find-skills`, `SkillSpector`, deep/market research | [`skills/all-research`](./skills/all-research/SKILL.md) |
-| **`/all-skills`** | **All 1,944+** | Master router across every `/all-*` bundle and the 3,030+ offline catalog | [`skills/all-skills`](./skills/all-skills/SKILL.md) |
-
----
-
-## ⚡ How Auto-Discovery Works
-
-```mermaid
-flowchart LR
-    U["User Prompt"] --> R["Always-On Rules<br/>(i-have-adhd · ponytail · agy-fast)"]
-    R --> D{"Agent Semantic Router"}
-    D -->|UI / Slides / 3D| UI["/all-ui · /all-slides-decks · /all-3d-webgl"]
-    D -->|Video / Image / Brand| VID["/all-video · /all-image-audio · /all-brand-figma"]
-    D -->|Code / Test / Plan| ENG["/all-engineering · /all-testing-debug · /all-planning"]
-    D -->|Security / Cloud / DB| SEC["/all-security · /all-cloud-devops · /all-databases"]
-    D -->|Writing / Obsidian| WRI["/all-writing · /all-obsidian-pkm"]
-    D -->|Codebase / Speed| FAST["graphify · agy-fast MCP (5 eager tools)"]
-    D -->|Specialized Domain| CAT["/all-automation (833) · catalog (3,030+)"]
+```sh
+npx skills add "/path/to/All-What-You-Need" --skill all-what-you-need frontend-design theme-factory
 ```
 
----
+Choose your agent when prompted. When the changes are published to GitHub, you can use `zeravrix/All-What-You-Need` as the source.
 
-## 🚀 Quick Install
+## Let the agent pick a skill
 
-### Option 1: `skills.sh` CLI (Claude, Cursor, Codex, Gemini, Antigravity)
+Select [**All What You Need**](skills/all-what-you-need/SKILL.md) and add a task. The router finds relevant installed skills, reads the best match, and applies it to the task. For example, “Build an accessible dashboard with our existing React components” can match an accessibility or React skill, depending on what is installed and which part of the request needs specialist guidance.
 
-```bash
-# List all available skills in this repo
-npx skills add zeravrix/all-what-you-need --list
+- **Codex CLI:** `$all-what-you-need Build an accessible React dashboard`
+- **Claude Code plugin:** `/all-what-you-need:all-what-you-need Build an accessible React dashboard`
+- **Gemini CLI:** `/all-what-you-need Build an accessible React dashboard`
+- **Any agent with file access:** “Read `skills/all-what-you-need/SKILL.md` and use it to select and apply the best skills for this task.”
 
-# Install a specific /all-* bundle or individual skill
-npx skills add zeravrix/all-what-you-need@all-ui
-npx skills add zeravrix/all-what-you-need@all-security
-```
+Where a host supports automatic skill matching, individual skills remain eligible. Use the router when you want to explicitly ask the agent to select the skills.
 
-### Option 2: Claude Code Plugin Marketplace
+## Explore the collection
 
-```text
-/plugin marketplace add zeravrix/all-what-you-need
-```
+- [Skill catalog](CATALOG.md) lists the skills and their descriptions.
+- [Domain bundles](skills/all-skills/SKILL.md) group related workflows for browsing.
+- [Theme Factory](skills/theme-factory/SKILL.md) includes palettes and typography for slides, documents, and web artifacts.
+- [Offline catalog](catalog/) holds additional reference playbooks.
+- [Agent compatibility](docs/agent-compatibility.md) covers the installation options, manual fallback, and original installer.
 
-### Option 3: One-Command Full Global Install (Antigravity / Gemini)
-
-```bash
-git clone --depth 1 https://github.com/zeravrix/all-what-you-need.git /tmp/all-what-you-need
-bash /tmp/all-what-you-need/install.sh
-```
-
-### Option 4: Search the 3,030+ Offline Catalog
-
-```bash
-python3 skills/agentic-awesome-skills/scripts/search.py "kubernetes"
-```
+The main plugin packages skills and their resources. Some specialists depend on a host tool, external service, or runtime. Check the selected skill for its requirements.
 
 ---
 

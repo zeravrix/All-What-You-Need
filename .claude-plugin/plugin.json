@@ -1,12 +1,12 @@
 {
   "name": "all-what-you-need",
-  "version": "2.1.0",
-  "description": "2,036+ deduplicated AI agent skills, 19 /all-* domain meta-bundles, always-on rules, agy-fast MCP & 3,030+ offline playbooks.",
+  "version": "2.2.0",
+  "description": "A cross-agent skill library with a manual router for selecting the best skills for a task.",
   "author": {
     "name": "zeravrix",
     "url": "https://github.com/zeravrix"
   },
-  "repository": "https://github.com/zeravrix/all-what-you-need",
+  "repository": "https://github.com/zeravrix/All-What-You-Need",
   "license": "MIT",
   "skills": "./skills"
 }

@@ -1,0 +1,6 @@
+description = "Find and apply the best installed skills for your task"
+prompt = """
+Activate the all-what-you-need skill and follow its routing workflow for this task. If the task is blank, use the latest actionable user request.
+
+{{args}}
+"""

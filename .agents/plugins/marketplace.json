@@ -1,0 +1,20 @@
+{
+  "name": "all-what-you-need",
+  "interface": {
+    "displayName": "All What You Need"
+  },
+  "plugins": [
+    {
+      "name": "all-what-you-need",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "all-what-you-need",
+  "owner": {
+    "name": "zeravrix",
+    "url": "https://github.com/zeravrix"
+  },
+  "plugins": [
+    {
+      "name": "all-what-you-need",
+      "source": "./",
+      "description": "A cross-agent skill library with a manual router for selecting the best skills for a task."
+    }
+  ]
+}

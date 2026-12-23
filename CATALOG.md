@@ -1,8 +1,8 @@
-# Complete Skill Catalog (1944 Core & Meta-Skills + 3,030 Offline Catalog)
+# Complete Skill Catalog (1945 Core & Meta-Skills + 3,030 Offline Catalog)
 
-Deduplicated and updated. Use any of the **19 `/all-*` meta-skills** to load a whole domain at once.
+Use the domain bundles to browse relevant skills, or invoke the manual router to select and apply skills for a task.
 
-## Installed Core & Meta-Skills (1944)
+## Installed Core & Meta-Skills (1945)
 
 | Skill | Description |
 | :--- | :--- |
@@ -73,6 +73,7 @@ Deduplicated and updated. Use any of the **19 `/all-*` meta-skills** to load a w
 | [`all-research`](./skills/all-research/SKILL.md) | Activate and orchestrate ALL deep research, Graphify AST knowledge graph, SkillSpector, find-skills, and offline catalog search skills. Use for /all-research or any exploration, re... |
 | [`all-rust`](./skills/all-rust/SKILL.md) | Activate and orchestrate ALL Rust programming, systems engineering, testing, and Cargo skills. Use for /all-rust or any Rust project task. |
 | [`all-security`](./skills/all-security/SKILL.md) | Activate and orchestrate ALL security auditing, VibeSec, Cloudflare security-audit, OWASP, hardening, and compliance skills. Use for /all-security or any security review or audit t... |
+| [`all-what-you-need`](./skills/all-what-you-need/SKILL.md) | Select and apply the best installed skills for a task. |
 | [`all-skills`](./skills/all-skills/SKILL.md) | Master router for ALL 1924 deduplicated skills across 18 /all-* domain bundles + 3,030+ offline catalog skills. |
 | [`all-slides-decks`](./skills/all-slides-decks/SKILL.md) | Activate and orchestrate ALL presentation, HTML PPT, pitch deck, keynote, poster, and social card skills. Use for /all-slides-decks or any slide deck, poster, or social card task. |
 | [`all-testing-debug`](./skills/all-testing-debug/SKILL.md) | Activate and orchestrate ALL TDD, E2E testing, systematic debugging, browser DevTools, verification, and eval harness skills. Use for /all-testing-debug or any bug hunt, test suite... |
